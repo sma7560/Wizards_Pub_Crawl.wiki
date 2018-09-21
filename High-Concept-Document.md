@@ -23,21 +23,32 @@ Design Goals
 ------
 #### 1) Multiplayer
 Describe the number of players on both sides. Describe how AI will work for attackers when less than 3 attackers (or maybe put this in a separate section).
-#### 2) Win Condition
+
+#### 2) Progression
+The game consists of three phases - the pre-phase, the dungeon phase, and the final boss phase.
+1. **Pre-phase**: The pre-phase grants players time to prepare for the other phases. Attacker players are able to select and prepare the skills of the three attacker characters, and defenders are able to setup their card deck and familiarize themselves with the dungeon setup during this pre-phase. The pre-phase lasts for 1 minute and 30 seconds.
+2. **Dungeon phase**: In this phase, the defender attempts to defend the dungeon from the attackers by spawning obstacles, and the attackers attempt to traverse the dungeon and successfully infiltrate it. In total, there are 2 levels of the dungeon which make up the dungeon phase. Each level of the dungeon has a time limit of 5 minutes, which may or may not be changed through special items, described later on in the document.
+3. **Boss phase**: The boss phase is the final phase of the game, in which the defender plays as a final boss monster. During this phase, the attackers must work together to fight and defeat the defender player.
+
+The game begins with a pre-phase, then progresses to the dungeon phase. There exists a pre-phase between the levels of the dungeon phase, as well as a pre-phase prior to the final boss phase. These additional pre-phases allow players time to setup and familiarize themselves with new skills or items gained from the previous level.
+
+#### 3) Win Condition
 The win conditions for the defender are as follows:
 * Attacker characters lose all 6 lives from their shared lifepool. An attacker character loses a life when their health points reach 0 or below.
 * Attackers are unable to reach the end point of the current level and time runs out.
 
 The win condition for the attackers is as follows:
 * Successfully complete each floor within the time limit and defeat the final boss without losing all 6 lives from the shared lifepool.
-#### 3) Progression
-Susan - Describe the pre-phase, dungeon phase (including number of levels), boss phase. Also include information about time limits.
+
 #### 4) Camera Model
 Describe the camera and POV for each player. Include that attackers will have limited field of view (ie. can't see behind them).
+
 #### 5) Deck Building
 Thien - Describe deck building aspect for defender. Includes tiers, how to obtain new cards, attack and passive cards, etc.
+
 #### 6) Skillsets
 Describe how skillsets work for attacker and the different "jobs". Include tiers, how to obtain new skills, attack and passive skills, etc.
+
 #### 7) Scoring System
 Ethan - Describe quest, score, and points system. Describe how defenders gain points to purchase new cards. Describe how attackers gain points to purchase new abilities.
 
