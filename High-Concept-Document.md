@@ -27,6 +27,7 @@ Describe the number of players on both sides. Describe how AI will work for atta
 The win conditions for the defender are as follows:
 * Attacker characters lose all 6 lives from their shared lifepool. An attacker character loses a life when their health points reach 0 or below.
 * Attackers are unable to reach the end point of the current level and time runs out.
+
 The win condition for the attackers is as follows:
 * Successfully complete each floor within the time limit and defeat the final boss without losing all 6 lives from the shared lifepool.
 #### 3) Progression
