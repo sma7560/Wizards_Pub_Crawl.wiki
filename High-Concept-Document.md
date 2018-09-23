@@ -1,6 +1,6 @@
 Concept Overview
 ------
-In a land abundant with sacred artifacts guarded by dangerous monsters, do you choose to form a party and reclaim them, or be the one who hoards and defends them from would-be looters?
+In a land abundant with sacred artifacts found in dangerous dungeons, do you choose to form a party to reclaim them, or be the one who hoards and defends them from would-be looters? 
 
 Player's Role, Goal, Motivation
 ------
