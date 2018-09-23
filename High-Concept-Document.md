@@ -14,9 +14,9 @@ Players of the game will be able to face head to head in a competitive and asymm
 Genre
 ------
 This category is split between the 2 modes of play, attacking and defending.
-## Attacker
+#### Attacker
 Attackers will experience classic top-down dungeon-crawling gameplay, similar to the likes of Hammerwatch or Blinding of Isaac. With the different cards, the player character can be outfitted with different passive and active skills that will aid them in their quest. As the player progresses through the dungeon, they will earn points that they can use to purchase additional cards to bolster their abilities.
-## Defender
+#### Defender
 The role of the Defender will resemble that of an Real-time Strategy, where he/she must keep track of the attacker's movements and place obstacles, be it monsters or traps, accordingly. Defenders will need to properly manage resource points and either spend them on obstacles or to level themselves up in preparation for the final battle.
 
 Theme
