@@ -1,6 +1,6 @@
 Concept Overview
 ------
-In a land abundant with sacred artifacts found in dangerous dungeons, do you choose to form a party to reclaim them, or be the one who hoards and defends them from would-be looters? Play with up to 4 players in a 1 vs 1-3 head-to-head multiplayer dungeon crawler!
+In a land abundant with sacred artifacts found in dangerous dungeons, do you choose to form a party to reclaim them, or be the one who hoards and defends them from would-be looters? Earn cards as either an Attacker or a Defender to boost skills in order to wipe the other team out. Play with up to 4 players in a 1 vs 1-3 head-to-head multiplayer dungeon crawler!
 
 Player's Role, Goal, Motivation
 ------
@@ -13,7 +13,11 @@ Players of the game will be able to face head to head in a competitive and asymm
 
 Genre
 ------
-Describe the genre of our game and how it relates/compares to other generic games of the same genre.
+This category is split between the 2 modes of play, attacking and defending.
+## Attacker
+Attackers will experience classic top-down dungeon-crawling gameplay, similar to the likes of Hammerwatch or Blinding of Isaac. With the different cards, the player character can be outfitted with different passive and active skills that will aid them in their quest. As the player progresses through the dungeon, they will earn points that they can use to purchase additional cards to bolster their abilities.
+## Defender
+The role of the Defender will resemble that of an Real-time Strategy, where he/she must keep track of the attacker's movements and place obstacles, be it monsters or traps, accordingly. Defenders will need to properly manage resource points and either spend them on obstacles or to level themselves up in preparation for the final battle.
 
 Theme
 ------
