@@ -1,6 +1,6 @@
 Concept Overview
 ------
-In a land abundant with sacred artifacts found in dangerous dungeons, do you choose to form a party to reclaim them, or be the one who hoards and defends them from would-be looters? 
+In a land abundant with sacred artifacts found in dangerous dungeons, do you choose to form a party to reclaim them, or be the one who hoards and defends them from would-be looters? Play with up to 4 players in a 1 vs 1-3 head-to-head multiplayer dungeon crawler!
 
 Player's Role, Goal, Motivation
 ------
