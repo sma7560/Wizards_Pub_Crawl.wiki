@@ -50,7 +50,26 @@ Attacker - Top down camera model with moving fog of war. Think of the game "Don'
 Defender - Top down camera model following the lines of standard RTS and MOBA games.
 
 #### 5) Deck Building
-Thien - Describe deck building aspect for defender. Includes tiers, how to obtain new cards, attack and passive cards, etc.
+
+###### Deck mechanics: 
+Defenders will utilize a card deck, and energy bar that recovers over time, to perform actions to defend the dungeon. The deck will be of size 8, and cards will be shuffled back in after all are used. To use cards, the defender will expand activation energy from their energy bar.
+
+###### Card Properties:
+Tier: This will determine how powerful a card is. The higher the tier, the more annoyed the opposing players will be. All tiers will not immediately be available, and will be unlocked with every new floor the attackers climb to.
+
+Energy Cost: This is how much energy is required to activate a card. The stronger the card, the more it'll cost relative to cards in the same tier.
+
+Type: Cards will fall into 3 categories:
+* Monster: These cards will spawn enemies to attack the attackers.
+* Curse: These cards will activate different effects on the attackers.
+* Traps: These cards will spawn traps to attempt to affect the attackers.
+* Boss: These cards can only be used to buff or add skills to the final boss form. Will not be usable before.
+
+###### Building the Deck
+Defenders can unlock new types of cards by purchasing them with resources, at the start of every new floor. Stronger cards, and higher tier cards will cost more resources. 
+
+To get more resources:
+* Resource rooms will generate x resources/ second as long as the room has not be compromised by attacker.
 
 #### 6) Skillsets
 Skills will mainly be divided into two main categories. There will be active skills which grant attacks or passive skills that buff the actual character. The flavor of the abilities will roughly follow traditional RPG tropes such as magic spells for a wizard or caster type character, temporary invisibility for rogue like characters and shield bashing for warrior type characters. The skills available to the attacking player will be divided into tiers, as players go through the dungeon floors, higher tier skills will unlock. The skill system for the player should be designed in such a way that it should be easy to expand and add additional skills.
@@ -70,4 +89,11 @@ Describe our target audience; ie. age, platform. Justify why these people are ou
 
 Inspiration
 ------
-Thien - Talk about games that we drew inspiration from to come up with our idea.
+Many parts of this game draws inspiration from existing games. Some major inspiration will be listed below:
+
+###### Trine
+Trine is an action/puzzle game set in a fantasy medieval world, where you play as 3 characters (by yourself, or co-op with others), a mage, a knight, and a rogue. Each character has unique skills to transverse unique traps. To succesfully beat each stage, the player will need to use different skills of different characters. The attackers in this game draws heavy inspiration from this theme. Attackers will have a diverse set of abilities to choose from, and a diverse range of skills will prove to be extremely helpful with transversing the dungeon succesfully.
+
+###### Clash Royale
+Clash royale is a 1v1 or 2v2 tower defense game, where each player has an time-replenishing "elixir" bar, of which they'll consume to play varying cards, with potentially different "elixir" costs. This game will use a similar model of how the defender plays each card.
+
