@@ -45,16 +45,20 @@ The win condition for the attackers is as follows:
 * Successfully complete each floor within the time limit and defeat the final boss without losing all 6 lives from the shared lifepool.
 
 #### 4) Camera Model
-Describe the camera and POV for each player. Include that attackers will have limited field of view (ie. can't see behind them).
+Attacker - Top down camera model with moving fog of war. Think of the game "Don't Starve" during the night where there is limited visibility centered around the player.
+
+Defender - Top down camera model following the lines of standard RTS and MOBA games.
 
 #### 5) Deck Building
 Thien - Describe deck building aspect for defender. Includes tiers, how to obtain new cards, attack and passive cards, etc.
 
 #### 6) Skillsets
-Describe how skillsets work for attacker and the different "jobs". Include tiers, how to obtain new skills, attack and passive skills, etc.
+Skills will mainly be divided into two main categories. There will be active skills which grant attacks or passive skills that buff the actual character. The flavor of the abilities will roughly follow traditional RPG tropes such as magic spells for a wizard or caster type character, temporary invisibility for rogue like characters and shield bashing for warrior type characters. The skills available to the attacking player will be divided into tiers, as players go through the dungeon floors, higher tier skills will unlock. The skill system for the player should be designed in such a way that it should be easy to expand and add additional skills.
 
 #### 7) Scoring System
-Ethan - Describe quest, score, and points system. Describe how defenders gain points to purchase new cards. Describe how attackers gain points to purchase new abilities.
+Attackers - Attacking players will be scored based on their ability to get through and complete the dungeon. To add variety to game play there will also be additional objectives that allow for attackers to further add to their score. Furthermore an in-game currency will be gained by the attacking players as they progress and overcome the dungeon obstacles spawned by the defending player.
+
+Defenders - Defending players will be scored on their abilities to thwart attacking players. The score of the defending player will mostly be dependent on time or the number of lives lost by the attacking party. 
 
 Unique Selling Points
 ------
