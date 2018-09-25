@@ -22,9 +22,10 @@ The role of the defender will resemble that of an real-time strategy, where the 
 Player Experience
 ------
 With human players controlling both sides of the dungeon crawl, we aim to create a game where there can be tension from the stakes (limited lives and so forth), and creative mischief as either side can try and outsmart their opponent(s). As the game goes on, players should also feel a sense of progression and growth as the rewards from their trek so far can fund additional abilities and buffs.
+
 Lore
 ------
-In the feudal land of White Rock, artifacts of immense power are said to be hidden across the lands. Legends say these artifacts are the product of old world blood magic and attract the unclean, the corrupt, and the monstrous. Newly crowned King Archibald
+In the feudal land of White Rock, artifacts of immense power are said to be hidden across the lands. Legends say these artifacts are the product of old world blood magic and attract the cruel-hearted and the corrupt. Newly crowned King Archibald has commissioned the Cerulean University to send expeditions in order to capture and contain these dangerous objects, or to destroy them. Meanwhile, 
 
 Design Goals
 ------
