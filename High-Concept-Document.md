@@ -19,7 +19,7 @@ Attackers will experience classic top-down dungeon-crawling gameplay, similar to
 #### Genre of Defender Mode
 The role of the defender will resemble that of an real-time strategy, where the player must keep track of the attacker's movements and place obstacles, be it monsters or traps, accordingly. Defenders will need to properly manage resource points and either spend them on obstacles or to level themselves up in preparation for the final battle.
 
-Theme
+Theme (Story and lore of the world still under construction)
 ------
 The story happens in the 14th century, near the end of medieval times when the black death almost wiped half of the population of Europe.  This is a rather miserable time when the poor were heavily exploited by the ruling class.  One of the main factors that caused the catastrophic plague is the ruling class neglect the living environment of the civilians and wouldn't invest to rebuild public pollution discharge infrastructure. 
 
