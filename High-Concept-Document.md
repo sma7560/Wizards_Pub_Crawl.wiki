@@ -21,6 +21,10 @@ The role of the defender will resemble that of an real-time strategy, where the 
 
 Theme
 ------
+The story happens in the 14th century, near the end of medieval times when the black death almost wiped half of the population of Europe.  This is a rather miserable time when the poor were heavily exploited by the ruling class.  One of the main factors that caused the catastrophic plague is the ruling class neglect the living environment of the civilian and wouldn't invest to rebuild public pollution discharge infrastructure.  
+
+This is also a time when the heroes were made.  Many brave warriors and wizards starting to disobey the law that bans the regular people to explore black magic because it endangered the stability of the ruling class.  (##It also built the foundation of Renaissance and the Age of Discovery in the near future)  At 1452, Roman Empire smells the rise of black magic 
+
 TO DO - Here we delve more into the history and themes of our game, such as the backstory, character design, and character motivation (Why are the attackers intruding? Why/what is the defender defending?)
 
 Design Goals
