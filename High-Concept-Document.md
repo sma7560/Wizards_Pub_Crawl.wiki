@@ -92,14 +92,16 @@ The scoring system varies depending on the player's role.
 
 * **Defenders:** Defending players will be scored on their abilities to thwart attacking players. The score of the defending player will mostly be dependent on time or the number of lives lost by the attacking party.
 
-#### 8) Unique Selling Points
+Unique Selling Points
+------
 -Emphasis on narrative integration to the game.
 -Top notch replayability.
 -"GTAV" like character selection.
 -"Diablo" like the battle genre.
 -Fiction narrative based on history.
 
-#### 9) Target Market
+Target Market
+------
 (The proposed game audience for A Tale of Two Coloniesis the Entertainment Software Rating Board (ESRB)rating “Rated T For Teens”. Due to the nature of the game narrative, moral dilemmas, and the level of violence displayed on the screen, an audience made of up people ages 13 and over would be most appropriate.)
 The aiming game audience for Qwerty mountain is the people above age of 10 and according to the Entertainment Software Rating Board rating, it's rated as "Rate E 10+".
 
