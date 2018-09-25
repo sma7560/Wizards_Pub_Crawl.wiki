@@ -89,14 +89,14 @@ The scoring system varies depending on the player's role.
 
 Unique Selling Points
 ------
-*Multiplayer dungeon-crawling experience
-*Deck-building integration
-*Player progression
-*Opportunities to outwit friends/family
+* Multiplayer dungeon-crawling experience
+* Deck-building integration
+* Player progression
+* Opportunities to outwit friends/family
 
 Target Market
 ------
-Gamers interested in a 
+Gamers who are interested in a dungeon crawl where they pit their wits against other humans.
 
 Inspiration
 ------
