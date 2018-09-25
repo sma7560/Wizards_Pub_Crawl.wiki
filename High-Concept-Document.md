@@ -25,7 +25,7 @@ With human players controlling both sides of the dungeon crawl, we aim to create
 
 Lore
 ------
-In the feudal land of White Rock, artifacts of immense power are said to be hidden across the lands. Legends say these artifacts are the product of old world blood magic and attract the cruel-hearted and the corrupt. Newly crowned King Archibald has commissioned the Cerulean University to send expeditions in order to capture and contain these dangerous objects, or to destroy them. Meanwhile, 
+In the feudal land of White Rock, artifacts of immense power are said to be hidden across the lands. Legends say these artifacts are the product of old world blood magic and attract the cruel-hearted and the corrupt. Newly crowned King Archibald has commissioned the Cerulean University to send expeditions in order to capture and study these dangerous objects, or to destroy them. Meanwhile, shadowy forces seek to protect these relics such that they can absorb the blood magic that remains.
 
 Design Goals
 ------
