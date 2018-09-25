@@ -35,11 +35,11 @@ The heads of Overwatch consists of 4 members, Ehten, Simon, Susan, Thien.  They 
 Design Goals
 ------
 #### 1) Multiplayer
-The combat happens between the Overwatch VS. "the Qwerty mountains" guards and "the white stone".
+Multiplayer will be asymmetrical having two opposing sides. One player will take the role of defender for the dungeon and the remaining players will take on the role of attacker.
 
-**OW**: 3 players controlling the different character of "OW" and they have different special abilities.  When the "OW" side has players less than 3, the players can switch between the available hero pools.
+**Attackers**: 1-3 players will have the attacking role in which they each have their own respective "Hero". These player will be tasked with defeating the defending player in any way they see fit.
 
-**The white stone**: 1 player control "the white stone" have the special ability and ability to summon AI, "the Qwerty mountains" guards. 
+**Defenders**: Defenders have the ability to spawn obstacles to thwart the advance of attacking players. Trying to eliminate them or stall them till the game times out.
 
 #### 2) Progression
 The game consists of three phases - the pre-phase, the dungeon phase, and the final boss phase.
