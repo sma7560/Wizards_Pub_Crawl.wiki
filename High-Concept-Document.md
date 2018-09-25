@@ -96,7 +96,7 @@ Unique Selling Points
 
 Target Market
 ------
-Gamers who are interested in a dungeon crawl where they pit their wits against other humans.
+Gamers who are interested in a dungeon crawl where they pit their wits against other humans. Target demographic would be PC gamers with an interest in indie games aged 13+. 
 
 Inspiration
 ------
