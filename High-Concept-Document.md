@@ -23,18 +23,21 @@ Theme
 ------
 The story happens in the 14th century, near the end of medieval times when the black death almost wiped half of the population of Europe.  This is a rather miserable time when the poor were heavily exploited by the ruling class.  One of the main factors that caused the catastrophic plague is the ruling class neglect the living environment of the civilians and wouldn't invest to rebuild public pollution discharge infrastructure. 
 
-This is also a time when the heroes were made.  Many brave warriors and wizards starting to disobey the law that bans the regular people to explore any kinds of Black Magic, because it can make the ruled class miserable life a little hope to carry on, and those who master the rogue kind can become (##a killing machine??) Because it endangered the stability of the ruling class, the Holy Rome Empire.  The Armies of Holy Rome Empire was the most militant armies of all-region at its time, even though its armies had been defeated horrendously at time, it never lost one single clutch battle.  All the students of Black Magic gathered and established a "party" with a lot of warriors and wizards called "Overwatch? (definitely not this name)"  At 1452, the Holy Roman Empire was shocked by the increasing number of Black Magic students and they smell the rise of revolutionaries.  They organized so many operations and were determined to wipe out everyone who knows and uses Black Magic and burned every book of Black Magic.  Overwatch suffers large casualties from fighting back the Rome special operationers.
+This is also a time when the heroes were made.  Many brave warriors and wizards starting to disobey the law that bans the regular people to explore any kinds of Black Magic, because it can make the ruled class miserable life a little hope to carry on, and those who master the rogue kind can become (##a killing machine??) Because it endangered the stability of the ruling class, the Holy Rome Empire.  The Armies of Holy Rome Empire was the most militant armies of all-region at its time, even though its armies had been defeated horrendously sometime, it never lost one single clutch battle.  
 
-In the meantime, German and Spanish armies have been wanting to throw out the Holy Rome Empire Regime for some time because of its aggressiveness and after the hundred year war, Rome is getting weak due to its large size and constant war with surrounding region of regimes.  The boards of Overwatch made a decision that has been controversial for a long time. They made a deal with German and Spanish that the German and Spanish armies will take out the Holy regime armies for a huge load of money to be paid in 50 years and also agreed to not invade German and Spanish in the future.  There is a vital extra in this deal that the overwatch assures German and Spanish kings that they have a secret weapon to make the Holy Empire Armies weaker and beatable. 
+In the meantime, all the students of Black Magic gathered and established a "party" with a lot of warriors and wizards called "Overwatch? (definitely not this name)"  At 1452, the Holy Roman Empire was shocked by the increasing number of Black Magic students and they smell the rise of revolutionaries.  They organized so many operations and were determined to wipe out everyone who knows and uses Black Magic and burned every book of Black Magic.  Overwatch suffers large casualties from fighting back the Rome special operationers.
 
-The heads of Overwatch consists of 4 members, Ehten, Susan, Simon, Thien.  They had this secret information that the reason of the Holy Regime had never lost a clutch battle is that the head of scholars, who masters the opposite of Black Magic--White Magic, turned himself into an 8-feet-tall white stone which can make surrounding beings immortal(never get old too), like itself.  But it needs to recharge its energy during the day from sunlight and because the closer it gets from the sun the better it recovers, it's sitting in a domeless temple at the peak of Rome during partly peace time, the Qwerty mountain, that had a decent amount of guards. Decency is for both Rome and the Overwatch, because at those time, without fuel-powered transportation, it's difficult to supply the guards of the Qwerty mountain.  The 4 heads planned to lead overwatch revolutionaries to assault the temple, after a tough battle, all the revolutionaries at the Qwerty are dead, but the 4 heads made its way into the temple. They have no clue of what's they are facing, but they are determined to liberate Rome people.
+On the other hand, German and Spanish armies have been wanting to throw out the Holy Rome Empire Regime for some time because of its aggressiveness and after the hundred year war, Rome is getting weak due to its large size and constant war with surrounding region of regimes.  The boards of Overwatch made a decision that has been controversial for a long time. They made a deal with German and Spanish that the German and Spanish armies will take out the Holy regime armies for a huge load of money to be paid in 50 years and also agreed to not invade German and Spanish in the future.  There is a vital extra in this deal that the overwatch assures German and Spanish kings that they have a secret weapon to make the Holy Empire Armies weaker and beatable. 
+
+The heads of Overwatch consists of 4 members, Ehten, Simon, Susan, Thien.  They had this secret information that the reason of the Holy Regime had never lost a clutch battle is that the head of scholars, who masters the opposite of Black Magic--White Magic, turned himself into an 8-feet-tall white stone which can make surrounding beings immortal(never get old too), like itself.  But it needs to recharge its energy during the day from sunlight and because the closer it gets from the sun the better it recovers, it's sitting in a domeless temple at the peak of Rome during partly peace time, the Qwerty mountain, that had a decent amount of guards. Decency is for both Rome and the Overwatch, because at those time, without fuel-powered transportation, it's difficult to supply the guards of the Qwerty mountain.  The 4 heads planned to lead overwatch revolutionaries to assault the temple, after a tough battle, all the revolutionaries at the Qwerty are dead, but the 4 heads made its way into the temple. They have no clue of what's they are facing, but they are determined to liberate Rome people.
 ## This Is A Work Of Fiction. Any Resemblance To Actual Events Or Persons Is Entirely Coincidental.
-TO DO - Here we delve more into the history and themes of our game, such as the backstory, character design, and character motivation (Why are the attackers intruding? Why/what is the defender defending?)
 
 Design Goals
 ------
 #### 1) Multiplayer
-TO DO - Describe the number of players on both sides. Describe how AI will work for attackers when less than 3 attackers (or maybe put this in a separate section).
+The battle happens between the Overwatch VS. "the Qwerty mountains" guards and "the white stone".
+**OW**: 3 players controlling the different character of "OW" and they have different special abilities.  When the "OW" side has players less than 3, the players can switch between the available hero pools.
+**the white stone**: 1 player control "the white stone" have the special ability and ability to summon AI, "the Qwerty mountains guards. 
 
 #### 2) Progression
 The game consists of three phases - the pre-phase, the dungeon phase, and the final boss phase.
@@ -88,12 +91,16 @@ The scoring system varies depending on the player's role.
 * **Defenders:** Defending players will be scored on their abilities to thwart attacking players. The score of the defending player will mostly be dependent on time or the number of lives lost by the attacking party.
 
 Unique Selling Points
-------
-TO DO - Describe the points that make our game unique and why it should be marketed. Feel free to use point form.
+-Emphasis on narrative integration to the game.
+-Top notch replayability.
+-"GTAV" like character selection.
+-"Diablo" like the battle genre.
+-Fiction narrative based on history.
 
 Target Market
-------
-TO DO - Describe our target audience; ie. age, platform. Justify why these people are our target audience.
+(The proposed game audience for A Tale of Two Coloniesis the Entertainment Software Rating Board (ESRB)rating “Rated T For Teens”. Due to the nature of the game narrative, moral dilemmas, and the level of violence displayed on the screen, an audience made of up people ages 13 and over would be most appropriate.)
+The aiming game audience for Qwerty mountain is the people above age of 10 and according to the Entertainment Software Rating Board rating, it's rated as "Rate E 10+".
+
 
 Inspiration
 ------
