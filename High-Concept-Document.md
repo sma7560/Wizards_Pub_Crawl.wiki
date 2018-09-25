@@ -25,7 +25,7 @@ With human players controlling both sides of the dungeon crawl, we aim to create
 
 Lore
 ------
-In the medieval land of White Rock, artifacts of immense power are said to be hidden across the lands. Legends say these artifacts are the product of old world blood magic and attract the cruel-hearted and the unholy. As monsters and undead amass around these relics, their numbers grow and territory expands and endanger White Rock's good citizens. To combat the rise of monstrocities, newly crowned King Archibald has commissioned expeditions from the Cerulean University, warrior guilds, and other treasure seekers in order to capture or destroy these dangerous objects. Meanwhile, shadowy forces seek to protect these relics such that they can absorb the blood magic that remains.
+In the medieval land of White Rock, artifacts of immense power are said to be hidden across the lands. Legends say these artifacts are the product of old world blood magic and attract the cruel-hearted and the unholy. As monsters and undead amass around these relics, their numbers grow and territory expands and endanger White Rock's good citizens. To combat the rise of monstrocities, newly crowned King Archibald has commissioned expeditions from the Cerulean University, warrior guilds, and other treasure seekers in order to capture or destroy these dangerous objects. Meanwhile, shadowy cults seek to protect these relics such that they can absorb the blood magic that remains.
 
 Design Goals
 ------
