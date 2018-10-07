@@ -19,7 +19,6 @@ Team Member 5 - Zihao Chen
 **Date**: 07-10-2018
 
 <!-- 1. PROJECT DRIVERS -->
-<!- 
 
 ## The Purpose of the Project
 
@@ -73,13 +72,12 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ## Naming Conventions and Terminology
 
-* PC: Personal computer. A device that runs an operating system which can interact with programs, and serves as a personal use computer to an individual.
-* RTS: Real-time strategy. A sub-genre of strategy gaming in which the game-play runs on real-time. This genre typically involves the player controlling units and other strategical pieces on a map in order to achieve an objective.
-* Attacker: A playable character in the dungeon-crawling aspect of the game whom is exploring the dungeon and attempting to achieve objectives laid out for them by the game.
-* Defender: The player of the RTS side of the game, whom controls strategical pieces on the dungeon map to stop attackers from reaching their objectives.
+* **PC**: Personal computer. A device that runs an operating system which can interact with programs, and serves as a personal use computer to an individual.
+* **RTS**: Real-time strategy. A sub-genre of strategy gaming in which the game-play runs on real-time. This genre typically involves the player controlling units and other strategical pieces on a map in order to achieve an objective.
+* **Attacker**: A playable character in the dungeon-crawling aspect of the game whom is exploring the dungeon and attempting to achieve objectives laid out for them by the game.
+* **Defender**: The player of the RTS side of the game, whom controls strategical pieces on the dungeon map to stop attackers from reaching their objectives.
 
 ## Relevant Facts and Assumptions
-- Ex. Assumptions about game genre, controller support on OS, etc.
 
 ### Relevant Facts
 
