@@ -120,11 +120,76 @@ The budget constraint for the development of the game is $200 for possible purch
 - Each requirement should have an ID, related PUC, Originator (who came up with it?), 
 Description, Rationale, Fit Criterion, and Priority.
 - Requirment#: FR
-- Description:
-- Rationale: 
-- Fit Criterion:
-- Priority:
+  Description:
+  Rationale: 
+  Fit Criterion:
+  Priority:
 
+- Requirment#: FR
+  Description:
+  Rationale: 
+  Fit Criterion:
+  Priority:
+
+- Requirment#: FR
+  Description:
+  Rationale: 
+  Fit Criterion:
+  Priority:
+
+- Requirment#: FR
+  Description:
+  Rationale: 
+  Fit Criterion:
+  Priority:
+
+- Requirment#: FR
+  Description:
+  Rationale: 
+  Fit Criterion:
+  Priority:
+
+- Requirment#: FR
+  Description:
+  Rationale: 
+  Fit Criterion:
+  Priority:
+
+- Requirment#: FR
+  Description:
+  Rationale: 
+  Fit Criterion:
+  Priority:
+
+- Requirment#: FR
+  Description:
+  Rationale: 
+  Fit Criterion:
+  Priority:
+
+- Requirment#: FR
+  Description:
+  Rationale: 
+  Fit Criterion:
+  Priority:
+
+- Requirment#: FR
+  Description:
+  Rationale: 
+  Fit Criterion:
+  Priority:
+
+- Requirment#: FR
+  Description:
+  Rationale: 
+  Fit Criterion:
+  Priority:
+
+- Requirment#: FR
+  Description:
+  Rationale: 
+  Fit Criterion:
+  Priority:
 ### Core Mechanics
 - Functional reqs related to the core mechanics of your game
 
