@@ -117,10 +117,8 @@ The budget constraint for the development of the game is $200 for possible purch
 <!-- 3. FUNCTIONAL REQUIREMENTS -->
 
 ## Functional Requirements
-Each requirement should have an ID, related PUC, Originator (who came up with it?), 
+- Each requirement should have an ID, related PUC, Originator (who came up with it?), 
 Description, Rationale, Fit Criterion, and Priority.
-
-
 |  ID:  |  Type  |
 |------------|-------------------------------------------|
 |  PUC:  |Originator: Zihao Chen(Oct 12, 2018)  |
@@ -129,7 +127,6 @@ Description, Rationale, Fit Criterion, and Priority.
 |  Fit Criterion  |    |
 |  Priority  |      |
 |Satisfaction |Dissatisfaction|
-
 ### Appearance Requirements
 
 
@@ -149,35 +146,74 @@ Description, Rationale, Fit Criterion, and Priority.
 <!-- 4. NON-FUNCTIONAL REQUIREMENTS -->
 
 ## Look and Feel Requirements
-- Requirements relating to feel, style, and theme. Should include ID, related PUC,
-Originator, Description, Rationale, Fit Criterion, and Priority.
-
 ### Appearance Requirements
-|  ID  |  Type  |
+|  ID  4.1|  Type  Non-Functional|
 |------------|----------------|
-|  Description  |    |
-|  Rationale  |    |
-|  Fit Criterion  |    |
-|  Priority  |    |
+|  PUC  | Originator |
+|  Description  |  The game model should be high-fantasy-like, while looking real and plausible  |
+|  Rationale  |  The game should look like a high-fantasy setting, while looking like it could actually exist  |
+|  Fit Criterion  |  Users relate the graphics to Lord of the Rings game  |
+|  Priority  |  Medium  |
 
 ### Style Requirements
-- "Feel" / Theme related requirements
+|  ID  4.2|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The game should have an adventurous exploration feel  |
+|  Rationale  |  The game should provide excitement through the suspense of exploration  |
+|  Fit Criterion  |  The map will have both rewards, and punishment deciding on what the player does  |
+|  Priority  |  Very high  |
+
+|  ID  4.3|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The characters should be undefined  |
+|  Rationale  |  Players should be allow to "create" and customize their characters to fit their own style of playing.|
+|  Fit Criterion  |  After creation, players will have created a "unique" character that suits their style |
+|  Priority  |  High  |
+
+|  ID  4.3|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The user interface in-match should be quick and easy to use  |
+|  Rationale  |  In a real time competitive game, players should be able to quickly execute any required actions easily  |
+|  Fit Criterion  |  Most controls available to both attacker and defender will have a use-depth of 1, or 2 at most. This way the player will not have to perform more than 1 (or 2) actions to execute an action in game  |
+|  Priority  |  High  |
 
 ### Requisite Assets 
 - List all required assets with rationale
 
 #### Audio
 
-| Asset Type | Number Required | Rationale |
-|------------|----------------:|-----------|
-| Background music | 7 | We have 6 levels with unique look and feel, plus our menu/pause screen, therefore we require at least 6 distinct pieces of background audio for the levels and one for the menu. |
+|  ID  4.4|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |    |
+|  Rationale  |    |
+|  Fit Criterion  |    |
+|  Priority  |    |
+|  Number Required  |    |
 
 #### Visual (Models, Sprites, Menu icons, etc.)
 
+|  ID  4.5|  Type  Non-Functional|
+|------------|----------------|
+|  Description  |    |
+|  PUC  | Originator |
+|  Rationale  |    |
+|  Fit Criterion  |    |
+|  Priority  |    |
 
 ## Usability and Humanity Requirements
-- As with the other requirements, include ID, related PUC, Originator, 
-Description, Rationale, Fit Criterion, and Priority.
+
+|  ID  4.6|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |    |
+|  Rationale  |    |
+|  Fit Criterion  |    |
+|  Priority  |    |
+
 
 ### Ease of Use Requirements
 
