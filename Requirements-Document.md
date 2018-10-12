@@ -175,6 +175,17 @@ Description, Rationale, Fit Criterion, and Priority.
 Originator, Description, Rationale, Fit Criterion, and Priority.
 
 ### Appearance Requirements
+|   |   |
+|---|---|
+|   |   |
+|---|---|
+|   |   |
+|---|---|
+|   |   |
+|---|---|
+|   |   |
+|---|---|
+|   |   |
 
 ### Style Requirements
 - "Feel" / Theme related requirements
