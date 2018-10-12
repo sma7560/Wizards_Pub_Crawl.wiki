@@ -178,11 +178,8 @@ Originator, Description, Rationale, Fit Criterion, and Priority.
 |  ID  |  Type  |
 |------------|----------------|
 |  Description  |    |
-|------------|----------------|
 |  Rationale  |    |
-|------------|----------------|
 |  Fit Criterion  |    |
-|------------|----------------|
 |  Priority  |    |
 
 ### Style Requirements
