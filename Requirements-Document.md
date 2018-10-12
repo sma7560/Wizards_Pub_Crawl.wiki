@@ -176,9 +176,13 @@ Originator, Description, Rationale, Fit Criterion, and Priority.
 
 ### Appearance Requirements
 |  ID  |  Type  |
+|------------|----------------|
 |  Description  |    |
+|------------|----------------|
 |  Rationale  |    |
+|------------|----------------|
 |  Fit Criterion  |    |
+|------------|----------------|
 |  Priority  |    |
 
 ### Style Requirements
