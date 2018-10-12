@@ -545,6 +545,8 @@ Ex. Hardware, audio levels, lighting levels, etc.
 
 ### Maintenance Requirements
 
+This game does not have any maintenance requirements for the scope of the graded project.
+
 ### Supportability Requirements
 
 This game does not contain any supportability requirements outside of tutorials or tips in-game.
@@ -555,24 +557,63 @@ This game does not have any adaptability requirements. It only needs to run on i
 
 
 ## Security Requirements
-- As with the other requirements, include ID, related PUC, Originator, 
-Description, Rationale, Fit Criterion, and Priority.
+
+|  ID  4.26|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The game will not allow players to modify any in-game data, attributes, or properties that they were not meant to  |
+|  Rationale  |  Cheating should be prohibited in a competitive based game  |
+|  Fit Criterion  |  An experienced player seeing an expected item/enemy/action should know what the result of it will be  |
+|  Priority  |  Very high  |
 
 ## Cultural Requirements
-- As with the other requirements, include ID, related PUC, Originator, 
-Description, Rationale, Fit Criterion, and Priority.
+
+|  ID  4.27|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The product will not purposefully be offensive to any religious or ethnic group  |
+|  Rationale  |  Being offensive to any racial or religious groups will potentially limit the player base, as well as cause issues with publishing  |
+|  Fit Criterion  |    |
+|  Priority  |    |
 
 ## Legal Requirements
-- As with the other requirements, include ID, related PUC, Originator, 
-Description, Rationale, Fit Criterion, and Priority.
 
 ### Compliance Requirements
-- Do you need your product to comply with any licensing requirements or other
-imposed requirements?
+
+|  ID  4.28|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The game will follow all terms and conditions set by Unity  |
+|  Rationale  |  Unity terms and conditions must be followed  |
+|  Fit Criterion  |  Unity terms and conditions will be followed  |
+|  Priority  |  Very high  |
+
+|  ID  4.29|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The game will follow all terms and conditions set out by the course and McMaster University's academic integrity regulations  |
+|  Rationale  |  Course and school's regulation must be followed  |
+|  Fit Criterion  |  The rules and regulations will be followed  |
+|  Priority  |    |
+
+|  ID  4.30|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The game will follow all terms and conditions of the Creative Commons License  |
+|  Rationale  |  The game must follow the rules and regulations of Creative Commons License  |
+|  Fit Criterion  |  The rules and regulations will be followed  |
+|  Priority  |  Very high  |
 
 ### Standards Requirements
-- Do you need your product to comply with existing standards (or standards
-constrained by an external party)?
+
+|  ID  4.31|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The game will follow standards set by Professor Carette  |
+|  Rationale  |  Professor Carette has expected standards for the finished product  |
+|  Fit Criterion  |  The game will follow standards set by Professor Carette  |
+|  Priority  |  Very high  |
+
 
 <!-- 5. PROJECT ISSUES -->
 
