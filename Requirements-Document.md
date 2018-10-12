@@ -119,41 +119,13 @@ The budget constraint for the development of the game is $200 for possible purch
 ## Functional Requirements
 - Each requirement should have an ID, related PUC, Originator (who came up with it?), 
 Description, Rationale, Fit Criterion, and Priority.
-- Requirment#: FR1
-  Related PUC:
-  Originator:  
-  Description: The game shall be able to run on any systems that can run Unity.  
-  Rationale:  So the system can start to perform the user's requests.
-  Fit Criterion: 
-  Priority: High
-- Requirment#: FR2
-  Related PUC:
-  Originator:  
-  Description: The game shall display a menu of 4 options.
-  Rationale:  So the users can request service of starting a new game, resumed the last checkpoint, changing the setting and read the tutorial.
-  Fit Criterion: 
-  Priority: High
-- Requirment#: FR
-  Related PUC: 
-  Originator:  
-  Description: Users shall be able to choose either side of the gameplay, attackers, and defenders.  
-  Rationale:  So the users can choose between PVP or PVE gaming experience.
-  Fit Criterion:
-  Priority: High
-- Requirment#: FR
-  Related PUC:
-  Originator:  
-  Description: There can be at least 1, at most 3 players choosing attackers, and the character which is not chosen will be controlled by AI.
-  Rationale: So it gives users more freedom in terms of the players' number limit.
-  Fit Criterion: 
-  Priority: Med
-- Requirment#: FR
-  Related PUC: 
-  Originator:  
-  Description: The system shall allow users(of attackers)to switch between the available character's pool.
-  Rationale: So the user can have complete control of the attackers' side even if there are less than 3 players.
-  Fit Criterion:
-  Priority: Low
+### Appearance Requirements
+|  ID:  |  Type  |
+|------------|----------------|
+|  Description  |    |
+|  Rationale  |    |
+|  Fit Criterion  |    |
+|  Priority  |Satisfaction |Dissatisfaction|
 
 ### Core Mechanics
 - Functional reqs related to the core mechanics of your game
