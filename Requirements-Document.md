@@ -119,15 +119,17 @@ The budget constraint for the development of the game is $200 for possible purch
 ## Functional Requirements
 - Each requirement should have an ID, related PUC, Originator (who came up with it?), 
 Description, Rationale, Fit Criterion, and Priority.
-### Appearance Requirements
 |  ID:  |  Type  |
 |------------|----------------|
+|  PUC:  |Originator: Zihao Chen(Oct 12, 2018)  |
 |  Description  |    |
 |  Rationale  |    |
 |  Fit Criterion  |    |
 |  Priority  |
-|Satisfaction |
-|Dissatisfaction|
+|Satisfaction |Dissatisfaction|
+### Appearance Requirements
+
+
 ### Core Mechanics
 - Functional reqs related to the core mechanics of your game
 
