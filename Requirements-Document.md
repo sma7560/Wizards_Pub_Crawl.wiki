@@ -120,13 +120,22 @@ The budget constraint for the development of the game is $200 for possible purch
  Each requirement should have an ID, related PUC, Originator (who came up with it?), 
 Description, Rationale, Fit Criterion, and Priority.
 
-|  ID:  |  Type  |
+|  ID: FR1 |  Type  |
 |------------|-------------------------------------------|
 |  PUC:  |Originator: Zihao Chen(Oct 12, 2018)  |
-|  Description  |    |
-|  Rationale  |    |
-|  Fit Criterion  |    |
-|  Priority  |      |
+|  Description  |  The game shall be able to run on all systems which can run Unity.  |
+|  Rationale  |  So our multiplatform game can provide convenience for users  |
+|  Fit Criterion  | Users start up the game and the process begins to initialize.   |
+|  Priority  |  Very High    |
+|Satisfaction |Dissatisfaction|
+
+|  ID: FR2 |  Type  |
+|------------|-------------------------------------------|
+|  PUC:  |Originator: Zihao Chen(Oct 12, 2018)  |
+|  Description  |  The game shall be able to run on all systems which can run Unity.  |
+|  Rationale  |  So our multiplatform game can provide convenience for users  |
+|  Fit Criterion  | Users start up the game and the process begins to initialize.   |
+|  Priority  |  Very High    |
 |Satisfaction |Dissatisfaction|
 ### Appearance Requirements
 
