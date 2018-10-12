@@ -421,9 +421,9 @@ Description, Rationale, Fit Criterion, and Priority.
 |  ID  4.13|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
-|  Description  | The game will be accessible through any desktop OS   |
+|  Description  | The game will be accessible through most modern desktop, running windows (windows 7 and up) or linux   |
 |  Rationale  |  It can be reasonably assumed that this would target a good portion of gamers |
-|  Fit Criterion  |  The will be distributed through a desktop game distributor (like Steam)  |
+|  Fit Criterion  |  A windows or linux desktop user will be able to launch and play this game |
 |  Priority  |  Medium  |
 
 ## Performance Requirements
@@ -456,7 +456,7 @@ Description, Rationale, Fit Criterion, and Priority.
 
 ### Precision or Accuracy Requirements
 
-|  ID  4.1|  Type  Non-Functional|
+|  ID  4.18|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  inputs performed by user that correspond to an in-game action should accurately and consistently be translated to some in-game action  |
@@ -474,22 +474,72 @@ This game does not have any robustness or fault tolerance requirements
 
 ### Capacity Requirements
 
-
+|  ID  4.19|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The system should be able to handle 3 attacker characters, the floor they're currently on, as well as enemies or traps that number up to 30 are present  |
+|  Rationale  |  The system should be expected to handle the greatest possible of character/npc/item spawns   |
+|  Fit Criterion  |  The game currently has 3 characters, and 30 different rendered things in the current map without showing noticeable signs of game latency or performance issues. |
+|  Priority  |  High  |
 
 ### Scalability and Extensibility Requirements
 
+|  ID  4.20|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The game should logically allow for upgrades and new features in the future  |
+|  Rationale  |  This game is expected to get further upgrades in future outside of current scope  |
+|  Fit Criterion  |  The game will be worked on afterwards, outside of current scope  |
+|  Priority  |    |
+
 ### Longevity Requirements
 
+|  ID  4.21|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  A match of the game must have a play time of at least fifteen minutes  |
+|  Rationale  |  The final product must be playable for fifteen minutes for the graded demo  |
+|  Fit Criterion  |  The player will be able to set up their characters(skills or decks), then potentially play through 3 floors, and potentially the final boss (Assuming attackers don't die and lose prematurely).   |
+|  Priority  |  Very high  |
 
 ## Operational and Environmental Requirements
-- As with the other requirements, include ID, related PUC, Originator, 
-Description, Rationale, Fit Criterion, and Priority.
 
 ### Release Requirements
 Ex. Hardware, audio levels, lighting levels, etc.
 
-### Expected Physical Environment
+|  ID  4.22|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The game will run on Windows (windows 7 and up) or Linux desktops with a graphic card of GTX 550 (or equivalent) or higher |
+|  Rationale  |    |
+|  Fit Criterion  |    |
+|  Priority  |  High  |
 
+
+|  ID  4.23|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The user must have a monitor supporting 1280 minimum resolution |
+|  Rationale  |  1280 minimum resolution will support majority of users  |
+|  Fit Criterion  |  A person with a 1920 resolution will be able to easily launch and play the game  |
+|  Priority  |  High|
+
+|  ID  4.24|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The user must have some form of audio device for the full experience |
+|  Rationale  |  Audio and music from the game is important to the gameplay experience  |
+|  Fit Criterion  |  A person with speakers or headphones will be able to hear sounds from the game  |
+|  Priority  |    |
+
+### Expected Physical Environment
+|  ID  4.25|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  | The user will be sitting at a computer in an indoor environment  |
+|  Rationale  |  It can reasonably be assumed that players will be playing from an indoor environment on a desktop or laptop  |
+|  Fit Criterion  |  A person will sit at a desktop at home to play this game  |
+|  Priority  |  Medium  |
 
 ## Maintainability and Support Requirements
 
@@ -497,7 +547,11 @@ Ex. Hardware, audio levels, lighting levels, etc.
 
 ### Supportability Requirements
 
+This game does not contain any supportability requirements outside of tutorials or tips in-game.
+
 ### Adaptability Requirements
+
+This game does not have any adaptability requirements. It only needs to run on its expected platform of Windows (windows 7 and up) and Linux.
 
 
 ## Security Requirements
