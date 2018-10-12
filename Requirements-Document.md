@@ -182,7 +182,7 @@ Description, Rationale, Fit Criterion, and Priority.
 |  Fit Criterion  |  After creation, players will have created a "unique" character that suits their style |
 |  Priority  |  High  |
 
-|  ID  4.3|  Type  Non-Functional|
+|  ID  4.4|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The user interface in-match should be simple, and not screen-space intensive  |
@@ -195,7 +195,7 @@ Description, Rationale, Fit Criterion, and Priority.
 
 #### Audio
 
-|  ID  4.4|  Type  Non-Functional|
+|  ID  4.5|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |    |
@@ -206,7 +206,7 @@ Description, Rationale, Fit Criterion, and Priority.
 
 #### Visual (Models, Sprites, Menu icons, etc.)
 
-|  ID  4.5|  Type  Non-Functional|
+|  ID  4.6|  Type  Non-Functional|
 |------------|----------------|
 |  Description  |    |
 |  PUC  | Originator |
@@ -218,7 +218,7 @@ Description, Rationale, Fit Criterion, and Priority.
 
 ### Ease of Use Requirements
 
-|  ID  4.6|  Type  Non-Functional|
+|  ID  4.7|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The user interface in-match should be quick and easy to use  |
@@ -229,7 +229,7 @@ Description, Rationale, Fit Criterion, and Priority.
 ### Personalization Requirements
 - Ex. Changing video/audio settings, character customization, etc.
 
-|  ID  4.7|  Type  Non-Functional|
+|  ID  4.8|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  Attackers will be able to customize their character to suit their style of playing  |
@@ -237,7 +237,7 @@ Description, Rationale, Fit Criterion, and Priority.
 |  Fit Criterion  |  Attacking characters will be able to choose different skills before the game starts, as well as customize it further as the game progresses.  |
 |  Priority  |  Very High  |
 
-|  ID  4.8|  Type  Non-Functional|
+|  ID  4.9|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  Defenders will be able to customize their character to suit their style of playing  |
@@ -245,7 +245,7 @@ Description, Rationale, Fit Criterion, and Priority.
 |  Fit Criterion  |  Defending player will be able to draft a deck that will change how the defender plays  |
 |  Priority  |  Very High  |
 
-|  ID  4.9|  Type  Non-Functional|
+|  ID  4.10|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The player will be able to change video and audio settings  |
@@ -253,7 +253,7 @@ Description, Rationale, Fit Criterion, and Priority.
 |  Fit Criterion  |  The menu setting before match starts will allow players to change video and audio settings  |
 |  Priority  |  Medium  |
 
-|  ID  4.10|  Type  Non-Functional|
+|  ID  4.11|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The system will be able to change video and audio settings  |
@@ -263,7 +263,7 @@ Description, Rationale, Fit Criterion, and Priority.
 
 ### Learning Requirements
 
-|  ID  4.11|  Type  Non-Functional|
+|  ID  4.12|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The game should be attractive to more competitive gamers  |
@@ -273,7 +273,7 @@ Description, Rationale, Fit Criterion, and Priority.
 
 ### Understandability and Politeness Requirements
 
-|  ID  4.12|  Type  Non-Functional|
+|  ID  4.13|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The game and all its mechanics will be understandable by user, through natural intuition or in-game tutorials/hints  |
@@ -282,7 +282,7 @@ Description, Rationale, Fit Criterion, and Priority.
 |  Priority  |  High  |
 
 ### Accessibility Requirements
-|  ID  4.13|  Type  Non-Functional|
+|  ID  4.14|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  | The game will be accessible through any desktop OS   |
@@ -294,152 +294,15 @@ Description, Rationale, Fit Criterion, and Priority.
 
 ### Speed and Latency Requirements
 
-|  ID  4.14|  Type  Non-Functional|
+|  ID  4.15|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
-|  Description  |  The game will update in real time the actions of all players  |
+|  Description  |  The game will update in real time corresponding to actions of all players  |
 |  Rationale  |  To make sure the game is fair, all players must always see the same current state of the game  |
 |  Fit Criterion  |  All players will see the same current state of the game, although not necessarily the same view of it  |
 |  Priority  |  Very High  |
 
-|  ID  4.1|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game model should be high-fantasy-like, while looking real and plausible  |
-|  Rationale  |  The game should look like a high-fantasy setting, while looking like it could actually exist  |
-|  Fit Criterion  |  Users relate the graphics to Lord of the Rings game  |
-|  Priority  |  Medium  |
-
-### Style Requirements
-|  ID  4.2|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game should have an adventurous exploration feel  |
-|  Rationale  |  The game should provide excitement through the suspense of exploration  |
-|  Fit Criterion  |  The map will have both rewards, and punishment deciding on what the player does  |
-|  Priority  |  Very high  |
-
-|  ID  4.3|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The characters should be undefined  |
-|  Rationale  |  Players should be allow to "create" and customize their characters to fit their own style of playing.|
-|  Fit Criterion  |  After creation, players will have created a "unique" character that suits their style |
-|  Priority  |  High  |
-
-|  ID  4.3|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The user interface in-match should be simple, and not screen-space intensive  |
-|  Rationale  |  The game should provide just enough UI to let the player know how to play, and not distract them  |
-|  Fit Criterion  |  The game will use generic-based icons/buttons that have obvious usage, as well as making sure it's just big enough to be easily usable  |
-|  Priority  |  High  |
-
-### Requisite Assets 
-- List all required assets with rationale
-
-#### Audio
-
-|  ID  4.4|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |    |
-|  Rationale  |    |
-|  Fit Criterion  |    |
-|  Priority  |    |
-|  Number Required  |    |
-
-#### Visual (Models, Sprites, Menu icons, etc.)
-
-|  ID  4.5|  Type  Non-Functional|
-|------------|----------------|
-|  Description  |    |
-|  PUC  | Originator |
-|  Rationale  |    |
-|  Fit Criterion  |    |
-|  Priority  |    |
-
-## Usability and Humanity Requirements
-
-### Ease of Use Requirements
-
-|  ID  4.6|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The user interface in-match should be quick and easy to use  |
-|  Rationale  |  In a real time competitive game, players should be able to quickly execute any required actions easily  |
-|  Fit Criterion  |  Most controls available to both attacker and defender will have a use-depth of 1, or 2 at most. This way the player will not have to perform more than 1 (or 2) actions to execute an action in game  |
-|  Priority  |  High  |
-
-### Personalization Requirements
-- Ex. Changing video/audio settings, character customization, etc.
-
-|  ID  4.7|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  Attackers will be able to customize their character to suit their style of playing  |
-|  Rationale  |  The attackers should be made to feel like they are actually "exploring" themselves, so their created character should represent a persona of them self  |
-|  Fit Criterion  |  Attacking characters will be able to choose different skills before the game starts, as well as customize it further as the game progresses.  |
-|  Priority  |  Very High  |
-
-|  ID  4.8|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  Defenders will be able to customize their character to suit their style of playing  |
-|  Rationale  |  The defenders should be made to feel like they are the "evil final boss" themselves, so their created character should represent of a persona of them self  |
-|  Fit Criterion  |  Defending player will be able to draft a deck that will change how the defender plays  |
-|  Priority  |  Very High  |
-
-|  ID  4.9|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The player will be able to change video and audio settings  |
-|  Rationale  |  Players should be able to customize the game to their preference  |
-|  Fit Criterion  |  The menu setting before match starts will allow players to change video and audio settings  |
-|  Priority  |  Medium  |
-
-|  ID  4.10|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The system will be able to change video and audio settings  |
-|  Rationale  |  If a player changes settings, it can be assumed the player would want the same settings the next time they play the game  |
-|  Fit Criterion  |  The game will save a default start-up setting state  |
-|  Priority  |  High  |
-
-### Learning Requirements
-
-|  ID  4.11|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game should be attractive to more competitive gamers  |
-|  Rationale  |  In order to have a fun game where players compete against each other, it should be expected that players are willing to learn and improve to win  |
-|  Fit Criterion  |  Players will find the game more interesting, the more they learn on how to play the game well  |
-|  Priority  |  Very high  |
-
-### Understandability and Politeness Requirements
-
-|  ID  4.12|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game and all its mechanics will be understandable by user, through natural intuition or in-game tutorials/hints  |
-|  Rationale  |  Users should not have to rely on external sources to play the game properly  |
-|  Fit Criterion  |  Users will be able to play the game without an external source of information  |
-|  Priority  |  High  |
-
-### Accessibility Requirements
-|  ID  4.13|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  | The game will be accessible through most modern desktop, running windows (windows 7 and up) or linux   |
-|  Rationale  |  It can be reasonably assumed that this would target a good portion of gamers |
-|  Fit Criterion  |  A windows or linux desktop user will be able to launch and play this game |
-|  Priority  |  Medium  |
-
-## Performance Requirements
-
-### Speed and Latency Requirements
-
-|  ID  4.15|  Type  Non-Functional|
+|  ID  4.16|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  Actions performed by player must execute within the game world in real time instantly  |
@@ -447,7 +310,7 @@ Description, Rationale, Fit Criterion, and Priority.
 |  Fit Criterion  |  Actions of characters in game is based directly on the player's input  |
 |  Priority  |  Very High  |
 
-|  ID  4.1|6  Type  Non-Functional|
+|  ID  4.17|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The current view of each player should be rendered within a quarter of a second  |
@@ -455,7 +318,7 @@ Description, Rationale, Fit Criterion, and Priority.
 |  Fit Criterion  |  When a player's view changed, the new view is immediately available  |
 |  Priority  |  Very high  |
 
-|  ID  4.17|  Type  Non-Functional|
+|  ID  4.18|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  Defeated enemies / consumed resources on map will be removed after 10 seconds  |
@@ -465,7 +328,7 @@ Description, Rationale, Fit Criterion, and Priority.
 
 ### Precision or Accuracy Requirements
 
-|  ID  4.18|  Type  Non-Functional|
+|  ID  4.19|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  inputs performed by user that correspond to an in-game action should accurately and consistently be translated to some in-game action  |
@@ -483,7 +346,7 @@ This game does not have any robustness or fault tolerance requirements
 
 ### Capacity Requirements
 
-|  ID  4.19|  Type  Non-Functional|
+|  ID  4.20|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The system should be able to handle 3 attacker characters, the floor they're currently on, as well as enemies or traps that number up to 30 are present  |
@@ -493,7 +356,7 @@ This game does not have any robustness or fault tolerance requirements
 
 ### Scalability and Extensibility Requirements
 
-|  ID  4.20|  Type  Non-Functional|
+|  ID  4.21|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The game should logically allow for upgrades and new features in the future  |
@@ -503,7 +366,7 @@ This game does not have any robustness or fault tolerance requirements
 
 ### Longevity Requirements
 
-|  ID  4.21|  Type  Non-Functional|
+|  ID  4.22|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  A match of the game must have a play time of at least fifteen minutes  |
@@ -516,7 +379,7 @@ This game does not have any robustness or fault tolerance requirements
 ### Release Requirements
 Ex. Hardware, audio levels, lighting levels, etc.
 
-|  ID  4.22|  Type  Non-Functional|
+|  ID  4.23|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The game will run on Windows (windows 7 and up) or Linux desktops with a graphic card of GTX 550 (or equivalent) or higher |
@@ -525,7 +388,7 @@ Ex. Hardware, audio levels, lighting levels, etc.
 |  Priority  |  High  |
 
 
-|  ID  4.23|  Type  Non-Functional|
+|  ID  4.24|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The user must have a monitor supporting 1280 minimum resolution |
@@ -533,7 +396,7 @@ Ex. Hardware, audio levels, lighting levels, etc.
 |  Fit Criterion  |  A person with a 1920 resolution will be able to easily launch and play the game  |
 |  Priority  |  High|
 
-|  ID  4.24|  Type  Non-Functional|
+|  ID  4.25|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The user must have some form of audio device for the full experience |
@@ -542,7 +405,7 @@ Ex. Hardware, audio levels, lighting levels, etc.
 |  Priority  |    |
 
 ### Expected Physical Environment
-|  ID  4.25|  Type  Non-Functional|
+|  ID  4.26|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  | The user will be sitting at a computer in an indoor environment  |
@@ -567,7 +430,7 @@ This game does not have any adaptability requirements. It only needs to run on i
 
 ## Security Requirements
 
-|  ID  4.26|  Type  Non-Functional|
+|  ID  4.27|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The game will not allow players to modify any in-game data, attributes, or properties that they were not meant to  |
@@ -577,7 +440,7 @@ This game does not have any adaptability requirements. It only needs to run on i
 
 ## Cultural Requirements
 
-|  ID  4.27|  Type  Non-Functional|
+|  ID  4.28|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The product will not purposefully be offensive to any religious or ethnic group  |
@@ -589,7 +452,7 @@ This game does not have any adaptability requirements. It only needs to run on i
 
 ### Compliance Requirements
 
-|  ID  4.28|  Type  Non-Functional|
+|  ID  4.29|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The game will follow all terms and conditions set by Unity  |
@@ -597,7 +460,7 @@ This game does not have any adaptability requirements. It only needs to run on i
 |  Fit Criterion  |  Unity terms and conditions will be followed  |
 |  Priority  |  Very high  |
 
-|  ID  4.29|  Type  Non-Functional|
+|  ID  4.30|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The game will follow all terms and conditions set out by the course and McMaster University's academic integrity regulations  |
@@ -605,7 +468,7 @@ This game does not have any adaptability requirements. It only needs to run on i
 |  Fit Criterion  |  The rules and regulations will be followed  |
 |  Priority  |    |
 
-|  ID  4.30|  Type  Non-Functional|
+|  ID  4.31|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The game will follow all terms and conditions of the Creative Commons License  |
@@ -615,14 +478,13 @@ This game does not have any adaptability requirements. It only needs to run on i
 
 ### Standards Requirements
 
-|  ID  4.31|  Type  Non-Functional|
+|  ID  4.32|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |  The game will follow standards set by Professor Carette  |
 |  Rationale  |  Professor Carette has expected standards for the finished product  |
 |  Fit Criterion  |  The game will follow standards set by Professor Carette  |
 |  Priority  |  Very high  |
-
 
 <!-- 5. PROJECT ISSUES -->
 
