@@ -125,6 +125,7 @@ Description, Rationale, Fit Criterion, and Priority.
 |  Description  |    |
 |  Rationale  |    |
 |  Fit Criterion  |    |
+|------------|----------------|----------------|
 |  Priority  |Satisfaction |Dissatisfaction|
 
 ### Core Mechanics
