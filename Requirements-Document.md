@@ -288,18 +288,193 @@ Description, Rationale, Fit Criterion, and Priority.
 |  ID  4.14|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
+|  Description  |  The game will update in real time the actions of all players  |
+|  Rationale  |  To make sure the game is fair, all players must always see the same current state of the game  |
+|  Fit Criterion  |  All players will see the same current state of the game, although not necessarily the same view of it  |
+|  Priority  |  Very High  |
+
+|  ID  4.1|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The game model should be high-fantasy-like, while looking real and plausible  |
+|  Rationale  |  The game should look like a high-fantasy setting, while looking like it could actually exist  |
+|  Fit Criterion  |  Users relate the graphics to Lord of the Rings game  |
+|  Priority  |  Medium  |
+
+### Style Requirements
+|  ID  4.2|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The game should have an adventurous exploration feel  |
+|  Rationale  |  The game should provide excitement through the suspense of exploration  |
+|  Fit Criterion  |  The map will have both rewards, and punishment deciding on what the player does  |
+|  Priority  |  Very high  |
+
+|  ID  4.3|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The characters should be undefined  |
+|  Rationale  |  Players should be allow to "create" and customize their characters to fit their own style of playing.|
+|  Fit Criterion  |  After creation, players will have created a "unique" character that suits their style |
+|  Priority  |  High  |
+
+|  ID  4.3|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The user interface in-match should be simple, and not screen-space intensive  |
+|  Rationale  |  The game should provide just enough UI to let the player know how to play, and not distract them  |
+|  Fit Criterion  |  The game will use generic-based icons/buttons that have obvious usage, as well as making sure it's just big enough to be easily usable  |
+|  Priority  |  High  |
+
+### Requisite Assets 
+- List all required assets with rationale
+
+#### Audio
+
+|  ID  4.4|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
 |  Description  |    |
 |  Rationale  |    |
 |  Fit Criterion  |    |
 |  Priority  |    |
+|  Number Required  |    |
+
+#### Visual (Models, Sprites, Menu icons, etc.)
+
+|  ID  4.5|  Type  Non-Functional|
+|------------|----------------|
+|  Description  |    |
+|  PUC  | Originator |
+|  Rationale  |    |
+|  Fit Criterion  |    |
+|  Priority  |    |
+
+## Usability and Humanity Requirements
+
+### Ease of Use Requirements
+
+|  ID  4.6|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The user interface in-match should be quick and easy to use  |
+|  Rationale  |  In a real time competitive game, players should be able to quickly execute any required actions easily  |
+|  Fit Criterion  |  Most controls available to both attacker and defender will have a use-depth of 1, or 2 at most. This way the player will not have to perform more than 1 (or 2) actions to execute an action in game  |
+|  Priority  |  High  |
+
+### Personalization Requirements
+- Ex. Changing video/audio settings, character customization, etc.
+
+|  ID  4.7|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  Attackers will be able to customize their character to suit their style of playing  |
+|  Rationale  |  The attackers should be made to feel like they are actually "exploring" themselves, so their created character should represent a persona of them self  |
+|  Fit Criterion  |  Attacking characters will be able to choose different skills before the game starts, as well as customize it further as the game progresses.  |
+|  Priority  |  Very High  |
+
+|  ID  4.8|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  Defenders will be able to customize their character to suit their style of playing  |
+|  Rationale  |  The defenders should be made to feel like they are the "evil final boss" themselves, so their created character should represent of a persona of them self  |
+|  Fit Criterion  |  Defending player will be able to draft a deck that will change how the defender plays  |
+|  Priority  |  Very High  |
+
+|  ID  4.9|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The player will be able to change video and audio settings  |
+|  Rationale  |  Players should be able to customize the game to their preference  |
+|  Fit Criterion  |  The menu setting before match starts will allow players to change video and audio settings  |
+|  Priority  |  Medium  |
+
+|  ID  4.10|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The system will be able to change video and audio settings  |
+|  Rationale  |  If a player changes settings, it can be assumed the player would want the same settings the next time they play the game  |
+|  Fit Criterion  |  The game will save a default start-up setting state  |
+|  Priority  |  High  |
+
+### Learning Requirements
+
+|  ID  4.11|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The game should be attractive to more competitive gamers  |
+|  Rationale  |  In order to have a fun game where players compete against each other, it should be expected that players are willing to learn and improve to win  |
+|  Fit Criterion  |  Players will find the game more interesting, the more they learn on how to play the game well  |
+|  Priority  |  Very high  |
+
+### Understandability and Politeness Requirements
+
+|  ID  4.12|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The game and all its mechanics will be understandable by user, through natural intuition or in-game tutorials/hints  |
+|  Rationale  |  Users should not have to rely on external sources to play the game properly  |
+|  Fit Criterion  |  Users will be able to play the game without an external source of information  |
+|  Priority  |  High  |
+
+### Accessibility Requirements
+|  ID  4.13|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  | The game will be accessible through any desktop OS   |
+|  Rationale  |  It can be reasonably assumed that this would target a good portion of gamers |
+|  Fit Criterion  |  The will be distributed through a desktop game distributor (like Steam)  |
+|  Priority  |  Medium  |
+
+## Performance Requirements
+
+### Speed and Latency Requirements
+
+|  ID  4.15|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  Actions performed by player must execute within the game world in real time instantly  |
+|  Rationale  |  To be a real time adventure games, actions in the real world must directly translate to in-game  |
+|  Fit Criterion  |  Actions of characters in game is based directly on the player's input  |
+|  Priority  |  Very High  |
+
+|  ID  4.1|6  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The current view of each player should be rendered within a quarter of a second  |
+|  Rationale  |  To avoid latency/discrepancies between what players see, the view that each player sees should be rendered quickly |
+|  Fit Criterion  |  When a player's view changed, the new view is immediately available  |
+|  Priority  |  Very high  |
+
+|  ID  4.17|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  Defeated enemies / consumed resources on map will be removed after 10 seconds  |
+|  Rationale  |  The game should clear out unnecessary assets to both not clog up the user's screen, as well as free in-game resources   |
+|  Fit Criterion  |  If a monster is defeated, or an item is consumed, it is removed from the playing field  |
+|  Priority  |  Medium  |
 
 ### Precision or Accuracy Requirements
 
+|  ID  4.1|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  inputs performed by user that correspond to an in-game action should accurately and consistently be translated to some in-game action  |
+|  Rationale  |  In order to make the game feel smooth and fair, players should be able to accurately perform actions, and expect an expected outcome  |
+|  Fit Criterion  |  A player that holds 'W' for 2 seconds will always move the same distance in-game assuming no in-game stat modifier is applied  |
+|  Priority  |  Very High  |
+
 ### Reliability and Availability Requirements
+
+This game does not have any reliability or availability requirements.
 
 ### Robustness or Fault Tolerance Requirements
 
+This game does not have any robustness or fault tolerance requirements
+
 ### Capacity Requirements
+
+
 
 ### Scalability and Extensibility Requirements
 
