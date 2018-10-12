@@ -121,13 +121,13 @@ The budget constraint for the development of the game is $200 for possible purch
 Description, Rationale, Fit Criterion, and Priority.
 ### Appearance Requirements
 |  ID:  |  Type  |
-|------------|----------------|----------------|
+|------------|----------------|
 |  Description  |    |
 |  Rationale  |    |
 |  Fit Criterion  |    |
-
-|  Priority  |Satisfaction |Dissatisfaction|
-
+|  Priority  |
+|Satisfaction |
+|Dissatisfaction|
 ### Core Mechanics
 - Functional reqs related to the core mechanics of your game
 
