@@ -176,9 +176,9 @@ Description, Rationale, Fit Criterion, and Priority.
 |  ID  4.3|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
-|  Description  |  The user interface in-match should be quick and easy to use  |
-|  Rationale  |  In a real time competitive game, players should be able to quickly execute any required actions easily  |
-|  Fit Criterion  |  Most controls available to both attacker and defender will have a use-depth of 1, or 2 at most. This way the player will not have to perform more than 1 (or 2) actions to execute an action in game  |
+|  Description  |  The user interface in-match should be simple, and not screen-space intensive  |
+|  Rationale  |  The game should provide just enough UI to let the player know how to play, and not distract them  |
+|  Fit Criterion  |  The game will use generic-based icons/buttons that have obvious usage, as well as making sure it's just big enough to be easily usable  |
 |  Priority  |  High  |
 
 ### Requisite Assets 
@@ -207,32 +207,91 @@ Description, Rationale, Fit Criterion, and Priority.
 
 ## Usability and Humanity Requirements
 
+### Ease of Use Requirements
+
 |  ID  4.6|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The user interface in-match should be quick and easy to use  |
+|  Rationale  |  In a real time competitive game, players should be able to quickly execute any required actions easily  |
+|  Fit Criterion  |  Most controls available to both attacker and defender will have a use-depth of 1, or 2 at most. This way the player will not have to perform more than 1 (or 2) actions to execute an action in game  |
+|  Priority  |  High  |
+
+### Personalization Requirements
+- Ex. Changing video/audio settings, character customization, etc.
+
+|  ID  4.7|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  Attackers will be able to customize their character to suit their style of playing  |
+|  Rationale  |  The attackers should be made to feel like they are actually "exploring" themselves, so their created character should represent a persona of them self  |
+|  Fit Criterion  |  Attacking characters will be able to choose different skills before the game starts, as well as customize it further as the game progresses.  |
+|  Priority  |  Very High  |
+
+|  ID  4.8|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  Defenders will be able to customize their character to suit their style of playing  |
+|  Rationale  |  The defenders should be made to feel like they are the "evil final boss" themselves, so their created character should represent of a persona of them self  |
+|  Fit Criterion  |  Defending player will be able to draft a deck that will change how the defender plays  |
+|  Priority  |  Very High  |
+
+|  ID  4.9|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The player will be able to change video and audio settings  |
+|  Rationale  |  Players should be able to customize the game to their preference  |
+|  Fit Criterion  |  The menu setting before match starts will allow players to change video and audio settings  |
+|  Priority  |  Medium  |
+
+|  ID  4.10|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The system will be able to change video and audio settings  |
+|  Rationale  |  If a player changes settings, it can be assumed the player would want the same settings the next time they play the game  |
+|  Fit Criterion  |  The game will save a default start-up setting state  |
+|  Priority  |  High  |
+
+### Learning Requirements
+
+|  ID  4.11|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The game should be attractive to more competitive gamers  |
+|  Rationale  |  In order to have a fun game where players compete against each other, it should be expected that players are willing to learn and improve to win  |
+|  Fit Criterion  |  Players will find the game more interesting, the more they learn on how to play the game well  |
+|  Priority  |  Very high  |
+
+### Understandability and Politeness Requirements
+
+|  ID  4.12|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  |  The game and all its mechanics will be understandable by user, through natural intuition or in-game tutorials/hints  |
+|  Rationale  |  Users should not have to rely on external sources to play the game properly  |
+|  Fit Criterion  |  Users will be able to play the game without an external source of information  |
+|  Priority  |  High  |
+
+### Accessibility Requirements
+|  ID  4.13|  Type  Non-Functional|
+|------------|----------------|
+|  PUC  | Originator |
+|  Description  | The game will be accessible through any desktop OS   |
+|  Rationale  |  It can be reasonably assumed that this would target a good portion of gamers |
+|  Fit Criterion  |  The will be distributed through a desktop game distributor (like Steam)  |
+|  Priority  |  Medium  |
+
+## Performance Requirements
+
+### Speed and Latency Requirements
+
+|  ID  4.14|  Type  Non-Functional|
 |------------|----------------|
 |  PUC  | Originator |
 |  Description  |    |
 |  Rationale  |    |
 |  Fit Criterion  |    |
 |  Priority  |    |
-
-
-### Ease of Use Requirements
-
-### Personalization Requirements
-- Ex. Changing video/audio settings, character customization, etc.
-
-### Learning Requirements
-
-### Understandability and Politeness Requirements
-
-### Accessibility Requirements
-
-
-## Performance Requirements
-- As with the other requirements, include ID, related PUC, Originator, 
-Description, Rationale, Fit Criterion, and Priority.
-
-### Speed and Latency Requirements
 
 ### Precision or Accuracy Requirements
 
