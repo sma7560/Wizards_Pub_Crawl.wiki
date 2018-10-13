@@ -6,7 +6,8 @@
 
 **Course**: Software Engineering 4GP6
 
-<!-- 1. PROJECT DRIVERS -->
+<!-- ------------------------------------------------------------------------------------------------------------- -->
+<!-- 1. PROJECT DRIVERS @SusanSuY -->
 
 ## The Purpose of the Project
 
@@ -87,426 +88,430 @@ The budget constraint for the development of the game is $200 for possible purch
 * Original graphics and audio are not required for the making of the product. Third-party assets are acceptable for use, with appropriate credit and under proper use of its license.
 * Players of the game will run the game on the intended system with the intended input and output devices. The intended system is a device running Windows OS, the intended input devices are a keyboard and mouse or other pointing device which controls the cursor, and the intended output device is a computer monitor attached to the intended device running the game.
 
-<!-- 2. PRODUCT SCOPE -->
+<!-- ------------------------------------------------------------------------------------------------------------- -->
+<!-- 2. PRODUCT SCOPE @lawlbit -->
 
 ## The Scope of the Work
 
 ### Existing Inspirations
-- Games that inspired this one.
+- TODO: Games that inspired this one. (Feel free to add YouTube videos as you see fit? You can embed them in Markdown. -Susan)
 
 ### Context of the Work
-- Motivating factors to keep in mind during development 
-- What is expected of you, this game, etc.?
-
+- TODO: Motivating factors to keep in mind during development
+- TODO: What is expected of you, this game, etc.?
 
 ## The Scope of the Product
 
 ### Product Boundary
-- Project boundaries identify what should be included in the project as well as what should not be included. 
+- TODO: Project boundaries identify what should be included in the project as well as what should not be included. 
 
 ### Product Use Case (PUC) Table
+TODO:
+
 | PUC | PUC Name | Actor(s) | Input/Output |
 |:---:|----------|----------|--------------|
-| | | | |
+|  1  | ?        | Player   | ?            |
+|  2  | ?        | Player   | ?            |
 
 ### Individual Product Use Cases
-- Give each use case number, name, trigger condition, preconditions, procedure, and outcome.
+- TODO: Give each use case number, name, trigger condition, preconditions, procedure, and outcome.
 
-<!-- 3. FUNCTIONAL REQUIREMENTS -->
+|   PUC No. 1   | Event: ?           |
+|---------------|--------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 2   | Event: ?           |
+|---------------|--------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+<!-- ------------------------------------------------------------------------------------------------------------- -->
+<!-- 3. FUNCTIONAL REQUIREMENTS (Zihao) -->
 
 ## Functional Requirements
- Each requirement should have an ID, related PUC, Originator (who came up with it?), 
+- TODO: Each requirement should have an ID, related PUC, Originator (who came up with it?), 
 Description, Rationale, Fit Criterion, and Priority.
 
-|  ID: FR1 |  Type  |
-|------------|-------------------------------------------|
-|  PUC:  |Originator: Zihao Chen(Oct 12, 2018)  |
-|  Description  |  The game shall be able to run on all systems which can run Unity.  |
-|  Rationale  |  So our multiplatform game can provide convenience for users  |
-|  Fit Criterion  | Users start up the game and the process begins to initialize.   |
-|  Priority  |  Very High    |
-|Satisfaction |Dissatisfaction|
-
-|  ID: FR2 |  Type  |
-|------------|-------------------------------------------|
-|  PUC:  |Originator: Zihao Chen(Oct 12, 2018)  |
-|  Description  |  The game shall be able to run on all systems which can run Unity.  |
-|  Rationale  |  So our multiplatform game can provide convenience for users  |
-|  Fit Criterion  | Users start up the game and the process begins to initialize.   |
-|  Priority  |  Very High    |
-|Satisfaction |Dissatisfaction|
-### Appearance Requirements
-
+| ID: FR-1        | Type: Functional                                                  |
+|-----------------|-------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The game shall be able to run on all systems which can run Unity. |
+| Rationale       | Our multi-platform game can provide convenience for users.        |
+| Fit Criterion   | Users start up the game and the process begins to initialize.     |
+| Priority        | Very High                                                         |
 
 ### Core Mechanics
-- Functional reqs related to the core mechanics of your game
+- TODO: Functional reqs related to the core mechanics of your game
 
 #### Primary Gameplay Mode
-- FRs related to the main game mode
-- Don't forget game progression/win conditions/etc (link to high-concept if possible)
+- TODO: FRs related to the main game mode
+- TODO: Don't forget game progression/win conditions/etc (link to high-concept if possible)
 
 #### Alternate Game Modes
-- FRs related to alternate game modes if applicable
+- TODO: FRs related to alternate game modes if applicable
 
 ### Menus and other Systems
-- FRs related to other system interactions (ex. "Clicking the play button on the menu starts the game")
+- TODO: FRs related to other system interactions (ex. "Clicking the play button on the menu starts the game")
 
-<!-- 4. NON-FUNCTIONAL REQUIREMENTS -->
+<!-- ------------------------------------------------------------------------------------------------------------- -->
+<!-- 4. NON-FUNCTIONAL REQUIREMENTS @Chaozs -->
 
 ## Look and Feel Requirements
+
 ### Appearance Requirements
-|  ID  4.1|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game model should be high-fantasy-like, while looking real and plausible  |
-|  Rationale  |  The game should look like a high-fantasy setting, while looking like it could actually exist  |
-|  Fit Criterion  |  Users relate the graphics to Lord of the Rings game  |
-|  Priority  |  Medium  |
+| ID: NFR-1     | Type: Non-Functional (Look and Feel - Appearance)                                             |
+|---------------|-----------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                     |
+| Description   | The game model should be high-fantasy-like, while looking real and plausible.                 |
+| Rationale     | The game should look like a high-fantasy setting, while looking like it could actually exist. |
+| Fit Criterion | Users relate the graphics to Lord of the Rings game.                                          |
+| Priority      | Medium                                                                                        |
 
 ### Style Requirements
-|  ID  4.2|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game should have an adventurous exploration feel  |
-|  Rationale  |  The game should provide excitement through the suspense of exploration  |
-|  Fit Criterion  |  The map will have both rewards, and punishment deciding on what the player does  |
-|  Priority  |  Very high  |
+| ID: NFR-2     | Type: Non-Functional (Look and Feel - Style)                                     |
+|---------------|----------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                        |
+| Description   | The game should have an adventurous exploration feel.                            |
+| Rationale     | The game should provide excitement through the suspense of exploration.          |
+| Fit Criterion | The map will have both rewards, and punishment deciding on what the player does. |
+| Priority      | Very High                                                                        |
 
-|  ID  4.3|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The characters should be undefined  |
-|  Rationale  |  Players should be allow to "create" and customize their characters to fit their own style of playing.|
-|  Fit Criterion  |  After creation, players will have created a "unique" character that suits their style |
-|  Priority  |  High  |
+| ID: NFR-3     | Type: Non-Functional (Look and Feel - Style)                                                      |
+|---------------|---------------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
+| Description   | The characters should be undefined.                                                               |
+| Rationale     | Players should be allowed to "create" and customize their characters to fit their own play-style. |
+| Fit Criterion | After creation, players will have created a "unique" character that suits their style.            |
+| Priority      | High                                                                                              |
 
-|  ID  4.4|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The user interface in-match should be simple, and not screen-space intensive  |
-|  Rationale  |  The game should provide just enough UI to let the player know how to play, and not distract them  |
-|  Fit Criterion  |  The game will use generic-based icons/buttons that have obvious usage, as well as making sure it's just big enough to be easily usable  |
-|  Priority  |  High  |
+| ID: NFR-4     | Type: Non-Functional (Look and Feel - Style)                                                      |
+|---------------|---------------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
+| Description   | The user interface in-match should be simple, and not screen-space intensive.                     |
+| Rationale     | The game should provide just enough UI to let the player know how to play, and not distract them. |
+| Fit Criterion | The game will use generic-based icons/buttons that have obvious usage, as well as making sure it's just big enough to be easily usable. |
+| Priority      | High                                                                                              |
 
 ### Requisite Assets 
-- List all required assets with rationale
+- TODO: List all required assets with rationale
 
 #### Audio
 
-|  ID  4.5|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |    |
-|  Rationale  |    |
-|  Fit Criterion  |    |
-|  Priority  |    |
-|  Number Required  |    |
+| ID: NFR-5     | Type: Non-Functional (Requisite Assets - Audio) |
+|---------------|-------------------------------------------------|
+| PUC: ?        | Originator: ?                                   |
+| Description   | ?                                               |
+| Rationale     | ?                                               |
+| Fit Criterion | ?                                               |
+| Priority      | ?                                               |
 
 #### Visual (Models, Sprites, Menu icons, etc.)
 
-|  ID  4.6|  Type  Non-Functional|
-|------------|----------------|
-|  Description  |    |
-|  PUC  | Originator |
-|  Rationale  |    |
-|  Fit Criterion  |    |
-|  Priority  |    |
+| ID: NFR-6     | Type: Non-Functional (Requisite Assets - Visual) |
+|---------------|--------------------------------------------------|
+| PUC: ?        | Originator: ?                                    |
+| Description   | ?                                                |
+| Rationale     | ?                                                |
+| Fit Criterion | ?                                                |
+| Priority      | ?                                                |
 
 ## Usability and Humanity Requirements
 
 ### Ease of Use Requirements
 
-|  ID  4.7|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The user interface in-match should be quick and easy to use  |
-|  Rationale  |  In a real time competitive game, players should be able to quickly execute any required actions easily  |
-|  Fit Criterion  |  Most controls available to both attacker and defender will have a use-depth of 1, or 2 at most. This way the player will not have to perform more than 1 (or 2) actions to execute an action in game  |
-|  Priority  |  High  |
+| ID: NFR-7     | Type: Non-Functional (Usability and Humanity - Ease of Use)                                       |
+|---------------|---------------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
+| Description   | The user interface in-match should be quick and easy to use.                                      |
+| Rationale     | In a real time competitive game, players should be able to quickly execute any required actions easily. |
+| Fit Criterion | Most controls available to both attacker and defender will have a use-depth of 1, or 2 at most. This way the player will not have to perform more than 1 (or 2) actions to execute an action in game. |
+| Priority      | High                                                                                              |
 
 ### Personalization Requirements
-- Ex. Changing video/audio settings, character customization, etc.
 
-|  ID  4.8|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  Attackers will be able to customize their character to suit their style of playing  |
-|  Rationale  |  The attackers should be made to feel like they are actually "exploring" themselves, so their created character should represent a persona of them self  |
-|  Fit Criterion  |  Attacking characters will be able to choose different skills before the game starts, as well as customize it further as the game progresses.  |
-|  Priority  |  Very High  |
+| ID: NFR-8     | Type: Non-Functional (Usability and Humanity - Personalization)                                   |
+|---------------|---------------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
+| Description   | Attackers will be able to customize their character to suit their style of playing.               |
+| Rationale     | The attackers should be made to feel like they are actually "exploring" themselves, so their created character should represent a persona of them self |
+| Fit Criterion | Attacking characters will be able to choose different skills before the game starts, as well as customize it further as the game progresses. |
+| Priority      | Very High                                                                                         |
 
-|  ID  4.9|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  Defenders will be able to customize their character to suit their style of playing  |
-|  Rationale  |  The defenders should be made to feel like they are the "evil final boss" themselves, so their created character should represent of a persona of them self  |
-|  Fit Criterion  |  Defending player will be able to draft a deck that will change how the defender plays  |
-|  Priority  |  Very High  |
+| ID: NFR-9     | Type: Non-Functional (Usability and Humanity - Personalization)                                   |
+|---------------|---------------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
+| Description   | Defenders will be able to customize their character to suit their style of playing.               |
+| Rationale     | The defenders should be made to feel like they are the "evil final boss" themselves, so their created character should represent of a persona of them self.  |
+| Fit Criterion | Defending player will be able to draft a deck that will change how the defender plays.            |
+| Priority      | Very High                                                                                         |
 
-|  ID  4.10|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The player will be able to change video and audio settings  |
-|  Rationale  |  Players should be able to customize the game to their preference  |
-|  Fit Criterion  |  The menu setting before match starts will allow players to change video and audio settings  |
-|  Priority  |  Medium  |
+| ID: NFR-10    | Type: Non-Functional (Usability and Humanity - Personalization)                             |
+|---------------|---------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                   |
+| Description   | The player will be able to change video and audio settings.                                 |
+| Rationale     | Players should be able to customize the game to their preference.                           |
+| Fit Criterion | The menu setting before match starts will allow players to change video and audio settings. |
+| Priority      | Medium                                                                                      |
 
-|  ID  4.11|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The system will be able to change video and audio settings  |
-|  Rationale  |  If a player changes settings, it can be assumed the player would want the same settings the next time they play the game  |
-|  Fit Criterion  |  The game will save a default start-up setting state  |
-|  Priority  |  High  |
+| ID: NFR-11    | Type: Non-Functional (Usability and Humanity - Personalization)                             |
+|---------------|---------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                   |
+| Description   | The system will be able to change video and audio settings.                                 |
+| Rationale     | If a player changes settings, it can be assumed the player would want the same settings the next time they play the game. |
+| Fit Criterion | The game will save a default start-up setting state.                                        |
+| Priority      | High                                                                                        |
 
 ### Learning Requirements
 
-|  ID  4.12|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game should be attractive to more competitive gamers  |
-|  Rationale  |  In order to have a fun game where players compete against each other, it should be expected that players are willing to learn and improve to win  |
-|  Fit Criterion  |  Players will find the game more interesting, the more they learn on how to play the game well  |
-|  Priority  |  Very high  |
+| ID: NFR-12    | Type: Non-Functional (Usability and Humanity - Learning)                                         |
+|---------------|--------------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                        |
+| Description   | The game should be attractive to more competitive gamers.                                        |
+| Rationale     | In order to have a fun game where players compete against each other, it should be expected that players are willing to learn and improve to win.  |
+| Fit Criterion | Players will find the game more interesting, the more they learn on how to play the game well.   |
+| Priority      | Very High                                                                                        |
 
 ### Understandability and Politeness Requirements
 
-|  ID  4.13|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game and all its mechanics will be understandable by user, through natural intuition or in-game tutorials/hints  |
-|  Rationale  |  Users should not have to rely on external sources to play the game properly  |
-|  Fit Criterion  |  Users will be able to play the game without an external source of information  |
-|  Priority  |  High  |
+| ID: NFR-13    | Type: Non-Functional (Usability and Humanity - Understandability and Politeness)                 |
+|---------------|--------------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                        |
+| Description   | The game and all its mechanics will be understandable by user, through natural intuition or in-game tutorials/hints. |
+| Rationale     | Users should not have to rely on external sources to play the game properly.                     |
+| Fit Criterion | Users will be able to play the game without an external source of information.                   |
+| Priority      | High                                                                                             |
 
 ### Accessibility Requirements
-|  ID  4.14|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  | The game will be accessible through any desktop OS   |
-|  Rationale  |  It can be reasonably assumed that this would target a good portion of gamers |
-|  Fit Criterion  |  The will be distributed through a desktop game distributor (like Steam)  |
-|  Priority  |  Medium  |
+| ID: NFR-14    | Type: Non-Functional (Usability and Humanity - Accessibility)                 |
+|---------------|-------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                     |
+| Description   | The game will be accessible through any desktop OS.                           |
+| Rationale     | It can be reasonably assumed that this would target a good portion of gamers. |
+| Fit Criterion | The will be distributed through a desktop game distributor (like Steam).      |
+| Priority      | Medium                                                                        |
 
 ## Performance Requirements
 
 ### Speed and Latency Requirements
 
-|  ID  4.15|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game will update in real time corresponding to actions of all players  |
-|  Rationale  |  To make sure the game is fair, all players must always see the same current state of the game  |
-|  Fit Criterion  |  All players will see the same current state of the game, although not necessarily the same view of it  |
-|  Priority  |  Very High  |
+| ID: NFR-15    | Type: Non-Functional (Performance - Speed and Latency)                                                 |
+|---------------|--------------------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                              |
+| Description   | The game will update in real time corresponding to actions of all players.                             |
+| Rationale     | To make sure the game is fair, all players must always see the same current state of the game.         |
+| Fit Criterion | All players will see the same current state of the game, although not necessarily the same view of it. |
+| Priority      | Very High                                                                                              |
 
-|  ID  4.16|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  Actions performed by player must execute within the game world in real time instantly  |
-|  Rationale  |  To be a real time adventure games, actions in the real world must directly translate to in-game  |
-|  Fit Criterion  |  Actions of characters in game is based directly on the player's input  |
-|  Priority  |  Very High  |
+| ID: NFR-16    | Type: Non-Functional (Speed and Latency)                                                          |
+|---------------|---------------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
+| Description   | Actions performed by player must execute within the game world in real time instantly.            |
+| Rationale     | To be a real time adventure games, actions in the real world must directly translate to in-game.  |
+| Fit Criterion | Actions of characters in game is based directly on the player's input.                            |
+| Priority      | Very High                                                                                         |
 
-|  ID  4.17|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The current view of each player should be rendered within a quarter of a second  |
-|  Rationale  |  To avoid latency/discrepancies between what players see, the view that each player sees should be rendered quickly |
-|  Fit Criterion  |  When a player's view changed, the new view is immediately available  |
-|  Priority  |  Very high  |
+| ID: NFR-17    | Type: Non-Functional (Speed and Latency)                                           |
+|---------------|------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                          |
+| Description   | The current view of each player should be rendered within a quarter of a second.   |
+| Rationale     | To avoid latency/discrepancies between what players see, the view that each player sees should be rendered quickly. |
+| Fit Criterion | When a player's view changed, the new view is immediately available.               |
+| Priority      | Very High                                                                          |
 
-|  ID  4.18|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  Defeated enemies / consumed resources on map will be removed after 10 seconds  |
-|  Rationale  |  The game should clear out unnecessary assets to both not clog up the user's screen, as well as free in-game resources   |
-|  Fit Criterion  |  If a monster is defeated, or an item is consumed, it is removed from the playing field  |
-|  Priority  |  Medium  |
+| ID: NFR-18    | Type: Non-Functional (Speed and Latency)                                                 |
+|---------------|------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                |
+| Description   | Defeated enemies / consumed resources on map will be removed after 10 seconds.           |
+| Rationale     | The game should clear out unnecessary assets to both not clog up the user's screen, as well as free in-game resources. |
+| Fit Criterion | If a monster is defeated, or an item is consumed, it is removed from the playing field.  |
+| Priority      | Medium                                                                                   |
 
 ### Precision or Accuracy Requirements
 
-|  ID  4.19|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  inputs performed by user that correspond to an in-game action should accurately and consistently be translated to some in-game action  |
-|  Rationale  |  In order to make the game feel smooth and fair, players should be able to accurately perform actions, and expect an expected outcome  |
-|  Fit Criterion  |  A player that holds 'W' for 2 seconds will always move the same distance in-game assuming no in-game stat modifier is applied  |
-|  Priority  |  Very High  |
+| ID: NFR-19    | Type: Non-Functional (Precision or Accuracy)                                             |
+|---------------|------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                |
+| Description   | Inputs performed by user that correspond to an in-game action should accurately and consistently be translated to some in-game action. |
+| Rationale     | In order to make the game feel smooth and fair, players should be able to accurately perform actions, and expect an expected outcome. |
+| Fit Criterion | A player that holds 'W' for 2 seconds will always move the same distance in-game assuming no in-game stat modifier is applied. |
+| Priority      | Very High                                                                                |
 
 ### Reliability and Availability Requirements
 
-This game does not have any reliability or availability requirements.
+The game does not have any reliability or availability requirements.
 
 ### Robustness or Fault Tolerance Requirements
 
-This game does not have any robustness or fault tolerance requirements
+The game does not have any robustness or fault tolerance requirements.
 
 ### Capacity Requirements
 
-|  ID  4.20|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The system should be able to handle 3 attacker characters, the floor they're currently on, as well as enemies or traps that number up to 30 are present  |
-|  Rationale  |  The system should be expected to handle the greatest possible of character/npc/item spawns   |
-|  Fit Criterion  |  The game currently has 3 characters, and 30 different rendered things in the current map without showing noticeable signs of game latency or performance issues. |
-|  Priority  |  High  |
+| ID: NFR-20    | Type: Non-Functional (Capacity)                                                              |
+|---------------|----------------------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                                    |
+| Description   | The system should be able to handle 3 attacker characters, the floor they're currently on, as well as enemies or traps that number up to 30 are present. |
+| Rationale     | The system should be expected to handle the greatest possible of character/npc/item spawns.  |
+| Fit Criterion | The game currently has 3 characters, and 30 different rendered things in the current map without showing noticeable signs of game latency or performance issues. |
+| Priority      | High                                                                                         |
 
 ### Scalability and Extensibility Requirements
 
-|  ID  4.21|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game should logically allow for upgrades and new features in the future  |
-|  Rationale  |  This game is expected to get further upgrades in future outside of current scope  |
-|  Fit Criterion  |  The game will be worked on afterwards, outside of current scope  |
-|  Priority  |    |
+| ID: NFR-21    | Type: Non-Functional (Scalability and Extensibility)                              |
+|---------------|-----------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                         |
+| Description   | The game should logically allow for upgrades and new features in the future.      |
+| Rationale     | This game is expected to get further upgrades in future outside of current scope. |
+| Fit Criterion | The game will be worked on afterwards, outside of current scope.                  |
+| Priority      | High                                                                              |
 
 ### Longevity Requirements
 
-|  ID  4.22|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  A match of the game must have a play time of at least fifteen minutes  |
-|  Rationale  |  The final product must be playable for fifteen minutes for the graded demo  |
-|  Fit Criterion  |  The player will be able to set up their characters(skills or decks), then potentially play through 3 floors, and potentially the final boss (Assuming attackers don't die and lose prematurely).   |
-|  Priority  |  Very high  |
+| ID: NFR-22    | Type: Non-Functional (Longevity)                                                  |
+|---------------|-----------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                         |
+| Description   | A match of the game must have a play time of at least fifteen minutes.            |
+| Rationale     | The final product must be playable for fifteen minutes for the graded demo.       |
+| Fit Criterion | The player will be able to set up their characters(skills or decks), then potentially play through 3 floors, and potentially the final boss (Assuming attackers don't die and lose prematurely). |
+| Priority      | Very High                                                                         |
 
 ## Operational and Environmental Requirements
 
 ### Release Requirements
-Ex. Hardware, audio levels, lighting levels, etc.
+<!-- Ex. Hardware, audio levels, lighting levels, etc. -->
 
-|  ID  4.23|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game will run on Windows (windows 7 and up) or Linux desktops with a graphic card of GTX 550 (or equivalent) or higher |
-|  Rationale  |    |
-|  Fit Criterion  |    |
-|  Priority  |  High  |
+| ID: NFR-23    | Type: Non-Functional (Release)                                                    |
+|---------------|-----------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                         |
+| Description   | The game will run on Windows (windows 7 and up) or Linux desktops with a graphic card of GTX 550 (or equivalent) or higher. |
+| Rationale     | ?                                                                                 |
+| Fit Criterion | ?                                                                                 |
+| Priority      | High                                                                              |
 
+| ID: NFR-24    | Type: Non-Functional (Release)                                                    |
+|---------------|-----------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                         |
+| Description   | The user must have a monitor supporting 1280px minimum resolution.                |
+| Rationale     | 1280 minimum resolution will support majority of users.                           |
+| Fit Criterion | A person with a 1920 resolution will be able to easily launch and play the game.  |
+| Priority      | High                                                                              |
 
-|  ID  4.24|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The user must have a monitor supporting 1280 minimum resolution |
-|  Rationale  |  1280 minimum resolution will support majority of users  |
-|  Fit Criterion  |  A person with a 1920 resolution will be able to easily launch and play the game  |
-|  Priority  |  High|
-
-|  ID  4.25|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The user must have some form of audio device for the full experience |
-|  Rationale  |  Audio and music from the game is important to the gameplay experience  |
-|  Fit Criterion  |  A person with speakers or headphones will be able to hear sounds from the game  |
-|  Priority  |    |
+| ID: NFR-25    | Type: Non-Functional (Release)                                                    |
+|---------------|-----------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                         |
+| Description   | The user must have some form of audio device for the full experience.             |
+| Rationale     | Audio and music from the game is important to the gameplay experience.            |
+| Fit Criterion | A person with speakers or headphones will be able to hear sounds from the game.   |
+| Priority      | Medium                                                                            |
 
 ### Expected Physical Environment
-|  ID  4.26|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  | The user will be sitting at a computer in an indoor environment  |
-|  Rationale  |  It can reasonably be assumed that players will be playing from an indoor environment on a desktop or laptop  |
-|  Fit Criterion  |  A person will sit at a desktop at home to play this game  |
-|  Priority  |  Medium  |
+| ID: NFR-26    | Type: Non-Functional (Physical Environment)                                       |
+|---------------|-----------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                         |
+| Description   | The user will be sitting at a computer in an indoor environment.                  |
+| Rationale     | It can reasonably be assumed that players will be playing from an indoor environment on a desktop or laptop. |
+| Fit Criterion | A person will sit at a desktop at home to play this game.                         |
+| Priority      | Medium                                                                            |
 
 ## Maintainability and Support Requirements
 
 ### Maintenance Requirements
 
-This game does not have any maintenance requirements for the scope of the graded project.
+The game does not have any maintenance requirements for the scope of the graded project.
 
 ### Supportability Requirements
 
-This game does not contain any supportability requirements outside of tutorials or tips in-game.
+The game does not contain any supportability requirements outside of tutorials or tips in-game.
 
 ### Adaptability Requirements
 
-This game does not have any adaptability requirements. It only needs to run on its expected platform of Windows (windows 7 and up) and Linux.
-
+The game does not have any adaptability requirements. It only needs to run on its expected platform of Windows (Windows 7 and up) and Linux.
 
 ## Security Requirements
 
-|  ID  4.27|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game will not allow players to modify any in-game data, attributes, or properties that they were not meant to  |
-|  Rationale  |  Cheating should be prohibited in a competitive based game  |
-|  Fit Criterion  |  An experienced player seeing an expected item/enemy/action should know what the result of it will be  |
-|  Priority  |  Very high  |
+| ID: NFR-27    | Type: Non-Functional (Security)                                                   |
+|---------------|-----------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                         |
+| Description   | The game will not allow players to modify any in-game data, attributes, or properties that they were not meant to. |
+| Rationale     | Cheating should be prohibited in a competitive based game.                        |
+| Fit Criterion | An experienced player seeing an expected item/enemy/action should know what the result of it will be. |
+| Priority      | Very High                                                                         |
 
 ## Cultural Requirements
 
-|  ID  4.28|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The product will not purposefully be offensive to any religious or ethnic group  |
-|  Rationale  |  Being offensive to any racial or religious groups will potentially limit the player base, as well as cause issues with publishing  |
-|  Fit Criterion  |    |
-|  Priority  |    |
+| ID: NFR-28    | Type: Non-Functional (Cultural)                                                   |
+|---------------|-----------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                         |
+| Description   | The product will not purposefully be offensive to any religious or ethnic group.  |
+| Rationale     | Being offensive to any racial or religious groups will potentially limit the player base, as well as cause issues with publishing.  |
+| Fit Criterion | ?                                                                                 |
+| Priority      | Very High                                                                         |
+
 
 ## Legal Requirements
 
 ### Compliance Requirements
 
-|  ID  4.29|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game will follow all terms and conditions set by Unity  |
-|  Rationale  |  Unity terms and conditions must be followed  |
-|  Fit Criterion  |  Unity terms and conditions will be followed  |
-|  Priority  |  Very high  |
+| ID: NFR-29    | Type: Non-Functional (Legal - Compliance)                   |
+|---------------|-------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                   |
+| Description   | The game will follow all terms and conditions set by Unity. |
+| Rationale     | Unity terms and conditions must be followed.                |
+| Fit Criterion | Unity terms and conditions will be followed.                |
+| Priority      | Very High                                                   |
 
-|  ID  4.30|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game will follow all terms and conditions set out by the course and McMaster University's academic integrity regulations  |
-|  Rationale  |  Course and school's regulation must be followed  |
-|  Fit Criterion  |  The rules and regulations will be followed  |
-|  Priority  |    |
+| ID: NFR-30    | Type: Non-Functional (Legal - Compliance)        |
+|---------------|--------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)        |
+| Description   | The game will follow all terms and conditions set out by the course and McMaster University's academic integrity regulations. |
+| Rationale     | Course and school's regulation must be followed. |
+| Fit Criterion | The rules and regulations will be followed.      |
+| Priority      | ?                                                |
 
-|  ID  4.31|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game will follow all terms and conditions of the Creative Commons License  |
-|  Rationale  |  The game must follow the rules and regulations of Creative Commons License  |
-|  Fit Criterion  |  The rules and regulations will be followed  |
-|  Priority  |  Very high  |
+| ID: NFR-31    | Type: Non-Functional (Legal - Compliance)                                       |
+|---------------|---------------------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                       |
+| Description   | The game will follow all terms and conditions of the Creative Commons License.  |
+| Rationale     | The game must follow the rules and regulations of Creative Commons License.     |
+| Fit Criterion | The rules and regulations will be followed.                                     |
+| Priority      | Very High                                                                       |
 
 ### Standards Requirements
 
-|  ID  4.32|  Type  Non-Functional|
-|------------|----------------|
-|  PUC  | Originator |
-|  Description  |  The game will follow standards set by Professor Carette  |
-|  Rationale  |  Professor Carette has expected standards for the finished product  |
-|  Fit Criterion  |  The game will follow standards set by Professor Carette  |
-|  Priority  |  Very high  |
+| ID: NFR-32    | Type: Non-Functional (Legal - Standards)                           |
+|---------------|--------------------------------------------------------------------|
+| PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                          |
+| Description   | The game will follow standards set by Professor Carette.           |
+| Rationale     | Professor Carette has expected standards for the finished product. |
+| Fit Criterion | The game will follow standards set by Professor Carette.           |
+| Priority      | Very High                                                          |
 
-<!-- 5. PROJECT ISSUES -->
+<!-- ------------------------------------------------------------------------------------------------------------- -->
+<!-- 5. PROJECT ISSUES @sma7560 -->
 
 ## Project Schedule
-- Break project down into a list of tasks and schedule them appropriately
-
+- TODO: Break project down into a list of tasks and schedule them appropriately
 
 ## Risks
-- Identify any risks to the success of your project or its quality
-
+- TODO: Identify any risks to the success of your project or its quality
 
 ## Costs
-- Identify any costs (money/time) necessary for you to complete your project
-
+- TODO: Identify any costs (money/time) necessary for you to complete your project
 
 ## User Documentation and Training
 
 ### User Documentation Requirements
+TODO
 
 ### Training Requirements
-
+TODO
 
 ## Waiting Room
-- Things you would like to implement if there is time
-
+- TODO: Things you would like to implement if there is time
 
 ## Ideas for Solutions
+TODO
