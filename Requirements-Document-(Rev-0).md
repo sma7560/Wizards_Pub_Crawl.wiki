@@ -142,10 +142,237 @@ Description, Rationale, Fit Criterion, and Priority.
 | ID: FR-1        | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The game shall be able to run on all systems which can run Unity. |
+| Description     | The system shall be able to run on all platforms which can run Unity. |
 | Rationale       | Our multi-platform game can provide convenience for users.        |
 | Fit Criterion   | Users start up the game and the process begins to initialize.     |
 | Priority        | Very High                                                         |
+
+| ID: FR-2        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall be able to display menus with 4 options, New game, Resume, Settings, Quit. |
+| Rationale       | So the user can easily navigate through the system       |
+| Fit Criterion   | After the game initialization, a menu is displayed and providing 4 options for system to dertemine what user request to perform.     |
+| Priority        | High                                                         |
+
+| ID: FR-3        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The character in game shall perform 2D movement from top-down camera including: Up, Down, Left, Right.  |
+| Rationale       | So the user can move the character which is esentials for the game        |
+| Fit Criterion   | Attackers could request the movement anytime during the game, defenders can only do it during the final stage.     |
+| Priority        | High                                                         |
+
+| ID: FR-4        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The attackers shall be able to switch between available hero pools when the users of attacker side is less than 3. |
+| Rationale       | So the players gain more control of Gameplay even with incomplete players number        |
+| Fit Criterion   | Attackers could request the hero switch anytime during the game, defenders could not.     |
+| Priority        | Medium                                                         |
+
+| ID: FR-5        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The players shall be able to interact with other objects during the game. |
+| Rationale       | So the user can access the other elements of game to get complete gameplay.        |
+| Fit Criterion   | Users could interact with other objects anytime during the gameplay when the objects is available     |
+| Priority        |High                                                         |
+
+| ID: FR-6        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The game shall be able to display a game map for players. |
+| Rationale       | So the user can navigate in the game world.        |
+| Fit Criterion   | Users should be able to request this service anytime during the gameplay     |
+| Priority        | High                                                         |
+
+| ID: FR-7        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The system shall be able to give the location of player in game map |
+| Rationale       | So the user know where they are in the game world.        |
+| Fit Criterion   | The system will put player's location on the map, and the map will display it     |
+| Priority        | High                                                         |
+
+| ID: FR-8        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The system shall be able to spawn minions which attack the attackers. |
+| Rationale       | So the players can respond to the minions by attacking or running away       |
+| Fit Criterion   | The system will automatically spawn minion according to pre-scripted quantity and attributes     |
+| Priority        | High                                                         |
+
+| ID: FR-9        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The minions shall be able to follow players and attack. |
+| Rationale       | So it makes the gameplay more challenging.        |
+| Fit Criterion   | The system shall know player's real time location and some minions will only attack after triggering action     |
+| Priority        | High                                                         |
+
+| ID: FR-10        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The players shall be able to open the door to access different area. |
+| Rationale       | The player will access different room or next stage so the gameplay can proceed        |
+| Fit Criterion   | The state of the doors or rooms will be changed by users' request     |
+| Priority        | High                                                         |
+
+| ID: FR-11        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                               |
+| Description     | The system shall analyze the attributes of attackers and defenders during the fight. |
+| Rationale       | So the gameplay styles have larger varieties.       |
+| Fit Criterion   | The damage and resillience will be different according to attributes     |
+| Priority        | High                                                         |
+
+| ID: FR-12        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The system shall be able to display player's attribute table|
+| Rationale       | So the players can analyze and create individual gameplay style accordingly.       |
+| Fit Criterion   | Users can access their attribute table anytime during the gameplay.     |
+| Priority        | High                                                         |
+
+| ID: FR-13        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The system shall be able to display player's inventory table |
+| Rationale       | Players will gain new objects during the gameplay, it gives them awareness of their inventory        |
+| Fit Criterion   | Users can access their inventory table anytime during the gameplay.     |
+| Priority        | High                                                         |
+
+| ID: FR-14        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The system shall be able to display the attribute table of inventories. |
+| Rationale       | So the players can analyze their inventories       |
+| Fit Criterion   | Users can access the attribute table of their inventories anytime during the gameplay     |
+| Priority        | Medium                                                         |
+
+| ID: FR-15        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The passive effect of inventories shall take place as soon as players use it. |
+| Rationale       | So the player will have fluent game experience.        |
+| Fit Criterion   | Users open the inventory table and click use of the item and the effect happens immediately. |
+| Priority        | Medium                                                         |
+
+| ID: FR-16        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The players shall be able to view their objectives list.|
+| Rationale       | So the player can make plan for the next step of gameplay      |
+| Fit Criterion   | Users can access their objectives list anytime during the gameplay.     |
+| Priority        | High                                                         |
+
+| ID: FR-17        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The players shall be able to view their in-game currency. |
+| Rationale       | So the players can determine how to invest in the gameplay       |
+| Fit Criterion   | The in-game currency should be viewable via HUD throughout the gameplay    |
+| Priority        | High                                                         |
+
+| ID: FR-18        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The attackers shall be able to view their current attacker cards slot. |
+| Rationale       | So the player can be more aware of the situation and make plan for the gameplay         |
+| Fit Criterion   | The card slot should be viewable via HUD throughout the gameplay at a size of 8   |
+| Priority        | High                                                         |
+
+| ID: FR-19        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The defenders shall be able to view their current defenders cards slot. |
+| Rationale       | So the player can be more aware of the situation and make plan for the gameplay        |
+| Fit Criterion   | The card slot should be viewable via HUD throughout the gameplay     |
+| Priority        | High                                                         |
+
+| ID: FR-20        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The system shall be able to control the unused attackers' characters when the attackers players is less than 3 |
+| Rationale       | So our game provide more tolerence in terms of the players' number limit       |
+| Fit Criterion   | Attackers could request the hero switch anytime during the game, the defenders could not.     |
+| Priority        | High                                                         |
+
+| ID: FR-21        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall be able to display the health of the players. |
+| Rationale       | So the user can be more aware of the gameplay situation       |
+| Fit Criterion   | Players can view their HP via HUD all the time during the gameplay.    |
+| Priority        | High                                                         |
+
+| ID: FR-22        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall be able to display the cool down time of the players' skills. |
+| Rationale       | So the user can analyze and make plan for the gameplay      |
+| Fit Criterion   | Players can view their skills' cool down time via HUD all the time during the gameplay.   |
+| Priority        | High                                                         |
+
+| ID: FR-23        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall be able to display the health of the players' allies. |
+| Rationale       |  So the user can be more aware of the gameplay situation       |
+| Fit Criterion   | Players can view their allies' health through a gauge above allies' head     |
+| Priority        | High                                                         |
+
+| ID: FR-24        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The NPC in game shall be able to interact with players |
+| Rationale       | So the gameplay can proceed       |
+| Fit Criterion   | After the player interact with NPC, it shall provides a catalogue for players to choose options from     |
+| Priority        | High                                                         |
+
+| ID: FR-25        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The catalogue of NPC shall proceed the gameplay |
+| Rationale       | The effect or change of state should take place as soon as the player choose options in the catalogue     |
+| Fit Criterion   | Players approach NPC and manually trigger the catalouge and the catalouge will take effect when players choose an option     |
+| Priority        | High                                                         |
+
+| ID: FR-26        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall be able to display menus with 4 options, New game, Resume, Settings, Quit. |
+| Rationale       | So the user can easily navigate through the system       |
+| Fit Criterion   | After the game initialization, it provides 4 options for user to dertemine what user request to perform.     |
+| Priority        | High                                                         |
+
+| ID: FR-27        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall be able to display an energy bar of the players |
+| Rationale       |  So the user can be more aware of the gameplay situation        |
+| Fit Criterion   |Players can view their current energy number via HUD all the time throughout the gameplay.   |
+| Priority        | High                                                         |
+
+| ID: FR-28        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall determine if players have enough energy to use a card|
+| Rationale       |  So the user can use card according to game rules        |
+| Fit Criterion   |Players can consume their energy and use card if the energy is sufficient.   |
+| Priority        | High                                                         |
+
+
+
+
+
+
+
+
+
+
+
 
 ### Core Mechanics
 - TODO: Functional reqs related to the core mechanics of your game
@@ -153,12 +380,73 @@ Description, Rationale, Fit Criterion, and Priority.
 #### Primary Gameplay Mode
 - TODO: FRs related to the main game mode
 - TODO: Don't forget game progression/win conditions/etc (link to high-concept if possible)
+| ID: FR-GP1        | Type: Functional (Menu)                                                 |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The system shall determine the attackers lose when they run out of all six lives from their shared life pool |
+| Rationale       | So the gameplay can end        |
+| Fit Criterion   | Players lose life when their health reach 0, attackers ;ose when their life pool is empty     |
+| Priority        | High                                                         |
+| ID: FR-GP1        | Type: Functional (Menu)                                                 |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The system shall determine the attackers lose when they run out of time before they reach the next state of the game |
+| Rationale       | So the gameplay can end        |
+| Fit Criterion   | Attackers have to reach the endpoint of current level and proceed to next phase     |
+| Priority        | High                                                         |
 
 #### Alternate Game Modes
 - TODO: FRs related to alternate game modes if applicable
 
 ### Menus and other Systems
 - TODO: FRs related to other system interactions (ex. "Clicking the play button on the menu starts the game")
+| ID: FR-m1        | Type: Functional (Menu)                                                 |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall load a new game as soon as the player hit the New game button. |
+| Rationale       | So the gameplay can begin        |
+| Fit Criterion   | After the game started, a menu is displayed and providing 5 options for system to dertemine what user request to perform.     |
+| Priority        | Very High                                                         |
+
+| ID: FR-m2        | Type: Functional (Menu)                                                 |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall load the previous state of a saved game as soon as the player hit the Resume button. |
+| Rationale       | So the players can resume the gameplay        |
+| Fit Criterion   | After the game started, a menu is displayed and providing resume options for users to choose     |
+| Priority        | Medium                                                         |
+
+| ID: FR-m3        | Type: Functional (Menu)                                                 |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall display the current system configuration as soon as the player hit the Setting button. |
+| Rationale       | So the player can customized the gameplay       |
+| Fit Criterion   | After the game started, a menu is displayed and providing Setting options for users to choose      |
+| Priority        | High                                                         |
+
+| ID: FR-m4        | Type: Functional (Menu)                                                 |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall allow users to change the configuration of the system |
+| Rationale       | So the player can customized the gameplay      |
+| Fit Criterion   | After players click setting, players can change the configuration in the setting menu     |
+| Priority        | High                                                         |
+
+| ID: FR-m5        | Type: Functional (Menu)                                                 |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall display a simple tutorials as soon as the player hit the Help button |
+| Rationale       | So it increase the ease of use of the system     |
+| Fit Criterion   | After players click Help, players can see the text message which imforms the control of the gameplay     |
+| Priority        | High                                                         |
+
+| ID: FR-m6        | Type: Functional (Menu)                                                 |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall terminate as soon as the player hit the Quit button |
+| Rationale       | So it increase the ease of use of the system and protect the integrity of saved files    |
+| Fit Criterion   | After players click Quit, the game will exit itself safely   |
+| Priority        | High                                                         |
 
 <!-- ------------------------------------------------------------------------------------------------------------- -->
 <!-- 4. NON-FUNCTIONAL REQUIREMENTS @Chaozs -->
