@@ -385,10 +385,10 @@ Description, Rationale, Fit Criterion, and Priority.
 | PUC: ?          | Originator:                              |
 | Description| The system shall determine attackers lose when they run out of all six lives from their shared lifepool |
 | Rationale       | So the gameplay can end        |
-| Fit Criterion   | Players lose life when their health reach 0. Attackers lose when their life pool is empty     |
+| Fit Criterion   | Players lose life when their health reaches 0. Attackers lose when their life pool is empty     |
 | Priority        | High                                                         |
 
-| ID: FR-GP1        | Type: Functional (Menu)                                                 |
+| ID: FR-GP2        | Type: Functional (Gameplay)                                                 |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator:                              |
 |Description| The system shall determine attackers lose when they run out of time before they reach the next state of the game|
@@ -401,11 +401,11 @@ Description, Rationale, Fit Criterion, and Priority.
 
 ### Menus and other Systems
 - TODO: FRs related to other system interactions (ex. "Clicking the play button on the menu starts the game")
-| ID: FR-m1        | Type: Functional (Menu)                                                 |
+| ID: FR-m1        | Type: Functional (Menu)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall load a new game as soon as the player hit the New game button. |
-| Rationale       | So the gameplay can begin        |
+| Rationale       | So the gameplay can begin.|
 | Fit Criterion   | After the game started, a menu is displayed and providing 5 options for system to dertemine what user request to perform.     |
 | Priority        | Very High                                                         |
 
