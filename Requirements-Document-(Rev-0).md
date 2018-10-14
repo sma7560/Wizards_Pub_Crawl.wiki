@@ -397,10 +397,10 @@ Description, Rationale, Fit Criterion, and Priority.
 | Priority        | High                                                         |
 
 #### Alternate Game Modes
-- TODO: FRs related to alternate game modes if applicable
+ TODO: FRs related to alternate game modes if applicable
 
 ### Menus and other Systems
-- TODO: FRs related to other system interactions (ex. "Clicking the play button on the menu starts the game")
+TODO: FRs related to other system interactions (ex. "Clicking the play button on the menu starts the game")
 | ID: FR-m1        | Type: Functional (Menu)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
