@@ -383,14 +383,15 @@ Description, Rationale, Fit Criterion, and Priority.
 | ID: FR-GP1        | Type: Functional (Menu)                                                 |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator:                              |
-| Description     | The system shall determine the attackers lose when they run out of all six lives from their shared life pool |
+| Description| The system shall determine attackers lose when they run out of all six lives from their shared lifepool |
 | Rationale       | So the gameplay can end        |
-| Fit Criterion   | Players lose life when their health reach 0, attackers ;ose when their life pool is empty     |
+| Fit Criterion   | Players lose life when their health reach 0. Attackers lose when their life pool is empty     |
 | Priority        | High                                                         |
+
 | ID: FR-GP1        | Type: Functional (Menu)                                                 |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator:                              |
-| Description     | The system shall determine the attackers lose when they run out of time before they reach the next state of the game |
+|Description| The system shall determine attackers lose when they run out of time before they reach the next state of the game|
 | Rationale       | So the gameplay can end        |
 | Fit Criterion   | Attackers have to reach the endpoint of current level and proceed to next phase     |
 | Priority        | High                                                         |
