@@ -378,8 +378,7 @@ Description, Rationale, Fit Criterion, and Priority.
 - TODO: Functional reqs related to the core mechanics of your game
 
 #### Primary Gameplay Mode
-- TODO: FRs related to the main game mode
-- TODO: Don't forget game progression/win conditions/etc (link to high-concept if possible)
+
 | ID: FR-GP1        | Type: Functional (Menu)                                                 |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator:                              |
@@ -400,7 +399,6 @@ Description, Rationale, Fit Criterion, and Priority.
  TODO: FRs related to alternate game modes if applicable
 
 ### Menus and other Systems
-TODO: FRs related to other system interactions (ex. "Clicking the play button on the menu starts the game")
 | ID: FR-m1        | Type: Functional (Menu)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
