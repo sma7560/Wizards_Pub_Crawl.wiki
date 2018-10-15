@@ -71,10 +71,11 @@ The budget constraint for the development of the game is $200 for possible purch
 * **OS**: Operating system. Software that supports basic functionality of a computer, such as scheduling tasks, executing applications, and controlling hardware.
 * **UI**: User interface. The communication layer that allows the player to interact with the game and its mechanics using input devices.
 * **PUC**: Product use case. Lists an action or event between the player and the game, and describes the event by defining its trigger, preconditions, procedure, and outcome.
-* **RTS**: Real-time strategy. A sub-genre of strategy gaming in which the game-play runs in real-time. This genre typically involves the player controlling units and other strategical pieces on a map in order to achieve an objective.
+* **RTS**: Real-time strategy. A sub-genre of strategy gaming in which the gameplay runs in real-time. This genre typically involves the player controlling units and other strategical pieces on a map in order to achieve an objective.
 * **Attacker**: A playable character in the dungeon-crawling aspect of the game whom is exploring the dungeon and attempting to achieve objectives laid out for them by the game.
 * **Defender**: The player of the RTS side of the game, whom controls strategical pieces on the dungeon map to stop attackers from reaching their objectives.
 * **NPC**: Non-playable character. A character present in the game that cannot be controlled by a player, and its actions and interactions with the players are set in the game's mechanics.
+* AI**: Artificial intelligence. Refers to computer controlled actions of entities in the game, programmed by the developers.
 
 ## Relevant Facts and Assumptions
 
@@ -96,39 +97,40 @@ The budget constraint for the development of the game is $200 for possible purch
 ## The Scope of the Work
 
 ### Existing Inspirations
-* **Trine**, a side scrolling puzzle game in which 3 characters must work together to progress.
-* **Gauntlet (1985)**, one of the first dungeon crawlers where the player chooses one of 4 heroes to go through a dungeon with friends/other players.
-* **Clash Royale**, a mobile player versus player deck building game where the cards in the player's deck determines what can be done.
-* **Heroes of Hammerwatch**, a rogue-lite action-adventure game in which a party of players progress through a procedurally generated dungeon.
+* **Trine**: A side scrolling puzzle game in which 3 characters must work together to progress. The elements of skill usage and character personalization for the attackers are referenced from this game.
+* **Gauntlet (1985)**: One of the first dungeon crawlers where the player chooses one of 4 heroes to go through a dungeon with friends/other players. Typical elements of a dungeon crawler are referenced from this game for the attacker side of gameplay.
+* **Clash Royale**: A mobile player versus player deck building game where the cards in the player's deck determines what can be done. The use of cards and energy limitations are referenced from this game for the defender's side of gameplay.
+* **Heroes of Hammerwatch**, a rogue-lite action-adventure game in which a party of players progress through a procedurally generated dungeon. The project's dungeon structure and dungeon crawling aspect will be a reference to this game.
 
 ### Context of the Work
-* This game is developed for Dr.Jacques Carette and all associated teaching assistants for the capstone course SFWRENG 4GP6.
-* There will be at least 15 minutes worth of game-play for review and grading.
-* Though the game is being created for a capstone project, the goal is to make it polished enough to bring to market.
-* The target audience for the game are gamers that are ageed 13 and up and have a preference to indie, co-op, player versus player, strategy and role playing games. 
+* This game is developed for Dr. Jacques Carette and all associated teaching assistants for the capstone course SFWRENG 4GP6.
+* There will be at least 15 minutes worth of gameplay for review and grading.
+* Though the game is being created for a capstone project, the final goal is to make it polished enough to bring to market, which may occur at a later date past the course deadline.
+* The target audience for the game are gamers that are aged 13 and up and have a preference to indie, co-op, competitive, strategy and role-playing games. 
 
 ## The Scope of the Product
 
 ### Product Boundary
-* Attacking Players
+
+#### Attackers
   * **Movement:** Exploring the game world.
-  * **Combat:** Fighting the creatures that mean to impede attacking player progress.
+  * **Combat:** Fighting the creatures that impede the attacking player's progress.
   * **Interact:** Having presence in the game world. Being able to pick things up.
   * **Strategy:** Create a plan of approach to complete objectives.
 
-* Defending Player
+#### Defender
   * **Movement:** Keeping watch of different locations within the game world.
-  * **Building:** Creating obstacles to impede attacking player progress.
-  * **Strategy:** Plan around existing map and adapt to attacking player movement.
+  * **Building:** Creating obstacles to impede the attacking player's progress.
+  * **Strategy:** Planning around the existing map and adapting to the attackers' movements.
 
-* Defending Player (Boss)
-  * **Movement:** Moving around the final in game level.
-  * **Combat:** Fighting head to head against the attacking players.
-  * **Strategy:** Plan around attacking player positioning and minion spawn points.
+#### Defender (Boss Form)
+  * **Movement:** Moving around the final game's level.
+  * **Combat:** Fighting head-to-head against the attacking players.
+  * **Strategy:** Plan around the attackers' positioning and minion spawn points.
 
-* All Players
-  * **Menus:** Accessing and interacting with game menu items.
-  * **View: ** View numbers and statistics related to game and character mechanics.
+#### All Players
+  * **Menu:** Accessing and interacting with game menu items.
+  * **View:** View numbers and statistics relevant to the game and its character mechanics.
 
 ### Product Use Case (PUC) Table
 
@@ -196,11 +198,10 @@ The budget constraint for the development of the game is $200 for possible purch
 
 <!-- ------------------------------------------------------------------------------------------------------------- -->
 <!-- 3. FUNCTIONAL REQUIREMENTS (Zihao) -->
-- Each requirement should have an ID, related PUC, Originator (who came up with it?), 
-Description, Rationale, Fit Criterion, and Priority.
+
+## Functional Requirements
 
 ### Core Mechanics
-- Functional requirements related to the core mechanics of your game
 
 #### Attacker Mechanics
 
@@ -213,7 +214,6 @@ Description, Rationale, Fit Criterion, and Priority.
 | Rationale       | The player should be allowed to customize their character to fit their play style |
 | Fit Criterion   | A player will select 3 different stealth based skills to fulfill their  stealth based play style|
 | Priority        | High                                                            |
-
 
 ##### In-Game Mechanics
 
@@ -253,8 +253,8 @@ Description, Rationale, Fit Criterion, and Priority.
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator:                                                       |
 | Description     | The system must be able to display player's inventory.            |
-| Rationale       | The inventory window is an essential component of allowing item usage in the game. Players will need to access a display of their items during game-play in order to interact with them. |
-| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the inventory window will open. The system will keep track of items that the player has gained or lost during game-play. |
+| Rationale       | The inventory window is an essential component of allowing item usage in the game. Players will need to access a display of their items during gameplay in order to interact with them. |
+| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the inventory window will open. The system will keep track of items that the player has gained or lost during gameplay. |
 | Priority        | High                                                              |
 
 | ID: FR-17       | Type: Functional                                                  |
@@ -262,7 +262,7 @@ Description, Rationale, Fit Criterion, and Priority.
 | PUC: ?          | Originator:                              |
 | Description     | The system must always display the skills of the attacker characters. |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players need to know the skills they have, including their status, to be aware of their possible next actions and to aid in their decision making. |
-| Fit Criterion   | All skills including their status will always be displayed on-screen during parts of game-play which have combat components. |
+| Fit Criterion   | All skills including their status will always be displayed on-screen during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
 | ID: FR-21       | Type: Functional                                                  |
@@ -270,7 +270,7 @@ Description, Rationale, Fit Criterion, and Priority.
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must be able to display the cool-down time of the players' skills. |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players must be aware of the status of their skills to perform possible next actions and to aid in their decision making. |
-| Fit Criterion   | All skills with their cool-down status will always be displayed on-screen during parts of game-play which have combat components. |
+| Fit Criterion   | All skills with their cool-down status will always be displayed on-screen during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
 
@@ -317,22 +317,22 @@ Description, Rationale, Fit Criterion, and Priority.
 | PUC: ?          | Originator:                              |
 | Description     | The system must always display the cards available to the defender player. |
 | Rationale       | The defender player needs to know the cards they own and their availability in order to be aware of their possible next actions and to aid in their decision making. |
-| Fit Criterion   | The cards including their availability will always be displayed on-screen during defending game-play. |
+| Fit Criterion   | The cards including their availability will always be displayed on-screen during defending gameplay. |
 | Priority        | High                                                              |
 
 | ID: FR-22       | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must display the energy bar of the defender.           |
-| Rationale       | Energy is a core mechanic of the defender's strategical game-play. The defender player will need to access its status in order to help with their decision making of their future actions. |
-| Fit Criterion   | The energy bar and its status will be displayed on-screen at all times to the defender during defending game-play. |
+| Rationale       | Energy is a core mechanic of the defender's strategical gameplay. The defender player will need to access its status in order to help with their decision making of their future actions. |
+| Fit Criterion   | The energy bar and its status will be displayed on-screen at all times to the defender during defending gameplay. |
 | Priority        | High                                                              |
 
 | ID: FR-23       | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must only allow a defender's card to be used when the necessary energy is available. |
-| Rationale       | To ensure fair game-play, the use of defender cards must be limited to a reasonable interval. |
+| Rationale       | To ensure fair gameplay, the use of defender cards must be limited to a reasonable interval. |
 | Fit Criterion   | When the defender attempts to use a card and the amount of available energy is sufficient for the card's cost, the system will consume the necessary amount of energy and perform the card's effects in the game. |
 | Priority        | High                                                              |
 
@@ -367,7 +367,7 @@ Description, Rationale, Fit Criterion, and Priority.
 |:----------------|:-------------------------------------------------------------------|
 | PUC: ?          | Originator:                                                        |
 | Description     | The system must be able to display the player's attributes.        |
-| Rationale       | The players can analyze and tailor their individual game-play style accordingly. |
+| Rationale       | The players can analyze and tailor their individual gameplay style accordingly. |
 | Fit Criterion   | When the user selects the respective menu option or hotkey setting, the attribute window will open. The system will keep track of the attributes of each character in the game. |
 | Priority        | High                                                               |
 
@@ -384,7 +384,7 @@ Description, Rationale, Fit Criterion, and Priority.
 | PUC: ?          | Originator:                              |
 | Description     | The system must be able to display the objectives list of the players. |
 | Rationale       | The objective list is necessary to help re-enforce the player's goal. |
-| Fit Criterion   | The objectives list will always be on-screen during game-play when in effect.  |
+| Fit Criterion   | The objectives list will always be on-screen during gameplay when in effect.  |
 | Priority        | High                                                              |
 
 | ID: FR-16       | Type: Functional                                                  |
@@ -392,7 +392,7 @@ Description, Rationale, Fit Criterion, and Priority.
 | PUC: ?          | Originator:                              |
 | Description     | The system must display the player's current in-game currency count. |
 | Rationale       | Currency allows the player to invest in their future progression. Therefore, it must be visible to the player to aid them in their decision making. |
-| Fit Criterion   | The player's currency will always be on-screen during game-play.  |
+| Fit Criterion   | The player's currency will always be on-screen during gameplay.  |
 | Priority        | High                                                              |
 
 | ID: FR-19       | Type: Functional                                                  |
@@ -408,7 +408,7 @@ Description, Rationale, Fit Criterion, and Priority.
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must be able to display the health of all characters.  |
 | Rationale       | Health is an important part of the win condition, and must be visible to the players at all times to help them assess the current situation and aid them in decision making. The health status of other characters are also integral for assessing the situation. |
-| Fit Criterion   | Health status will be visible on-screen at all times during game-play with combat components, shown above the head of all characters possessing health. |
+| Fit Criterion   | Health status will be visible on-screen at all times during gameplay with combat components, shown above the head of all characters possessing health. |
 | Priority        | High                                                              |
 
 | ID: FR-GP1    | Type: Functional (Primary Gameplay)                               |
@@ -451,7 +451,7 @@ Description, Rationale, Fit Criterion, and Priority.
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall load a new game when the player selects the "New Game" button. |
-| Rationale       | The game needs to transition from its initial start menu to the core game-play. |
+| Rationale       | The game needs to transition from its initial start menu to the core gameplay. |
 | Fit Criterion   | When the game is initially launched, a menu is displayed and providing four options. One of these options will be "New Game", which will begin a new game instance when selected. |
 | Priority        | Very High                                                         |
 
@@ -486,8 +486,8 @@ Description, Rationale, Fit Criterion, and Priority.
 | Rationale       | The system should allow users to exit when desired. The availability of the option will also help in protecting the integrity of the current game's status and its files. |
 | Fit Criterion   | When players select the "Quit" option from the menu, the game will safely exit. |
 | Priority        | High                                                              |
-<!-- ------------------------------------------------------------------------------------------------------------- -->
 
+<!-- ------------------------------------------------------------------------------------------------------------- -->
 <!-- 4. NON-FUNCTIONAL REQUIREMENTS @Chaozs -->
 
 ## Look and Feel Requirements
@@ -733,7 +733,7 @@ The game does not have any robustness or fault tolerance requirements.
 |:--------------|:----------------------------------------------------------------------------------|
 | PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                         |
 | Description   | The user must have some form of audio device for the full experience.             |
-| Rationale     | Audio and music is an important aspect of the game-play experience.               |
+| Rationale     | Audio and music is an important aspect of the gameplay experience.               |
 | Fit Criterion | A person with speakers or headphones will be able to hear sounds from the game.   |
 | Priority      | Medium                                                                            |
 
