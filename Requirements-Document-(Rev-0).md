@@ -111,25 +111,26 @@ The budget constraint for the development of the game is $200 for possible purch
 ## The Scope of the Product
 
 ### Product Boundary
-* Attacking Players
+
+#### Attackers
   * **Movement:** Exploring the game world.
-  * **Combat:** Fighting the creatures that mean to impede attacking player progress.
+  * **Combat:** Fighting the creatures that impede the attacking player's progress.
   * **Interact:** Having presence in the game world. Being able to pick things up.
   * **Strategy:** Create a plan of approach to complete objectives.
 
-* Defending Player
+#### Defender
   * **Movement:** Keeping watch of different locations within the game world.
-  * **Building:** Creating obstacles to impede attacking player progress.
-  * **Strategy:** Plan around existing map and adapt to attacking player movement.
+  * **Building:** Creating obstacles to impede the attacking player's progress.
+  * **Strategy:** Planning around the existing map and adapting to the attackers' movements.
 
-* Defending Player (Boss)
-  * **Movement:** Moving around the final in game level.
-  * **Combat:** Fighting head to head against the attacking players.
-  * **Strategy:** Plan around attacking player positioning and minion spawn points.
+#### Defender (Boss Form)
+  * **Movement:** Moving around the final game's level.
+  * **Combat:** Fighting head-to-head against the attacking players.
+  * **Strategy:** Plan around the attackers' positioning and minion spawn points.
 
-* All Players
-  * **Menus:** Accessing and interacting with game menu items.
-  * **View: ** View numbers and statistics related to game and character mechanics.
+#### All Players
+  * **Menu:** Accessing and interacting with game menu items.
+  * **View: ** View numbers and statistics relevant to the game and its character mechanics.
 
 ### Product Use Case (PUC) Table
 
