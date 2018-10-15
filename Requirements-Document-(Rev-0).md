@@ -130,7 +130,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 #### All Players
   * **Menu:** Accessing and interacting with game menu items.
-  * **View: ** View numbers and statistics relevant to the game and its character mechanics.
+  * **View:** View numbers and statistics relevant to the game and its character mechanics.
 
 ### Product Use Case (PUC) Table
 
