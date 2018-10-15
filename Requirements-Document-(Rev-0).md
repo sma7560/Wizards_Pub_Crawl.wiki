@@ -329,74 +329,69 @@ The budget constraint for the development of the game is $200 for possible purch
 ### Core Mechanics
 
 #### Primary Gameplay Mode
+<!-- FRs related to the main game mode. Don't forget game progression/win conditions/etc (link to high-concept if possible) -->
+<!-- Main game mode = dungeon phase? -->
 
-| ID: FR-GP1        | Type: Functional (Menu)                                                 |
+| ID: FR-GP1    | Type: Functional (Primary Gameplay)                               |
+|:--------------|:------------------------------------------------------------------|
+| PUC: ?        | Originator:                                                       |
+| Description   | The game shall end with the defender's victory when attackers lose all six lives from their shared life pool. |
+| Rationale     | The win condition must be enforced at the end of the game. In this case, the win condition for the defender side is when the attacker side loses a total of six lives from the attacker characters' shared life pool. |
+| Fit Criterion | The attackers will begin with a shared life pool of six lives. The attackers lose a life when one of the attacker character's health reaches 0, which is subtracted by one from the shared life pool. The game ends and the defender wins when the attackers' shared life pool reaches 0. |
+| Priority      | Very High                                                         |
+
+| ID: FR-GP2      | Type: Functional (Primary Gameplay)                               |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
-| Description| The system shall determine attackers lose when they run out of all six lives from their shared lifepool |
-| Rationale       | So the gameplay can end        |
-| Fit Criterion   | Players lose life when their health reaches 0. Attackers lose when their life pool is empty     |
-| Priority        | High                                                         |
-
-| ID: FR-GP2        | Type: Functional (Gameplay)                                                 |
-|:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
-|Description| The system shall determine attackers lose when they run out of time before they reach the next state of the game|
-| Rationale       | So the gameplay can end        |
-| Fit Criterion   | Attackers have to reach the endpoint of current level and proceed to next phase     |
-| Priority        | High                                                         |
-
-#### Alternate Game Modes
- TODO: FRs related to alternate game modes if applicable
-
-### Menus and other Systems
-| ID: FR-m1        | Type: Functional (Menu)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system shall load a new game as soon as the player hit the New game button. |
-| Rationale       | So the gameplay can begin.|
-| Fit Criterion   | After the game started, a menu is displayed and providing 5 options for system to dertemine what user request to perform.     |
+| PUC: ?          | Originator:                                                       |
+| Description     | The system shall end with the defender's victory if the attackers do not clear the current dungeon floor within the set time limit. |
+| Rationale       | The win condition must be enforced at the end of the game. In this case, the win condition for the defender side is when the attacker side cannot complete the main objective and clear the current dungeon floor within the set time limit. |
+| Fit Criterion   | The start of a dungeon stage will begin with a set time limit of 5 minutes, which will decrement based on real-world time. If the attackers cannot clear the final objective of reaching the door to the next floor within the set time limit, the game will end with the defender's victory. |
 | Priority        | Very High                                                         |
 
-| ID: FR-m2        | Type: Functional (Menu)                                                 |
+#### Alternate Game Modes
+<!-- FRs related to alternate game modes if applicable -->
+TODO: talk about pre-phase? boss phase?
+
+### Menus and other Systems
+| ID: FR-M1       | Type: Functional (Menu)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system shall load the previous state of a saved game as soon as the player hit the Resume button. |
-| Rationale       | So the players can resume the gameplay        |
-| Fit Criterion   | After the game started, a menu is displayed and providing resume options for users to choose     |
+| Description     | The system shall load a new game when the player selects the "New Game" button. |
+| Rationale       | The game needs to transition from its initial start menu to the core game-play. |
+| Fit Criterion   | When the game is initially launched, a menu is displayed and providing four options. One of these options will be "New Game", which will begin a new game instance when selected. |
+| Priority        | Very High                                                         |
+
+| ID: FR-M2        | Type: Functional (Menu)                                          |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall display the current system configuration setting and options when the player selects the "Settings" button. |
+| Rationale       | The player will need to view available configurations in order to customize the game's settings to their individual needs and tastes. |
+| Fit Criterion   | When the player accesses the settings options from the main menu or from the in-game menu or hotkey, the system configuration options will open. |
+| Priority        | High                                                         |
+
+| ID: FR-M3        | Type: Functional (Menu)                                          |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system must allow users to change the configuration of the system. |
+| Rationale       | The player will need to customize the game's settings to their individual needs and tastes. |
+| Fit Criterion   | After the player has accessed and changed the configurations in the settings options, the system will apply the new changes accordingly. |
+| Priority        | High                                                         |
+
+| ID: FR-M4        | Type: Functional (Menu)                                          |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall display a simple tutorial when the player selects the "Help" button. |
+| Rationale       | The player will need a resource to help them learn the game, thus a tutorial will increase the system's ease of use. |
+| Fit Criterion   | After players select the "Help" button from the menu, a tutorial window in the form of a text message with possible images will inform them of the controls and mechanics of the game. |
 | Priority        | Medium                                                         |
 
-| ID: FR-m3        | Type: Functional (Menu)                                                 |
+| ID: FR-M5        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system shall display the current system configuration as soon as the player hit the Setting button. |
-| Rationale       | So the player can customized the gameplay       |
-| Fit Criterion   | After the game started, a menu is displayed and providing Setting options for users to choose      |
-| Priority        | High                                                         |
-
-| ID: FR-m4        | Type: Functional (Menu)                                                 |
-|:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system shall allow users to change the configuration of the system |
-| Rationale       | So the player can customized the gameplay      |
-| Fit Criterion   | After players click setting, players can change the configuration in the setting menu     |
-| Priority        | High                                                         |
-
-| ID: FR-m5        | Type: Functional (Menu)                                                 |
-|:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system shall display a simple tutorials as soon as the player hit the Help button |
-| Rationale       | So it increase the ease of use of the system     |
-| Fit Criterion   | After players click Help, players can see the text message which imforms the control of the gameplay     |
-| Priority        | High                                                         |
-
-| ID: FR-m6        | Type: Functional (Menu)                                                 |
-|:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system shall terminate as soon as the player hit the Quit button |
-| Rationale       | So it increase the ease of use of the system and protect the integrity of saved files    |
-| Fit Criterion   | After players click Quit, the game will exit itself safely   |
-| Priority        | High                                                         |
+| Description     | The system must terminate when the player selects the "Quit" button. |
+| Rationale       | The system should allow users to exit when desired. The availability of the option will also help in protecting the integrity of the current game's status and its files. |
+| Fit Criterion   | When players select the "Quit" option from the menu, the game will safely exit. |
+| Priority        | High                                                              |
 
 <!-- ------------------------------------------------------------------------------------------------------------- -->
 <!-- 4. NON-FUNCTIONAL REQUIREMENTS @Chaozs -->
