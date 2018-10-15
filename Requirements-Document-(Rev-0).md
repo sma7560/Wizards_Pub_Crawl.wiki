@@ -200,6 +200,14 @@ Description, Rationale, Fit Criterion, and Priority.
 
 ##### Pre-match Setup
 
+| ID: FR-4        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The attacking players will be able to customize their character by selecting 3 skills from a list |
+| Rationale       | The player should be allowed to customize their character to fit their play style |
+| Fit Criterion   | A player will select 3 different stealth based skills to fulfill their  stealth based play style|
+| Priority        | High                                                            |
+
 
 ##### In-Game Mechanics
 
@@ -259,9 +267,34 @@ Description, Rationale, Fit Criterion, and Priority.
 | Fit Criterion   | All skills with their cool-down status will always be displayed on-screen during parts of game-play which have combat components. |
 | Priority        | High                                                              |
 
+
+| ID: FR-21       | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The attacking player must be able to attack | 
+| Rationale       | The player must have a basic way of damaging enemies to kill them, or break obstacles |
+| Fit Criterion   | A player performs an attack to kill a spawned goblin enemy |
+| Priority        |                                                               |
+
+| ID: FR-21       | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The attacking players will be able to utilize their equipped skills |
+| Rationale       | The players must be able to use the skills they selected |
+| Fit Criterion   | A player presses a key to activate the skill fireball |
+| Priority        |                                                               |
+
 #### Defender Mechanics
 
 ##### Pre-match Setup
+
+| ID: FR-6        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | The defending player will be given a set amount of currency (plus more from playing the game.) that they can use to buy cards of varying costs during every pre-match phase. |
+| Rationale       | The player should be allowed to customize their deck to fit their playstyle. |
+| Fit Criterion   | A player uses half his acquired currency to buy a card. |
+| Priority        | Medium                                                              |
 
 ##### In-Game Mechanics
 
@@ -389,7 +422,14 @@ Description, Rationale, Fit Criterion, and Priority.
 | Priority        | Very High                                                         |
 
 #### Alternate Game Modes
-- FRs related to alternate game modes if applicable
+
+| ID: FR-6        | Type: Functional                                                  |
+|:----------------|:------------------------------------------------------------------|
+| PUC: ?          | Originator:                              |
+| Description     | A single player, practice mode will be available to players, where they can play as the attacker or defender. |
+| Rationale       | There should be a game mode where a player can freely test skills and gameplay mechanics. |
+| Fit Criterion   | A player selects practice mode from the game menu, and plays as the attacker. |
+| Priority        | Low                                                              |
 
 ### Menus and other Systems
 
