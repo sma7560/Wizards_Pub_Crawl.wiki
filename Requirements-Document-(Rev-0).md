@@ -111,53 +111,52 @@ The budget constraint for the development of the game is $200 for possible purch
 ## The Scope of the Product
 
 ### Product Boundary
-
-#### Attackers
+* Attacking Players
   * **Movement:** Exploring the game world.
-  * **Combat:** Fighting the creatures that impede the attacking player's progress.
+  * **Combat:** Fighting the creatures that mean to impede attacking player progress.
   * **Interact:** Having presence in the game world. Being able to pick things up.
   * **Strategy:** Create a plan of approach to complete objectives.
 
-#### Defender
+* Defending Player
   * **Movement:** Keeping watch of different locations within the game world.
-  * **Building:** Creating obstacles to impede the attacking player's progress.
-  * **Strategy:** Planning around the existing map and adapting to the attackers' movements.
+  * **Building:** Creating obstacles to impede attacking player progress.
+  * **Strategy:** Plan around existing map and adapt to attacking player movement.
 
-#### Defender (Boss Form)
-  * **Movement:** Moving around the final game's level.
-  * **Combat:** Fighting head-to-head against the attacking players.
-  * **Strategy:** Plan around the attackers' positioning and minion spawn points.
+* Defending Player (Boss)
+  * **Movement:** Moving around the final in game level.
+  * **Combat:** Fighting head to head against the attacking players.
+  * **Strategy:** Plan around attacking player positioning and minion spawn points.
 
-#### All Players
-  * **Menu:** Accessing and interacting with game menu items.
-  * **View:** View numbers and statistics relevant to the game and its character mechanics.
+* All Players
+  * **Menus:** Accessing and interacting with game menu items.
+  * **View: ** View numbers and statistics related to game and character mechanics.
 
 ### Product Use Case (PUC) Table
 
 | PUC | PUC Name | Actor(s) | Input/Output |
 |:---:|----------|------------------|--------------|
-|  1  | Moving the Camera | Attacking Player, Defending Player (Boss)| ?            |
-|  2  | Moving the in game character | Attacking Player, Defending Player (Boss) | ?            |
-|  3  | Basic Attacks | Attacking Player, Defending Player (Boss) | ?            |
-|  4  | Using skills | Attacking Player, Defending Player (Boss) | ?            |
-|  5  | Trigger Environmental Hazard| Attacking Player | ?  |
-|  6  | Pick up items | Attacking Player | ?            |
-|  7  | Collision with minions | Attacking Player | ?            |
-|  8  | Collision with walls | Attacking Player, Defending Player (Boss) | ?            |
-|  9  | View Hero Statistics | Attacking Player | ?            |
-|  10 | View defending monster health | Attacking Player | ?            |
-|  11 | View current objectives | Attacking Player | ?            |
-|  12 | View equipped skills   | Attacking Player | ?            |
-|  13 | Change equipped skills | Attacking Player | ?            |
-|  14 | Select Hero | Attacking Player | ?            |
-|  15 | Hero Dies | Attacking Player | ?            |
-|  16 | Hero Revive | Attacking Player | ?            |
-|  17 | Hero Respawn | Attacking Player | ?            |
-|  18 | Attackers Win | Attacking Player | ?            |
-|  19 | Attackers Lose| Attacking Player | ?            |
-|  20 | Moving the Camera      | Defending Player | ?            |
-|  21 | Building Deck | Defending Player | ?            |
-|  22 | Select Card for placement    | Defending Player | ?            |
+|  1  | Moving the Camera | Attacking Player, Defending Player (Boss)| 3D position vector (In/Out)            |
+|  2  | Moving the in game character | Attacking Player, Defending Player (Boss) | Key Input (In), 3D Position Vector (Out)|
+|  3  | Basic Attacks | Attacking Player, Defending Player (Boss) | Key Input (In)   |
+|  4  | Using skills | Attacking Player, Defending Player (Boss) | Key Input (In)    |
+|  5  | Trigger Environmental Hazard| Attacking Player | Trigger Boolean Value (In)  |
+|  6  | Pick up items | Attacking Player | Key Input (In), Data Value Change (Out)   |
+|  7  | Collision with minions | Attacking Player |  Trigger Boolean Value (In), 3D Force Vector (Out) |
+|  8  | Collision with walls | Attacking Player, Defending Player (Boss) |  Trigger Boolean Value (In), 3D Force Vector (Out) |
+|  9  | View Hero Statistics | Attacking Player | Key Input (In), Statistics Window (Out) |
+|  10 | View defending monster health | Attacking Player | Minion Life Boolean (In)       |
+|  11 | View current objectives | Attacking Player | Key Input (In), Quest Window (Out)   |
+|  12 | View equipped skills   | Attacking Player | Key Input (In), Inventory Window (Out |
+|  13 | Change equipped skills | Attacking Player | Mouse Input (In)|
+|  14 | Select Hero | Attacking Player | Mouse Input (In), Data Value Change (Out)        |
+|  15 | Hero Dies | Attacking Player | Hero Life Value (In), Hero Life Boolean Value (Out) |
+|  16 | Hero Revive | Attacking Player | Hero Life Boolean Value (In), Key Input (In),  Hero Life Boolean Value (Out)|
+|  17 | Hero Respawn | Attacking Player |  Hero Life Boolean Value (In), Hero Life Value (Out) |
+|  18 | Attackers Win | Attacking Player | Match Status (Out)|
+|  19 | Attackers Lose| Attacking Player | Match Status (Out)            |
+|  20 | Moving the Camera      | Defending Player | Key Input (In), 3D Position Vector (Out)|
+|  21 | Select Card for Deck | Defending Player | Mouse Input (In), Data Value Change (Out), Card Selection Boolean Change (Out)|
+|  22 | Select Card for placement    | Defending Player | Mouse Input (In), Card Selection Boolean Change (Out) |
 |  23 | Summon minions        | Defending Player | ?            |
 |  24 | Create traps      | Defending Player | ?            |
 |  25 | Create environmental Effect  | Defending Player | ?            |
@@ -169,7 +168,7 @@ The budget constraint for the development of the game is $200 for possible purch
 |  31 | Defender Win        | Defending Player | ?            |
 |  32 | Minion Death         | Defending Player | ?            |
 |  33 | Access In game Menus        | All Players | ?            |
-|  34 | Start Game         | All Players | ?            |
+|  34 | Switch Game Phases       | All Players | ?            |
 |  35 | Search for a Match | All Player | ?            |
 |  36 | Start new Match | All Player | ?            |
 |  37 | Join a Match | All Player | ?            |
@@ -195,6 +194,84 @@ The budget constraint for the development of the game is $200 for possible purch
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
+
+|   PUC No. 3   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 4   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 5   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 6   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 7   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 8   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 9   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 10   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 11   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 12   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 13   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
 
 <!-- ------------------------------------------------------------------------------------------------------------- -->
 <!-- 3. FUNCTIONAL REQUIREMENTS (Zihao) -->
