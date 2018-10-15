@@ -110,7 +110,8 @@ The budget constraint for the development of the game is $200 for possible purch
 ## The Scope of the Product
 
 ### Product Boundary
-- TODO: Project boundaries identify what should be included in the project as well as what should not be included. 
+* Attacking Players
+** dadad
 
 ### Product Use Case (PUC) Table
 
