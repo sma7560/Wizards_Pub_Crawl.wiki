@@ -111,7 +111,16 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ### Product Boundary
 * Attacking Players
- * Test
+  * **Movement:** Exploring the game world.
+  * **Combat:** Fighting the creatures that mean to impede attacking player progress.
+  * **Interact:** Having presence in the game world.
+  * **Strategy:** Create a plan of approach to complete objectives.
+
+* Defending Player
+  * **Movement:** Keeping watch of different locations within the game world.
+  * **Building:** Creating obstacles to impede attacking player progress.
+  * **Strategy:** Plan around existing map and adapt to attacking player movement. 
+
 
 ### Product Use Case (PUC) Table
 
