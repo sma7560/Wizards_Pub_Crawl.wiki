@@ -121,6 +121,11 @@ The budget constraint for the development of the game is $200 for possible purch
   * **Building:** Creating obstacles to impede attacking player progress.
   * **Strategy:** Plan around existing map and adapt to attacking player movement.
 
+* Defending Player (Boss)
+  * **Movement:** Moving around the final in game level.
+  * **Combat:** Fighting head to head against the attacking players.
+  * **Strategy:** Plan around attacking player positioning and minion spawn points.
+
 * All Players
   * **Menus:** Accessing and interacting with game menu items.
   * **View: ** View numbers and statistics related to game and character mechanics.
@@ -129,14 +134,14 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | PUC | PUC Name | Actor(s) | Input/Output |
 |:---:|----------|------------------|--------------|
-|  1  | Moving the Camera | Attacking Player | ?            |
-|  2  | Moving the in game character | Attacking Player | ?            |
-|  3  | Basic Attacks | Attacking Player | ?            |
-|  4  | Using skills | Attacking Player | ?            |
-|  5  | Trigger Environmental Hazard| Attacking Player | ?            |
+|  1  | Moving the Camera | Attacking Player, Defending Player (Boss)| ?            |
+|  2  | Moving the in game character | Attacking Player, Defending Player (Boss) | ?            |
+|  3  | Basic Attacks | Attacking Player, Defending Player (Boss) | ?            |
+|  4  | Using skills | Attacking Player, Defending Player (Boss) | ?            |
+|  5  | Trigger Environmental Hazard| Attacking Player | ?  |
 |  6  | Pick up items | Attacking Player | ?            |
 |  7  | Collision with minions | Attacking Player | ?            |
-|  8  | Collision with walls | Attacking Player | ?            |
+|  8  | Collision with walls | Attacking Player, Defending Player (Boss) | ?            |
 |  9  | View Hero Statistics | Attacking Player | ?            |
 |  10 | View defending monster health | Attacking Player | ?            |
 |  11 | View current objectives | Attacking Player | ?            |
@@ -161,14 +166,15 @@ The budget constraint for the development of the game is $200 for possible purch
 |  30 | Defender Lose| Defending Player | ?            |
 |  31 | Defender Win        | Defending Player | ?            |
 |  32 | Minion Death         | Defending Player | ?            |
-|  33 | View defending         | Defending Player | ?            |
-|  33 | View defending         | Defending Player | ?            |
-|  33 | View defending         | Defending Player | ?            |
-|  33 | View defending         | Defending Player | ?            |
-|  33 | View defending         | Defending Player | ?            |
-|  33 | View defending         | Defending Player | ?            |
-|  33 | View defending         | Defending Player | ?            |
-|  33 | View defending         | Defending Player | ?            |
+|  33 | Access In game Menus        | All Players | ?            |
+|  34 | Start Game         | All Players | ?            |
+|  35 | Search for a Match | All Player | ?            |
+|  36 | Start new Match | All Player | ?            |
+|  37 | Join a Match | All Player | ?            |
+|  38 | Progress Levels         | All Player | ?            |
+|  39 | Finish a Match         | All Player | ?            |
+|  40 | Exiting a Match        | All Player | ?            |
+|  41 | Exit Game         | All Player | ?            |
 
 
 ### Individual Product Use Cases
