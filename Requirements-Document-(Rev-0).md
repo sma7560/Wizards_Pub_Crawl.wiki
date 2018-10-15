@@ -119,8 +119,11 @@ The budget constraint for the development of the game is $200 for possible purch
 * Defending Player
   * **Movement:** Keeping watch of different locations within the game world.
   * **Building:** Creating obstacles to impede attacking player progress.
-  * **Strategy:** Plan around existing map and adapt to attacking player movement. 
+  * **Strategy:** Plan around existing map and adapt to attacking player movement.
 
+* All Players
+  * **Menus:** Accessing and interacting with game menu items.
+  * **View: ** View numbers and statistics related to game and character mechanics.
 
 ### Product Use Case (PUC) Table
 
