@@ -128,9 +128,18 @@ The budget constraint for the development of the game is $200 for possible purch
 ### Product Use Case (PUC) Table
 
 | PUC | PUC Name | Actor(s) | Input/Output |
-|:---:|----------|----------|--------------|
-|  1  | ?        | Player   | ?            |
-|  2  | ?        | Player   | ?            |
+|:---:|----------|------------------|--------------|
+|  1  | ?        | Attacking Player | ?            |
+|  2  | ?        | Attacking Player | ?            |
+|  3  | ?        | Attacking Player | ?            |
+|  4  | ?        | Attacking Player | ?            |
+|  5  | ?        | Attacking Player | ?            |
+|  6  | ?        | Attacking Player | ?            |
+|  7  | ?        | Attacking Player | ?            |
+|  8  | ?        | Attacking Player | ?            |
+|  9  | ?        | Attacking Player | ?            |
+|  10 | ?        | Attacking Player | ?            |
+
 
 ### Individual Product Use Cases
 - TODO: Give each use case number, name, trigger condition, preconditions, procedure, and outcome.
