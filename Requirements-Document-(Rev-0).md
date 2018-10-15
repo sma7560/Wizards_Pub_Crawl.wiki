@@ -96,13 +96,13 @@ The budget constraint for the development of the game is $200 for possible purch
 ## The Scope of the Work
 
 ### Existing Inspirations
-* *Trine*, a side scrolling puzzle game in which 3 characters must work together to progress.
-* *Gauntlet (1985)*, one of the first dungeon crawlers where the player chooses one of 4 heroes to go through a dungeon with friends/other players.
-* *Clash Royale*, a mobile player versus player deck building game where the cards in the player's deck determines what can be done.
-* *Heroes of Hammerwatch*, a rogue-lite action-adventure game in which a party of players progress through a procedurally generated dungeon.
+* **Trine**, a side scrolling puzzle game in which 3 characters must work together to progress.
+* **Gauntlet (1985)**, one of the first dungeon crawlers where the player chooses one of 4 heroes to go through a dungeon with friends/other players.
+* **Clash Royale**, a mobile player versus player deck building game where the cards in the player's deck determines what can be done.
+* **Heroes of Hammerwatch**, a rogue-lite action-adventure game in which a party of players progress through a procedurally generated dungeon.
 
 ### Context of the Work
-* This game is developed for Dr.Jacques Carette and all associated teaching assistants.
+* This game is developed for Dr.Jacques Carette and all associated teaching assistants for the capstone course SFWRENG 4GP6.
 * There will be at least 15 minutes worth of game-play for review and grading.
 * Though the game is being created for a capstone project, the goal is to make it polished enough to bring to market.
 * The target audience for the game are gamers that are ageed 13 and up and have a preference to indie, co-op, player versus player, strategy and role playing games. 
@@ -113,7 +113,6 @@ The budget constraint for the development of the game is $200 for possible purch
 - TODO: Project boundaries identify what should be included in the project as well as what should not be included. 
 
 ### Product Use Case (PUC) Table
-TODO:
 
 | PUC | PUC Name | Actor(s) | Input/Output |
 |:---:|----------|----------|--------------|
