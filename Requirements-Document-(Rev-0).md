@@ -75,7 +75,7 @@ The budget constraint for the development of the game is $200 for possible purch
 * **Attacker**: A playable character in the dungeon-crawling aspect of the game whom is exploring the dungeon and attempting to achieve objectives laid out for them by the game.
 * **Defender**: The player of the RTS side of the game, whom controls strategical pieces on the dungeon map to stop attackers from reaching their objectives.
 * **NPC**: Non-playable character. A character present in the game that cannot be controlled by a player, and its actions and interactions with the players are set in the game's mechanics.
-* AI**: Artificial intelligence. Refers to computer controlled actions of entities in the game, programmed by the developers.
+* **AI**: Artificial intelligence. Refers to computer controlled actions of entities in the game, programmed by the developers.
 
 ## Relevant Facts and Assumptions
 
@@ -284,17 +284,17 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### Pre-match Setup
 
-| ID: FR-4        | Type: Functional                                                  |
+| ID: FR-1        | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator:                              |
-| Description     | The attacking players will be able to customize their character by selecting 3 skills from a list |
-| Rationale       | The player should be allowed to customize their character to fit their play style |
-| Fit Criterion   | A player will select 3 different stealth based skills to fulfill their  stealth based play style|
-| Priority        | High                                                            |
+| Description     | The attacking players must be able to customize their character by selecting 3 skills from a list. |
+| Rationale       | The player should be allowed to customize their character to fit their play style. |
+| Fit Criterion   | A player will select 3 different stealth-based skills to fulfill their stealth-based play style. |
+| Priority        | High                                                              |
 
 ##### In-Game Mechanics
 
-| ID: FR-4        | Type: Functional                                                  |
+| ID: FR-2        | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator:                              |
 | Description     | The attacker players shall be able to switch between available attacker characters when the number of attacker players is less than 3. |
@@ -310,7 +310,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The attacker players can request character movement anytime during the game. The defender player can only request character movement during the final stage. |
 | Priority        | High                                                              |
 
-| ID: FR-5        | Type: Functional                                                  |
+| ID: FR-4        | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator:                              |
 | Description     | The attacking players shall be able to interact with other objects during the game. |
@@ -318,7 +318,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Users can interact with usable objects anytime during the game play when it is available and they meet the required conditions to perform the interaction. |
 | Priority        |High                                                               |
 
-| ID: FR-10       | Type: Functional                                                  |
+| ID: FR-5       | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator:                              |
 | Description     | The players shall be able to open doors to access different areas. |
@@ -326,7 +326,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The state of the doors or currently accessible rooms will change depending on the player's actions. |
 | Priority        | High                                                              |
 
-| ID: FR-13       | Type: Functional                                                  |
+| ID: FR-6       | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator:                                                       |
 | Description     | The system must be able to display player's inventory.            |
@@ -334,7 +334,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When the user selects the respective menu option or hotkey setting, the inventory window will open. The system will keep track of items that the player has gained or lost during gameplay. |
 | Priority        | High                                                              |
 
-| ID: FR-17       | Type: Functional                                                  |
+| ID: FR-7        | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator:                              |
 | Description     | The system must always display the skills of the attacker characters. |
@@ -342,7 +342,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | All skills including their status will always be displayed on-screen during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
-| ID: FR-21       | Type: Functional                                                  |
+| ID: FR-8       | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must be able to display the cool-down time of the players' skills. |
@@ -354,18 +354,18 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-21       | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The attacking player must be able to attack | 
-| Rationale       | The player must have a basic way of damaging enemies to kill them, or break obstacles |
-| Fit Criterion   | A player performs an attack to kill a spawned goblin enemy |
-| Priority        |                                                               |
+| Description     | The attacking player must be able to attack.                      | 
+| Rationale       | The player must have a basic way of damaging enemies to kill them or break obstacles in order to achieve their objectives. |
+| Fit Criterion   | A player performs an attack to kill a spawned goblin enemy.       |
+| Priority        |                                                                   |
 
 | ID: FR-21       | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The attacking players will be able to utilize their equipped skills |
-| Rationale       | The players must be able to use the skills they selected |
-| Fit Criterion   | A player presses a key to activate the skill fireball |
-| Priority        |                                                               |
+| Description     | The attacking players will be able to utilize their equipped skills. |
+| Rationale       | The players must be able to use the skills they selected. These skills are necessary to give the players a sense of character customization. |
+| Fit Criterion   | A player presses a key to activate the skill "Fireball".          |
+| Priority        |                                                                   |
 
 #### Defender Mechanics
 
