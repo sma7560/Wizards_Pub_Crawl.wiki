@@ -111,7 +111,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ### Product Boundary
 * Attacking Players
-* * Test
+ * Test
 
 ### Product Use Case (PUC) Table
 
