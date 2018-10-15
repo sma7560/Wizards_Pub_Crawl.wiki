@@ -113,7 +113,7 @@ The budget constraint for the development of the game is $200 for possible purch
 * Attacking Players
   * **Movement:** Exploring the game world.
   * **Combat:** Fighting the creatures that mean to impede attacking player progress.
-  * **Interact:** Having presence in the game world.
+  * **Interact:** Having presence in the game world. Being able to pick things up.
   * **Strategy:** Create a plan of approach to complete objectives.
 
 * Defending Player
@@ -129,16 +129,46 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | PUC | PUC Name | Actor(s) | Input/Output |
 |:---:|----------|------------------|--------------|
-|  1  | ?        | Attacking Player | ?            |
-|  2  | ?        | Attacking Player | ?            |
-|  3  | ?        | Attacking Player | ?            |
-|  4  | ?        | Attacking Player | ?            |
-|  5  | ?        | Attacking Player | ?            |
-|  6  | ?        | Attacking Player | ?            |
-|  7  | ?        | Attacking Player | ?            |
-|  8  | ?        | Attacking Player | ?            |
-|  9  | ?        | Attacking Player | ?            |
-|  10 | ?        | Attacking Player | ?            |
+|  1  | Moving the Camera | Attacking Player | ?            |
+|  2  | Moving the in game character | Attacking Player | ?            |
+|  3  | Basic Attacks | Attacking Player | ?            |
+|  4  | Using skills | Attacking Player | ?            |
+|  5  | Trigger Environmental Hazard| Attacking Player | ?            |
+|  6  | Pick up items | Attacking Player | ?            |
+|  7  | Collision with minions | Attacking Player | ?            |
+|  8  | Collision with walls | Attacking Player | ?            |
+|  9  | View Hero Statistics | Attacking Player | ?            |
+|  10 | View defending monster health | Attacking Player | ?            |
+|  11 | View current objectives | Attacking Player | ?            |
+|  12 | View equipped skills   | Attacking Player | ?            |
+|  13 | Change equipped skills | Attacking Player | ?            |
+|  14 | Select Hero | Attacking Player | ?            |
+|  15 | Hero Dies | Attacking Player | ?            |
+|  16 | Hero Revive | Attacking Player | ?            |
+|  17 | Hero Respawn | Attacking Player | ?            |
+|  18 | Attackers Win | Attacking Player | ?            |
+|  19 | Attackers Lose| Attacking Player | ?            |
+|  20 | Moving the Camera      | Defending Player | ?            |
+|  21 | Building Deck | Defending Player | ?            |
+|  22 | Select Card for placement    | Defending Player | ?            |
+|  23 | Summon minions        | Defending Player | ?            |
+|  24 | Create traps      | Defending Player | ?            |
+|  25 | Create environmental Effect  | Defending Player | ?            |
+|  26 | Create Structures         | Defending Player | ?            |
+|  27 | View World/Level | Defending Player | ?            |
+|  28 | View Attacking Player Position        | Defending Player | ?            |
+|  29 | Resource Generation Destroyed | Defending Player | ?            |
+|  30 | Defender Lose| Defending Player | ?            |
+|  31 | Defender Win        | Defending Player | ?            |
+|  32 | Minion Death         | Defending Player | ?            |
+|  33 | View defending         | Defending Player | ?            |
+|  33 | View defending         | Defending Player | ?            |
+|  33 | View defending         | Defending Player | ?            |
+|  33 | View defending         | Defending Player | ?            |
+|  33 | View defending         | Defending Player | ?            |
+|  33 | View defending         | Defending Player | ?            |
+|  33 | View defending         | Defending Player | ?            |
+|  33 | View defending         | Defending Player | ?            |
 
 
 ### Individual Product Use Cases
