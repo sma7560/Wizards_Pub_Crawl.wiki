@@ -96,11 +96,16 @@ The budget constraint for the development of the game is $200 for possible purch
 ## The Scope of the Work
 
 ### Existing Inspirations
-- TODO: Games that inspired this one. (Feel free to add YouTube videos as you see fit? You can embed them in Markdown. -Susan)
+* *Trine*, a side scrolling puzzle game in which 3 characters must work together to progress.
+* *Gauntlet (1985)*, one of the first dungeon crawlers where the player chooses one of 4 heroes to go through a dungeon with friends/other players.
+* *Clash Royale*, a mobile player versus player deck building game where the cards in the player's deck determines what can be done.
+* *Heroes of Hammerwatch*, a rogue-lite action-adventure game in which a party of players progress through a procedurally generated dungeon.
 
 ### Context of the Work
-- TODO: Motivating factors to keep in mind during development
-- TODO: What is expected of you, this game, etc.?
+* This game is developed for Dr.Jacques Carette and all associated teaching assistants.
+* There will be at least 15 minutes worth of game-play for review and grading.
+* Though the game is being created for a capstone project, the goal is to make it polished enough to bring to market.
+* The target audience for the game are gamers that are ageed 13 and up and have a preference to indie, co-op, player versus player, strategy and role playing games. 
 
 ## The Scope of the Product
 
