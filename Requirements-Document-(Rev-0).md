@@ -72,8 +72,9 @@ The budget constraint for the development of the game is $200 for possible purch
 * **UI**: User interface. The communication layer that allows the player to interact with the game and its mechanics using input devices.
 * **PUC**: Product use case. Lists an action or event between the player and the game, and describes the event by defining its trigger, preconditions, procedure, and outcome.
 * **RTS**: Real-time strategy. A sub-genre of strategy gaming in which the gameplay runs in real-time. This genre typically involves the player controlling units and other strategical pieces on a map in order to achieve an objective.
-* **Attacker**: A playable character in the dungeon-crawling aspect of the game whom is exploring the dungeon and attempting to achieve objectives laid out for them by the game.
+* **Attacker**: The side playing the dungeon-crawling aspect of the game whom is exploring the dungeon and attempting to achieve objectives laid out for them by the game.
 * **Defender**: The player of the RTS side of the game, whom controls strategical pieces on the dungeon map to stop attackers from reaching their objectives.
+* **Hero**: An attacker character in the game that is controllable and customizable through appearance and skills by players on the attacking, dungeon-crawling side.
 * **NPC**: Non-playable character. A character present in the game that cannot be controlled by a player, and its actions and interactions with the players are set in the game's mechanics.
 * **AI**: Artificial intelligence. Refers to computer controlled actions of entities in the game, programmed by the developers.
 
@@ -285,88 +286,167 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### Pre-match Setup
 
-| ID: FR-1        | Type: Functional                                                  |
+| ID: FR-1        | Type: Functional (Attacker - Pre-match setup)                     |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
-| Description     | The attacking players must be able to customize their character by selecting 3 skills from a list. |
-| Rationale       | The player should be allowed to customize their character to fit their play style. |
-| Fit Criterion   | A player will select 3 different stealth-based skills to fulfill their stealth-based play style. |
+| PUC: 13, 14     | Originator: Thien Trandinh (Oct 15, 2018)                         |
+| Description     | The attacking players must be able to customize their hero by selecting 3 skills from a list. |
+| Rationale       | The player should be allowed to customize their hero to fit their play style. |
+| Fit Criterion   | Upon the start of a new game, the system will present a list of available starter skills that the player can choose from. The player will select 3 different skills from the list based on their preferred play style, and their hero will adopt the 3 chosen skills. |
 | Priority        | High                                                              |
+
+| ID: FR-1        | Type: Functional (Attacker - Pre-match setup)                     |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 14         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The attacking players must be able to choose the appearance of the heroes. |
+| Rationale       | The player should be allowed to customize their hero's appearance to suit their taste. |
+| Fit Criterion   | Upon the start of a new game, the system will present a random appearance for each hero. The player will be able to cycle through all preset appearances to select their desired look before the start of the game. |
+| Priority        | Low                                                              |
 
 ##### In-Game Mechanics
 
-| ID: FR-2        | Type: Functional                                                  |
+| ID: FR-2        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
-| Description     | The attacker players shall be able to switch between available attacker characters when the number of attacker players is less than 3. |
-| Rationale       | The players gain a sense of control even with an incomplete number of players. |
-| Fit Criterion   | Attackers can request the character switch anytime during the game. Defenders cannot. |
+| PUC: 27         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The number of heroes in the game must be 3.                       |
+| Rationale       | In order to have a sense of co-operation within the attacking party and to realistically and fairly achieve the attacker's objectives, 3 heroes should be present in the game. |
+| Fit Criterion   | There will always be 3 heroes active and present in the game at all times. |
+| Priority        | High                                                              |
+
+| ID: FR-2        | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 14         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The attacker players shall be able to switch between available heroes when the number of attacker players is less than 3. |
+| Rationale       | The players gain a sense of control on the attacking party even with an incomplete number of players. |
+| Fit Criterion   | Attacker players can request the character switch anytime during the game to an available hero whom is not currently being controlled by another player. |
 | Priority        | Medium                                                            |
 
-| ID: FR-3        | Type: Functional                                                  |
+| ID: FR-3        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 2, 2       | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The playable characters shall perform 2D movement including: up, down, left, right. |
-| Rationale       | Character movement is an essential part of game play, and is necessary to give the players a sense of control. |
-| Fit Criterion   | The attacker players can request character movement anytime during the game. The defender player can only request character movement during the final stage. |
-| Priority        | High                                                              |
+| Rationale       | Character movement is an essential part of gameplay, and is necessary to give the players a sense of control and their presence in the game world. |
+| Fit Criterion   | The attacker players can request character movement anytime during the main phase of game. |
+| Priority        | Very High                                                              |
 
-| ID: FR-4        | Type: Functional                                                  |
+| ID: FR-4        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
-| Description     | The attacking players shall be able to interact with other objects during the game. |
-| Rationale       | Object interaction is an essential part of the game play. Players must be able to interact with objects in order to complete their objective and perform actions. |
-| Fit Criterion   | Users can interact with usable objects anytime during the game play when it is available and they meet the required conditions to perform the interaction. |
-| Priority        |High                                                               |
+| PUC: 5, 6, 7, 8 | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The heroes shall be able to interact with other objects during the game. |
+| Rationale       | Object interaction is an essential part of the gameplay. Players must be able to interact with objects in order to complete their objective and perform actions. |
+| Fit Criterion   | Users can interact with usable objects with their controlled heroes anytime during the game play when available and when they meet the required conditions to perform the interaction. |
+| Priority        | Very High                                                               |
 
-| ID: FR-5       | Type: Functional                                                  |
+| ID: FR-5       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
-| Description     | The players shall be able to open doors to access different areas. |
+| PUC: 38         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The attacking players shall be able to open doors to access different areas. |
 | Rationale       | Accessing different areas is essential to the game's progression. Therefore, performing the necessary mechanic to access the next stage is necessary. |
-| Fit Criterion   | The state of the doors or currently accessible rooms will change depending on the player's actions. |
-| Priority        | High                                                              |
+| Fit Criterion   | The state of the doors and the currently accessible rooms or floor will change depending on the player's actions. |
+| Priority        | Very High                                                         |
 
-| ID: FR-6       | Type: Functional                                                  |
+| ID: FR-6       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                                                       |
-| Description     | The system must be able to display player's inventory.            |
+| PUC: 9          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system must be able to display the currently controlled hero's inventory. |
 | Rationale       | The inventory window is an essential component of allowing item usage in the game. Players will need to access a display of their items during gameplay in order to interact with them. |
-| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the inventory window will open. The system will keep track of items that the player has gained or lost during gameplay. |
+| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the inventory window will open. The system will keep track of items that the hero has gained or lost during gameplay. |
 | Priority        | High                                                              |
 
-| ID: FR-7        | Type: Functional                                                  |
+| ID: FR-7        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
-| Description     | The system must always display the skills of the attacker characters. |
-| Rationale       | Skills are a necessary component of the combat mechanic. Players need to know the skills they have, including their status, to be aware of their possible next actions and to aid in their decision making. |
-| Fit Criterion   | All skills including their status will always be displayed on-screen during parts of gameplay which have combat components. |
+| PUC: 12         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system must always display the equipped skills of the hero. |
+| Rationale       | Skills are a necessary component of the combat mechanic. Players need to know the equipped skills they have to be aware of their possible next actions and to aid in their decision making. |
+| Fit Criterion   | All equipped skills of the currently controlled hero will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
-| ID: FR-8       | Type: Functional                                                  |
+| ID: FR-8       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system must be able to display the cool-down time of the players' skills. |
-| Rationale       | Skills are a necessary component of the combat mechanic. Players must be aware of the status of their skills to perform possible next actions and to aid in their decision making. |
-| Fit Criterion   | All skills with their cool-down status will always be displayed on-screen during parts of gameplay which have combat components. |
+| PUC: 12         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system must be able to display the cool-down time of the hero's equipped skills. |
+| Rationale       | Skills are a necessary component of the combat mechanic. Players must be aware of the status of their equipped skills in order to know which actions are available to them at the moment. |
+| Fit Criterion   | All equipped skills of the currently controlled hero with their cool-down status will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
-
-| ID: FR-21       | Type: Functional                                                  |
+| ID: FR-6       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The attacking player must be able to attack.                      | 
+| PUC: 12         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The system must be able to display the hero's skill tree.         |
+| Rationale       | The skill tree is an essential component of skill and character progression in the game. Players will need to access a display of their skill tree in order to know which skills are already unlocked by their character, and which ones have yet to be unlocked, including the cost to unlock them. This will aid in the players' decision making. |
+| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the skill tree window will open displaying all skills learnable to the hero. |
+| Priority        | Medium                                                            |
+
+| ID: FR-6       | Type: Functional (Attacker - In-Game Mechanics)                    |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 13         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The attacker player must be allowed to unlock new skills of their hero. |
+| Rationale       | New skills are an essential component of character progression in the game. |
+| Fit Criterion   | When the attacker player selects to unlock a new skill from the skill tree and the controlled hero meets the requirements to unlock the new skill, the required resources will be consumed, the wanted skill will be unlocked, and it will become equipable to the hero. |
+| Priority        | Medium                                                            |
+
+| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 13         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The hero must be able to equip up to 4 available skills.          |
+| Rationale       | The hero should have an upper limit on the amount of skills they can currently equip in order to limit their skill usage in game and ensure fairness. |
+| Fit Criterion   | The attacker player can drag skills from the skill tree window to the on-screen skill display in order to equip them to the currently controlled hero. The on-screen skill display will only show 4 icons, and hold up to a maximum of 4 skills at a time. |
+| Priority        | High                                                              |
+
+| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 3          | Originator: Thien Trandinh (Oct 15, 2018)                         |
+| Description     | The hero must be able to perform a basic attack.                  |
 | Rationale       | The player must have a basic way of damaging enemies to kill them or break obstacles in order to achieve their objectives. |
-| Fit Criterion   | A player performs an attack to kill a spawned goblin enemy.       |
-| Priority        |                                                                   |
+| Fit Criterion   | Upon the attacker player pressing a hotkey set to attack, the currently controlled hero will perform their basic attack.  |
+| Priority        | High                                                              |
 
-| ID: FR-21       | Type: Functional                                                  |
+| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The attacking players will be able to utilize their equipped skills. |
-| Rationale       | The players must be able to use the skills they selected. These skills are necessary to give the players a sense of character customization. |
-| Fit Criterion   | A player presses a key to activate the skill "Fireball".          |
-| Priority        |                                                                   |
+| PUC: 4          | Originator: Thien Trandinh (Oct 15, 2018)                         |
+| Description     | The hero must be able to perform their equipped skill moves.      |
+| Rationale       | The players must be able to use the skills they selected for their hero. These skills are necessary to give the players a sense of character customization and individuality to each hero, as well as to use the skill's utility and power to help them achieve their objective. |
+| Fit Criterion   | Upon the attacker player pressing a hotkey set to a skill, the currently controlled hero will perform the respective skill. |
+| Priority        | High                                                              |
+
+| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 15         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | A hero whose health has reached 0 must die.                       |
+| Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have run out of health should die. |
+| Fit Criterion   | When the health of a hero has reached 0 or below, the hero will assume a state of death. |
+| Priority        | Very High                                                         |
+
+| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 15         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | Upon the death of a hero, they will no longer be controllable until respawned. |
+| Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have died should not be controllable for a set amount of time. |
+| Fit Criterion   | When a hero has died, they will remain inactive and uncontrollable in the game for a set period of time. |
+| Priority        | High                                                              |
+
+| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 17         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | A hero who has died must respawn again if the win condition has not yet been met. |
+| Rationale       | In order to progress the game and reset the attacker side's available actions, deceased heroes must return to the game as a healthy and controllable unit. |
+| Fit Criterion   | If the win condition has not been met as a result of a hero's death and their inactive period of time has passed, the hero will respawn on the current level of the game at a predetermined safe respawn location. |
+| Priority        | Very High                                                         |
+
+| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 16         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The attacker players controlling a healthy hero must be able to revive other heroes who have fallen in battle. |
+| Rationale       | In order to incite an additional layer of strategical complexity and challenge, attacker players controlling healthy heroes should be able to revive fallen heroes without penalty, but with great challenge in order to ensure fairness. |
+| Fit Criterion   | Upon a healthy hero approaching another fallen hero, the healthy hero should be presented the option to revive their fallen comrade. If this option is chosen, the healthy hero will take some amount of time to revive the fallen hero, and if the revival action is seen to completion, the attacker side will receive no penalty and both heroes will be healthy. The fallen hero will return with half health, while the reviving hero will keep their current health status. |
+| Priority        | Medium                                                            |
+
+| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 20, 27     | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The attacker players will have a limited field of vision.         |
+| Rationale       | In order to incite a sense of mystery and ensure fairness between the attacker and defender sides, the attacker players should have a limited view of the map surrounding their hero's location. |
+| Fit Criterion   | The field of the view for the attacker player will consist of a cone directly in front of the controlled hero. |
+| Priority        | Medium                                                            |
 
 #### Defender Mechanics
 
