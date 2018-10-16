@@ -183,47 +183,54 @@ The budget constraint for the development of the game is $200 for possible purch
 ### Individual Product Use Cases
 - TODO: Give each use case number, name, trigger condition, preconditions, procedure, and outcome.
 
-|   PUC No. 1   | Event: ?           |
+|   PUC No. 1   | Event: Moving the Camera            |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | The Player's character moves. |
+| Preconditions | The player is control of a character. |
+| Procedure     | 1. Get new position of the character.  2. Align Camera position with player's position. |
+| Outcome       | The Camera becomes aligned with the character. |
 
-|   PUC No. 2   | Event: ?           |
+|   PUC No. 2   | Event:  Moving the in game character           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | The corresponding key inputs to character movement is pressed. |
+| Preconditions | The player has control over the character to be moved.         |
+| Procedure     | 1. Obtain the input key id. 2. Move character by a predetermined amount. |
+| Outcome       | The character controlled by the player is moved a certain increment in the desired direction. |
 
-|   PUC No. 3   | Event: ?           |
+|   PUC No. 3   | Event: Basic Attacks           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Key input by attacking player. |
+| Preconditions | The player is in control of a single character. |
+| Procedure     | 1. Get direction that the character is facing. 2. Play the proper animation corresponding to the attack. 3. Damage to near by minions is calculated accordingly.|
+| Outcome       | The basic attack of the controlled character is performed. |
 
-|   PUC No. 4   | Event: ?           |
+|   PUC No. 4   | Event: Using skills |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Key input by a player. |
+| Preconditions | A skill is equipped to a character a player controls.   |
+| Procedure     | 1. Determine which skill is activated. 2. Perform the ability with the specified parameters of the skill. 3. Display the corresponding graphic components.|
+| Outcome       | The skill is performed.|
 
-|   PUC No. 5   | Event: ?           |
+|   PUC No. 5   | Event: Trigger Environmental Hazard |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | The attacking player steps on a specified terrain type.|
+| Preconditions | The terrain stepped on is special/enhanced by the defending player. |
+| Procedure     | 1. Determine the terrain type. 2. Activate the function of the terrain. |
+| Outcome       | The function of the given terrain type is activated. |
 
-|   PUC No. 6   | Event: ?           |
+|   PUC No. 6   | Event: Pick up item |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Key input by attacking player. |
+| Preconditions | The attacking player's character is within proximity of an item. |
+| Procedure     | 1. Determine what object is closest to the player character. 2. Remove the item from the scene. 3. Add the corresponding item attributes to the player's inventory. |
+| Outcome       | An item is added to the player's inventory. |
+
+|   PUC No. 7   | Event:  Collision with minions |
+|---------------|:-------------------|
+| Trigger       | A player or other in game character is occupying the same space as a minion. |
+| Preconditions | The characters are within each other's space.                  |
+| Procedure     | 1. Determine a collision has happened. 2. Calculate a force vector. 3. Apply the vector to the characters involved.                  |
+| Outcome       | The involved minion and other character are no longer in overlapping space.|
 
 |   PUC No. 7   | Event: ?           |
 |---------------|:-------------------|
