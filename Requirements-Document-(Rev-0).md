@@ -248,127 +248,127 @@ The budget constraint for the development of the game is $200 for possible purch
 
 |   PUC No. 10   | Event: View defending monster health |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Monster receives damage. |
+| Preconditions | Player is on the attacker's side.                  |
+| Procedure     | 1. Perform damage calculations. 2. Display health to attacking players.                  |
+| Outcome       | The attacking players can better target and plan around defending player's minions.                  |
 
 |   PUC No. 11   | Event: View current objectives            |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Button press from players.                 |
+| Preconditions | The player is on the attacking side.                  |
+| Procedure     | 1. Display current quest objectives for the dungeon.                  |
+| Outcome       | The player can now see available objectives in the game world.                  |
 
 |   PUC No. 12   | Event: View equipped skills           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Launching Dungeon Crawl Phase of game.  |
+| Preconditions | Skills are equipped to current controlled character.  |
+| Procedure     | 1. Determine which slots attach to what skills. 2. Render on screen for player viewing .  |
+| Outcome       | The attacking player is now able to see what abilities are available at any given moment.                  |
 
 |   PUC No. 13   | Event: Change equipped skills            |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Two mouse clicks with delay in-between.                  |
+| Preconditions | In the intermediate phase between dungeon levels.                  |
+| Procedure     | 1. Determine which skills are selected. 2. Remove skill that is equipped to character. 3. Attach new selected skill to character.                  |
+| Outcome       | A new skill is gained by the player.                  |
 
 |   PUC No. 14   | Event: Select Hero           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Mouse input                  |
+| Preconditions | In the pre phase of the game, at game match start.  |
+| Procedure     | 1. Determine which hero is selected by the player. 2. Assign character to player for control.                  |
+| Outcome       | The attacking player now has an character to control in the match.                  |
 
 |   PUC No. 15   | Event: Hero Dies           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Revive timer runs to zero or character health reaches zero.                  |
+| Preconditions | No extra lives left for attackers.                 |
+| Procedure     | 1. Remove the character/hero from play.                 |
+| Outcome       | The attacking players move towards a lose state.                  |
 
 |   PUC No. 16   | Event: Hero Revive           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Interaction between a downed character and an alive character.                  |
+| Preconditions | Both characters must be withiin proximity to each other. One of the characters must have more than zero hit points.                  |
+| Procedure     | 1. Bring the downed character to a playable state. 2. Give the newly revived player hit points to continue playing.                  |
+| Outcome       | The downed player becomes able to join the match again without loss to the team.                  |
 
 |   PUC No. 17   | Event: Hero Respawn           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Revive timer runs out.                  |
+| Preconditions | There are lives left for the attackers.                 |
+| Procedure     | 1. Remove old character avatar from scene. 2. Re-add the character in different location in the game world. 3. Deduct 1 life from the lives pool of the attacking team. 4. All player to resume control of character.               |
+| Outcome       | Allows a killed character's player to continue playing.                  |
 
 |   PUC No. 18   | Event: Attackers Win           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Main Quest Objective is completed and the Defending player's boss is defeated.     |
+| Preconditions | At least a single player on the attacking side is alive.                  |
+| Procedure     | 1. Display game statistics and player win/lose statuses. 2. Exit the match and return to main menu.                  |
+| Outcome       | The match is complete.                  |
 
-|   PUC No. 19   | Event: Attackers Lose|           |
+|   PUC No. 19  | Event: Attackers Lose| 
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | The attacking side loses all their lives.                  |
+| Preconditions | None.                  |
+| Procedure     | 1. Display game statistics and player win/lose statuses. 2. Exit the match and return to main menu.                  |
+| Outcome       | The match is complete.
 
 |   PUC No. 20   | Event: Moving the Camera           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Desire to move camera indicated by defending player. |
+| Preconditions | Playing as a defender, not in boss mode.                  |
+| Procedure     | 1. Determine direction indicated by the player. 2. Increment the camera position by a certain amount.                  |
+| Outcome       | The camera for the defender now presents a different view.                  |
 
 |   PUC No. 21   | Event:  Select Card for Deck            |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Mouse input.                  |
+| Preconditions | In the deck building phase before main content of match.                  |
+| Procedure     | 1. Determine which card is selected. 2. Add a copy to player deck.                  |
+| Outcome       | The player adds a card to their tool set for the match.                  |
 
 |   PUC No. 22   | Event: Select Card for placement           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Mouse Click Input                  |
+| Preconditions | In the Dungeon/defending portion of the game.                  |
+| Procedure     | 1. Determine which card is selected via screen coordinates. 2. Set card as context focus.                  |
+| Outcome       | The player now has a card active that they now can use. |
 
 |   PUC No. 23   | Event: Summon minions            |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | A position in the game world is selected.                  |
+| Preconditions | A Minion Card is selected by the Defender.                  |
+| Procedure     | 1. Determine the location in the game world that is selected. 2. Create minion in location selected as per card descriptions and parameters. |
+| Outcome       | A new minion is now in the game world impeding progress of the attacking team.                 |
 
 |   PUC No. 24   | Event: Create traps           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | A position in the game world is selected.                  |
+| Preconditions | A Trap card is selected by the Defender.                  |
+| Procedure     | 1. Determine the location in the game world that is selected. 2. Alter terrain type to trap at the specified location. |
+| Outcome       | A trap is now in the game world which is designed to stop the attacking players.                  |
 
 |   PUC No. 25   | Event: Create environmental Effect           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | A position in the game world is selected.                  |
+| Preconditions | An Environmental ability card is selected by the Defender.                  |
+| Procedure     | 1. Determine the location in the game world that is selected. 2. Create the desired environmental effect in the specified location.                  |
+| Outcome       | There is now a new obstacle the attacking players must bypass.                  |
 
 |   PUC No. 26   | Event: Create Structures           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | A position in the game world is selected.                  |
+| Preconditions | A Structure card is selected by the Defender.                  |
+| Procedure     | 1. Determine the location in the game world that is selected. 2. Create the structure determined by the card at the specified location.                  |
+| Outcome       | A new structure will now be found in the game world.                  |
 
 |   PUC No. 27   | Event: View World/Level           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
+| Trigger       | Key press is activated by the defending player.                  |
+| Preconditions |                   |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
