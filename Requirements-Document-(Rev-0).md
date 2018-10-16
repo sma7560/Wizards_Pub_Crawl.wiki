@@ -1402,6 +1402,11 @@ The game does not have any adaptability requirements. It only needs to run on it
 | Requirements Doc Rev 0 | Oct 16, 2018  | Document of Requirements |
 | First Demo             | Oct 23, 2018  | First demo of the game |
 | Implementation Rev 0   | TBD | First implementation of the game |
+| Validation & Verification Rev 0   | TBD | Testing for Rev 0 Implementation |
+| Concept & Requirements Doc Rev 1  | TBD | Updated High Concept and Requirements Doc for Rev 1 |
+| Implementation Rev 1   | TBD | Updated implementation for Rev 1 |
+| V & V Rev 1            | TBD | Testing for Rev 1 Implementation |
+| Final Demo             | TBD April 2019 | Final demonstration of game in front of judges |
 
 ## Risks
 - TODO: Identify any risks to the success of your project or its quality
