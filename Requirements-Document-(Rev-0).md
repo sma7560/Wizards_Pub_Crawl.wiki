@@ -532,6 +532,14 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Users can interact with usable objects with their controlled heroes anytime during the game play when available and when they meet the required conditions to perform the interaction. |
 | Priority        | Very High                                                               |
 
+| ID: FR-6        | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 5, 6, 7    | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The heroes must gain currency upon overcoming an obstacle.        |
+| Rationale       | The currency system is essential to unlocking tools that help with character progression. Therefore, a means of gaining currency is necessary. |
+| Fit Criterion   | Heroes whom overcome obstacles such as disarming a trap or defeating minions will be rewarded with a set amount of currency depending on the difficulty and strength of the obstacle. The system will keep track of the currency of each hero. |
+| Priority        | High                                                              |
+
 | ID: FR-7       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 38         | Originator: Zihao Chen (Oct 12, 2018)                             |
@@ -586,6 +594,14 @@ The budget constraint for the development of the game is $200 for possible purch
 | Description     | Each skill must have an associated tier number describing its strength. |
 | Rationale       | Tiered skills help incite a better sense of progression, as higher tiered skills result in more powerful skills. As the game progresses, heroes feel that they become stronger by unlocking higher tiered skills. |
 | Fit Criterion   | Each skill will have a predetermined associated tier number attached to it relating to its associated strength. This tier information will be visible on the skill tree. |
+| Priority        | Medium                                                            |
+
+| ID: FR-12       | Type: Functional (Attacker - In-Game Mechanics)                    |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 13         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | Locked skills must require necessary resources and qualifications to be achieved before being unlocked. |
+| Rationale       | New skills should not be unlocked unless earned by the hero. This instills a sense of accomplishment in the player's progression thus far, and prevents unlocking strong skills too early on in the game to ensure fairness. |
+| Fit Criterion   | Locked skills will require a predetermined amount of currency and current level of the dungeon in order to be unlocked, depending on the tier of the skill. For example, the higher tiered a skill is, the more costly the skill will be. Additionally, higher tiered skills cannot be unlocked until higher levels of the dungeon. Once the hero fulfills these requirements, the skill will be available for unlocking. |
 | Priority        | Medium                                                            |
 
 | ID: FR-14       | Type: Functional (Attacker - In-Game Mechanics)                   |
@@ -748,6 +764,14 @@ The budget constraint for the development of the game is $200 for possible purch
 | Rationale       | Damage is an essential component of combat mechanics, and will need to be properly calculated fairly as the game progresses in order to give the player a sense of accomplishment and fairness. |
 | Fit Criterion   | The system will analyze character attributes and a combination of other factors to calculate the resulting damage using pre-determined rules set in the game. |
 | Priority        | High                                                              |
+
+| ID: FR-11       | Type: Functional (Primary Gameplay Mode)                          |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 3, 4, 10   | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The system shall correctly apply damage to affected characters upon an attack. |
+| Rationale       | Damage is an essential component of combat mechanics, and will need to be properly applied to affected characters in order to assume fairness. |
+| Fit Criterion   | The system will analyze attacks performed in the game and apply the correct damage done by depleting the health of affected characters in accordance. |
+| Priority        | Very High                                                         |
 
 | ID: FR-12       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:-------------------------------------------------------------------|
