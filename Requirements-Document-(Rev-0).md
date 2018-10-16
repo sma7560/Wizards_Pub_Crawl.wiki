@@ -1397,10 +1397,11 @@ The game does not have any adaptability requirements. It only needs to run on it
 ## Project Schedule
 | Deliverable   | Due Date | Description |
 |:--------------|:---------|:----------------------------------------------------------|
-| High Concept Doc | Sept 25, 2018| High level description of game, backstory, and mechanics |
-| Sales Pitch Demo | Oct 2, 2018| Sales pitch demonstrating gameplay |
-| Requirements Doc | Oct 16, 2018| Document of Requirements |
-| First Demo       | Oct 23, 2018| First demo of the game |
+| High Concept Doc Rev 0 | Sept 25, 2018 | High level description of game, backstory, and mechanics |
+| Sales Pitch Demo       | Oct 2, 2018   | Sales pitch demonstrating gameplay |
+| Requirements Doc Rev 0 | Oct 16, 2018  | Document of Requirements |
+| First Demo             | Oct 23, 2018  | First demo of the game |
+| Implementation Rev 0   | TBD | First implementation of the game |
 
 ## Risks
 - TODO: Identify any risks to the success of your project or its quality
