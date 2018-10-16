@@ -671,7 +671,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### Pre-match Setup
 
-| ID: FR-23      | Type: Functional                                             |
+| ID: FR-23      | Type: Functional (Defender - Pre-match Setup)               |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defending player will be given a set amount of currency at the beginning of the game. |
@@ -689,7 +689,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### Deck Mechanics
 
-| ID: FR-25      | Type: Functional                                             |
+| ID: FR-25      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The player will be able able to draft a deck of 8 cards, that can be used to defend against the attackers. |
@@ -697,7 +697,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A player drafts a deck.                                      |
 | Priority      | High                                                         |
 
-| ID: FR-26      | Type: Functional                                             |
+| ID: FR-26      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The player will be able to buy different cards, by spending currency. |
@@ -705,7 +705,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The player spends half his currency to buy a card            |
 | Priority      | High                                                         |
 
-| ID: FR-27      | Type: Functional                                             |
+| ID: FR-27      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | Different cards will have different currency cost. The better it is, the more expensive. |
@@ -713,7 +713,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The player buys 1 expensive card, and 4 cheap cards.         |
 | Priority      | High                                                         |
 
-| ID: FR-28      | Type: Functional                                             |
+| ID: FR-28      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | Cards must have different ranks (1-3). Higher ranked cards will only be obtainable at higher floors. |
@@ -721,7 +721,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The player buys a rank 3 card at the pre-floor phase before the final map. |
 | Priority      | Medium                                                       |
 
-| ID: FR-29      | Type: Functional                                             |
+| ID: FR-29      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A defender's card must either be a minion, curse, or trap card. |
@@ -729,7 +729,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A card the player picks is a curse card.                     |
 | Priority      | Medium                                                       |
 
-| ID: FR-30      | Type: Functional                               |
+| ID: FR-30      | Type: Functional (Defender - Deck Mechanics)  |
 | :------------ | :--------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)      |
 | Description   | Each defender's card must have some effect.    |
@@ -737,7 +737,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A specific card spawns a rolling boulder trap. |
 | Priority      | Medium                                         |
 
-| ID: FR-31      | Type: Functional                                             |
+| ID: FR-31      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A defender's minion card will spawn an enemy/enemies.        |
@@ -745,7 +745,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A goblin minion card will spawn a goblin enemy.              |
 | Priority      | High                                                         |
 
-| ID: FR-32      | Type: Functional                                             |
+| ID: FR-32      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A trap card will spawn some kind of trap to hinder the attackers. |
@@ -753,7 +753,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A trap card creates a spiked pit the attackers can fall into. |
 | Priority      | High                                                         |
 
-| ID: FR-33      | Type: Functional                                             |
+| ID: FR-33      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A curse will cause an on-going debilitating effect that hinders the attackers for a set duration. |
@@ -761,7 +761,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A curse card slows the movement speed of all attackers by 10%. |
 | Priority      | High                                                         |
 
-| ID: FR-34      | Type: Functional                                             |
+| ID: FR-34      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A curse will cause an on-going debilitating effect that hinders the attackers for a set duration. |
@@ -771,7 +771,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### In-Game Mechanics
 
-| ID: FR-35      | Type: Functional                                             |
+| ID: FR-35      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator:                                                  |
 | Description   | The game shall display a bird's eye view of the game map for the defender. |
@@ -779,7 +779,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The defender will see a bird eye's view of the game map during the game. |
 | Priority      | High                                                         |
 
-| ID: FR-36      | Type: Functional                                             |
+| ID: FR-36      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defender should be able to move camera view around the game map. |
@@ -787,7 +787,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The defender moves to the top right-most of the map.         |
 | Priority      | High                                                         |
 
-| ID: FR-37     | Type: Functional                                             |
+| ID: FR-37     | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator:                                                  |
 | Description   | The system must always display the cards available to the defender player. |
@@ -795,7 +795,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The cards including their availability will always be displayed on-screen during defending gameplay. |
 | Priority      | High                                                         |
 
-| ID: FR-28     | Type: Functional                                             |
+| ID: FR-28     | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Zihao Chen (Oct 12, 2018)                        |
 | Description   | The system must display the energy bar of the defender.      |
@@ -803,7 +803,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The energy bar and its status will be displayed on-screen at all times to the defender during defending gameplay. |
 | Priority      | High                                                         |
 
-| ID: FR-39     | Type: Functional                                             |
+| ID: FR-39     | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Zihao Chen (Oct 12, 2018)                        |
 | Description   | The system must only allow a defender's card to be used when the necessary energy is available. |
@@ -811,7 +811,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | When the defender attempts to use a card and the amount of available energy is sufficient for the card's cost, the system will consume the necessary amount of energy and perform the card's effects in the game. |
 | Priority      | High                                                         |
 
-| ID: FR-40      | Type: Functional                                             |
+| ID: FR-40      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defender will be able to see the attacking characters at all time during gameplay. |
