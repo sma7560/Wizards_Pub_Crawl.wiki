@@ -765,7 +765,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-35      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
-| PUC: ?        | Originator:                                                  |
+| PUC: 27        | Originator:                                                  |
 | Description   | The game shall display a bird's eye view of the game map for the defender. |
 | Rationale     | Knowledge of the map is an essential component of the strategical aspect of the defender's game play. |
 | Fit Criterion | The defender will see a bird eye's view of the game map during the game. |
@@ -773,7 +773,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-36      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
-| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| PUC: 27        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defender should be able to move camera view around the game map. |
 | Rationale     | The defender should be allowed to check what is going on in the game map at all time. |
 | Fit Criterion | The defender moves to the top right-most of the map.         |
@@ -781,14 +781,14 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-37     | Type: Functional (Defender - In-Game Mechanics)              |
 | :------------ | :----------------------------------------------------------- |
-| PUC: ?        | Originator: Zihao Chen (Oct 12, 2018)                        |
+| PUC: 22        | Originator: Zihao Chen (Oct 12, 2018)                        |
 | Description   | The system must always display the cards available to the defender player. |
 | Rationale     | The defender player needs to know the cards they own and their availability in order to be aware of their possible next actions and to aid in their decision making. |
 | Fit Criterion | The cards including their availability will always be displayed on-screen during defending gameplay. |
 | Priority      | High                                                         |
 | ID: FR-28     | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
-| PUC: ?        | Originator: Zihao Chen (Oct 12, 2018)                        |
+| PUC: 22        | Originator: Zihao Chen (Oct 12, 2018)                        |
 | Description   | The system must display the energy bar of the defender.      |
 | Rationale     | Energy is a core mechanic of the defender's strategical gameplay. The defender player will need to access its status in order to help with their decision making of their future actions. |
 | Fit Criterion | The energy bar and its status will be displayed on-screen at all times to the defender during defending gameplay. |
@@ -796,7 +796,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-39     | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
-| PUC: ?        | Originator: Zihao Chen (Oct 12, 2018)                        |
+| PUC: 22        | Originator: Zihao Chen (Oct 12, 2018)                        |
 | Description   | The system must only allow a defender's card to be used when the necessary energy is available. |
 | Rationale     | To ensure fair gameplay, the use of defender cards must be limited to a reasonable interval. |
 | Fit Criterion | When the defender attempts to use a card and the amount of available energy is sufficient for the card's cost, the system will consume the necessary amount of energy and perform the card's effects in the game. |
@@ -804,15 +804,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-40      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
-| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
-| Description   | The defender will be able to see the attacking characters at all time during gameplay. |
-| Rationale     | The defender should be given knowledge of what the attacker is doing, in order to defend against them. |
-| Fit Criterion | The defender sees 3 attackers running down a hallway.        |
-| Priority      | High                                                         |
-
-| ID: FR-40      | Type: Functional (Defender - In-Game Mechanics)             |
-| :------------ | :----------------------------------------------------------- |
-| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| PUC: 28        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defender will be able to see the attacking characters at all time during gameplay. |
 | Rationale     | The defender should be given knowledge of what the attacker is doing, in order to defend against them. |
 | Fit Criterion | The defender sees 3 attackers running down a hallway.        |
