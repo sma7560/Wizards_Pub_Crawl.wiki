@@ -1409,10 +1409,12 @@ The game does not have any adaptability requirements. It only needs to run on it
 | Final Demo             | TBD April 2019 | Final demonstration of game in front of judges |
 
 ## Risks
-- TODO: Identify any risks to the success of your project or its quality
+Due to the time constraints, the game must be created and assembled in a timely manner at the risk of producing a sub-standard product which will negatively affect course grades.
 
 ## Costs
-- TODO: Identify any costs (money/time) necessary for you to complete your project
+Though there is no budget requirements put in place by Dr. Carette, the group is in agreement that the cost should not exceed $50 CAD per person. This project is being developed with Unity Personal Edition, with additional paid and free assets acquired from the Unity Asset Store.
+
+The game is projected to take 7 months time to complete with a hard deadline at the time of the final Demo in April 2019.
 
 ## User Documentation and Training
 
