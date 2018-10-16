@@ -451,24 +451,24 @@ The budget constraint for the development of the game is $200 for possible purch
 
 |   PUC No. 39   | Event: Finish a Match           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | End Game booleans set.                  |
+| Preconditions | In a match. End game conditions met between all participating players.                  |
+| Procedure     | 1. Display game status and winners. 2. Exit match. 3. Return to main menu.                  |
+| Outcome       | Game is complete.                  |
 
 |   PUC No. 40   | Event: Exiting a Match            |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Mouse click while in menus.                  |
+| Preconditions | In game accessing the in game menu.                  |
+| Procedure     | 1. Disconnect player from server. 2. Return quitting player to main menu screen.                  |
+| Outcome       | Player exits game and is back on the main menu.                  |
 
 |   PUC No. 41   | Event: Exit Game            |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Menu navigation and selection.                  |
+| Preconditions | In the main menu screen.                  |
+| Procedure     | 1. Close game program.                  |
+| Outcome       | Player is not in the game system anymore.                  |
 
 
 <!-- ------------------------------------------------------------------------------------------------------------- -->
