@@ -504,150 +504,174 @@ The budget constraint for the development of the game is $200 for possible purch
 
 #### Primary Gameplay Mode
 
-| ID: FR-8        | Type: Functional                                                  |
+| ID: FR-8        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
-| Description     | The system shall be able to spawn minions which attack the attackers. |
+| PUC: 23         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall be able to spawn minions.                        |
 | Rationale       | Minions are a necessary component of the combat mechanics of the game, and an essential strategical tool for the defender. |
 | Fit Criterion   | The system will spawn minions as directed by the defender according to previously scripted quantity and attributes. |
 | Priority        | High                                                              |
 
 
-| ID: FR-9        | Type: Functional                                                  |
+| ID: FR-9        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
-| Description     | The minions spawned by defenders shall be able to automatically follow and attack opposing players. |
-| Rationale       | Minions are a necessary component of the game. Their actions are a constituent factor in their existence and impact on game play. |
-| Fit Criterion   | The system shall know the attacker's real-time location and the AI will control minions to follow and attack them. |
+| PUC: 23         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The minions spawned by the defender must be able to automatically follow and attack opposing players. |
+| Rationale       | Minions are a necessary component of the game. Their actions are a constituent factor in their existence and impact on gameplay. |
+| Fit Criterion   | The system shall know the heroes' real-time location and the AI will control minions to automatically follow and attack them. |
 | Priority        | High                                                              |
 
-| ID: FR-11       | Type: Functional                                                  |
+| ID: FR-11       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                               |
+| PUC: 3, 4       | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall correctly calculate damage of characters during a fight. |
-| Rationale       | Damage is an essential component of combat mechanics, and will need to be properly calculated fairly as the game progresses in order to give the player a sense of accomplishment. |
+| Rationale       | Damage is an essential component of combat mechanics, and will need to be properly calculated fairly as the game progresses in order to give the player a sense of accomplishment and fairness. |
 | Fit Criterion   | The system will analyze character attributes and a combination of other factors to calculate the resulting damage using pre-determined rules set in the game. |
 | Priority        | High                                                              |
 
-| ID: FR-12       | Type: Functional                                                   |
+| ID: FR-12       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:-------------------------------------------------------------------|
-| PUC: ?          | Originator:                                                        |
-| Description     | The system must be able to display the player's attributes.        |
+| PUC: 9          | Originator: Zihao Chen (Oct 12, 2018)                              |
+| Description     | The system must be able to display the character attributes.       |
 | Rationale       | The players can analyze and tailor their individual gameplay style accordingly. |
 | Fit Criterion   | When the user selects the respective menu option or hotkey setting, the attribute window will open. The system will keep track of the attributes of each character in the game. |
 | Priority        | High                                                               |
 
-| ID: FR-14       | Type: Functional                                                  |
+| ID: FR-14       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
+| PUC: 6          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The effect of items shall take place as soon as players use it.   |
-| Rationale       | The player will require feedback once they use a resource to gain a sense of value from the item's usage. |
+| Rationale       | The player will require feedback once they use a resource to gain a sense of value for the item's usage. |
 | Fit Criterion   | When an item is selected from the inventory window, its predetermined effect occurs immediately. |
 | Priority        | Medium                                                            |
 
-| ID: FR-15       | Type: Functional                                                  |
+| ID: FR-15       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
+| PUC: 11          | Originator: Zihao Chen (Oct 12, 2018)                            |
 | Description     | The system must be able to display the objectives list of the players. |
 | Rationale       | The objective list is necessary to help re-enforce the player's goal. |
 | Fit Criterion   | The objectives list will always be on-screen during gameplay when in effect.  |
 | Priority        | High                                                              |
 
-| ID: FR-16       | Type: Functional                                                  |
+| ID: FR-16       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
+| PUC: 9          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must display the player's current in-game currency count. |
 | Rationale       | Currency allows the player to invest in their future progression. Therefore, it must be visible to the player to aid them in their decision making. |
-| Fit Criterion   | The player's currency will always be on-screen during gameplay.  |
+| Fit Criterion   | The player's currency will always be on-screen during gameplay.   |
 | Priority        | High                                                              |
 
-| ID: FR-19       | Type: Functional                                                  |
+| ID: FR-19       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
+| PUC: 2, 3, 4, 6 | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must be able to control the unused attacker characters when the number of attacker players is less than 3. |
 | Rationale       | The actions of uncontrolled attacker players should not inhibit the attacker side and should not lessen the challenge of the defender side as a result of an incomplete number of attacker players. |
 | Fit Criterion   | The system will be programmed with an AI to automatically control the actions of uncontrolled attacker characters, such as automatically attacking hostile minions and using skills based on the current situation. |
 | Priority        | High                                                              |
 
-| ID: FR-20       | Type: Functional                                                  |
+| ID: FR-20       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 9, 10      | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must be able to display the health of all characters.  |
 | Rationale       | Health is an important part of the win condition, and must be visible to the players at all times to help them assess the current situation and aid them in decision making. The health status of other characters are also integral for assessing the situation. |
 | Fit Criterion   | Health status will be visible on-screen at all times during gameplay with combat components, shown above the head of all characters possessing health. |
 | Priority        | High                                                              |
 
-| ID: FR-GP1    | Type: Functional (Primary Gameplay)                               |
+| ID: FR-GP1    | Type: Functional (Primary Gameplay Mode)                          |
 |:--------------|:------------------------------------------------------------------|
-| PUC: ?        | Originator:                                                       |
+| PUC: 31        | Originator: Zihao Chen (Oct 12, 2018)                            |
 | Description   | The game shall end with the defender's victory when attackers lose all six lives from their shared life pool. |
-| Rationale     | The win condition must be enforced at the end of the game. In this case, the win condition for the defender side is when the attacker side loses a total of six lives from the attacker characters' shared life pool. |
-| Fit Criterion | The attackers will begin with a shared life pool of six lives. The attackers lose a life when one of the attacker character's health reaches 0, which is subtracted by one from the shared life pool. The game ends and the defender wins when the attackers' shared life pool reaches 0. |
+| Rationale     | The win condition must be enforced at the end of the game. In this case, the win condition for the defender side is when the attacker side loses a total of six lives from the heroes' shared life pool. |
+| Fit Criterion | The attackers will begin with a shared life pool of six lives. The attackers lose a life when one of the hero's health reaches 0, which is subtracted by one from the shared life pool. The game ends and the defender wins when the attackers' shared life pool reaches 0. |
 | Priority      | Very High                                                         |
 
-| ID: FR-GP2      | Type: Functional (Primary Gameplay)                               |
+| ID: FR-GP2      | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                                                       |
+| PUC: 31         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall end with the defender's victory if the attackers do not clear the current dungeon floor within the set time limit. |
 | Rationale       | The win condition must be enforced at the end of the game. In this case, the win condition for the defender side is when the attacker side cannot complete the main objective and clear the current dungeon floor within the set time limit. |
 | Fit Criterion   | The start of a dungeon stage will begin with a set time limit of 5 minutes, which will decrement based on real-world time. If the attackers cannot clear the final objective of reaching the door to the next floor within the set time limit, the game will end with the defender's victory. |
 | Priority        | Very High                                                         |
 
+| ID: FR-GP2      | Type: Functional (Primary Gameplay Mode)                          |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 30         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The system shall end with the attacker's victory if the attackers successfully clear all stages. |
+| Rationale       | The win condition must be enforced at the end of the game. In this case, the win condition for the attacker side is when the attackers successfully clear the main objectives for each stage. |
+| Fit Criterion   | When the attackers complete each stage including successfully defeating the final boss at the last stage, the game ends in the attacker's victory. |
+| Priority        | Very High                                                         |
+
 #### Alternate Game Modes
 
-| ID: FR-6        | Type: Functional                                                  |
+| ID: FR-6        | Type: Functional (Alternate Game Mode)                            |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
-| Description     | A single player, practice mode will be available to players, where they can play as the attacker or defender. |
+| PUC: 36         | Originator: Thien Trandinh (Oct 15, 2018)                         |
+| Description     | A single player practice mode will be available, where players can play as an attacker or defender. |
 | Rationale       | There should be a game mode where a player can freely test skills and gameplay mechanics. |
-| Fit Criterion   | A player selects practice mode from the game menu, and plays as the attacker. |
-| Priority        | Low                                                              |
+| Fit Criterion   | A player selects practice mode from the "New Game" menu, then selects which side they would like to play (attacker or defender). Once chosen, a new match fulfilling these requirements is initialized. |
+| Priority        | Low                                                               |
 
 ### Menus and other Systems
 
-| ID: FR-2        | Type: Functional                                                  |
+| ID: FR-2        | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system shall be able to display four menu options: New Game, Resume, Settings, Quit. |
-| Rationale       | The user can easily navigate through the system and easily request the system to perform a desired action. |
+| PUC: 33         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system must display four menu options: New Game, How to Play, Settings, Quit. |
+| Rationale       | The user can easily navigate through the system and request the system to perform a desired action. |
 | Fit Criterion   | After the game's initialization, a menu is displayed providing four options to determine the next actions of the system. |
-| Priority        | High  
+| Priority        | High                                                              |
+
+| ID: FR-2        | Type: Functional (Menu)                                           |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 33         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The system must display two menu options in the "New Game" menu: New Match, Practice Mode. |
+| Rationale       | The user can easily navigate through the system and request the system to perform a desired action. |
+| Fit Criterion   | After the game's initialization and when "New Game" is selected from the first menu, a new menu displays with two options of "New Match" and "Practice Mode". |
+| Priority        | Medium                                                            |
 
 | ID: FR-M1       | Type: Functional (Menu)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system shall load a new game when the player selects the "New Game" button. |
+| PUC: 36         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall load a new game when the player selects the "New Match" button from the "New Game" menu. |
 | Rationale       | The game needs to transition from its initial start menu to the core gameplay. |
-| Fit Criterion   | When the game is initially launched, a menu is displayed and providing four options. One of these options will be "New Game", which will begin a new game instance when selected. |
+| Fit Criterion   | When the game is initially launched, a menu is displayed. From the "New Game" menu, when the "New Match" button is selected, the game initializes an instance of a new match. |
 | Priority        | Very High                                                         |
 
 | ID: FR-M2        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 33         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall display the current system configuration setting and options when the player selects the "Settings" button. |
 | Rationale       | The player will need to view available configurations in order to customize the game's settings to their individual needs and tastes. |
 | Fit Criterion   | When the player accesses the settings options from the main menu or from the in-game menu or hotkey, the system configuration options will open. |
-| Priority        | High                                                         |
+| Priority        | High                                                              |
+
+| ID: FR-M2        | Type: Functional (Menu)                                          |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 33         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The settings configuration must be accessible at any time.        |
+| Rationale       | The player will need to customize the game's settings to their individual needs at any point during gameplay. |
+| Fit Criterion   | The settings menu option will be accessible at all times either on-screen and/or through a hotkey setting that will display the settings configuration menu when selected by the player. |
+| Priority        | High                                                              |
 
 | ID: FR-M3        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 33         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must allow users to change the configuration of the system. |
 | Rationale       | The player will need to customize the game's settings to their individual needs and tastes. |
 | Fit Criterion   | After the player has accessed and changed the configurations in the settings options, the system will apply the new changes accordingly. |
-| Priority        | High                                                         |
+| Priority        | High                                                              |
 
 | ID: FR-M4        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system shall display a simple tutorial when the player selects the "Help" button. |
+| PUC: 33         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall display a simple tutorial when the player selects the "How to Play" button. |
 | Rationale       | The player will need a resource to help them learn the game, thus a tutorial will increase the system's ease of use. |
 | Fit Criterion   | After players select the "Help" button from the menu, a tutorial window in the form of a text message with possible images will inform them of the controls and mechanics of the game. |
-| Priority        | Medium                                                         |
+| Priority        | Medium                                                            |
 
-| ID: FR-M5        | Type: Functional (Menu)                                          |
+| ID: FR-M5       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 33, 41     | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must terminate when the player selects the "Quit" button. |
 | Rationale       | The system should allow users to exit when desired. The availability of the option will also help in protecting the integrity of the current game's status and its files. |
 | Fit Criterion   | When players select the "Quit" option from the menu, the game will safely exit. |
