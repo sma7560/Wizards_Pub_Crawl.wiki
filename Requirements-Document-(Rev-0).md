@@ -786,7 +786,8 @@ The budget constraint for the development of the game is $200 for possible purch
 | Rationale     | The defender player needs to know the cards they own and their availability in order to be aware of their possible next actions and to aid in their decision making. |
 | Fit Criterion | The cards including their availability will always be displayed on-screen during defending gameplay. |
 | Priority      | High                                                         |
-| ID: FR-28     | Type: Functional (Defender - In-Game Mechanics)             |
+
+| ID: FR-38     | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 22        | Originator: Zihao Chen (Oct 12, 2018)                        |
 | Description   | The system must display the energy bar of the defender.      |
