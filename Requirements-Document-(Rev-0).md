@@ -1116,11 +1116,11 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-6     | Type: Non-Functional (Requisite Assets - Visual) |
 |:--------------|:-------------------------------------------------|
-| PUC: ?        | Originator: ?                                    |
-| Description   | ?                                                |
-| Rationale     | ?                                                |
-| Fit Criterion | ?                                                |
-| Priority      | ?                                                |
+| PUC: ?        | Originator: Ethan Chan (Oct 15, 2018)                                    |
+| Description   | The game will follow a very stylized and simplistic approach to graphics. Settling for low polygon 3D assets used in a 2D game way.                                                |
+| Rationale     | To improve graphical longevity of the game as well as access for the target audience regardless of their own computer set up.                                                |
+| Fit Criterion | The game is able to run on many computers, each varying in graphics processing ability.                                                |
+| Priority      | Medium                                                |
 
 ## Usability and Humanity Requirements
 
