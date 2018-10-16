@@ -137,14 +137,14 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | PUC | PUC Name | Actor(s) | Input/Output |
 |:---:|----------|------------------|--------------|
-|  1  | Moving the Camera | Attacking Player, Defending Player (Boss)| 3D position vector (In/Out)            |
-|  2  | Moving the in game character | Attacking Player, Defending Player (Boss) | Key Input (In), 3D Position Vector (Out)|
+|  1  | Moving the Camera | Attacking Player, Defending Player (Boss)| 2D position vector (In/Out)            |
+|  2  | Moving the in game character | Attacking Player, Defending Player (Boss) | Key Input (In), 2D Position Vector (Out)|
 |  3  | Basic Attacks | Attacking Player, Defending Player (Boss) | Key Input (In)   |
 |  4  | Using skills | Attacking Player, Defending Player (Boss) | Key Input (In)    |
 |  5  | Trigger Environmental Hazard| Attacking Player | Trigger Boolean Value (In)  |
 |  6  | Pick up items | Attacking Player | Key Input (In), Data Value Change (Out)   |
-|  7  | Collision with minions | Attacking Player |  Trigger Boolean Value (In), 3D Force Vector (Out) |
-|  8  | Collision with walls | Attacking Player, Defending Player (Boss) |  Trigger Boolean Value (In), 3D Force Vector (Out) |
+|  7  | Collision with minions | Attacking Player |  Trigger Boolean Value (In), 2D Force Vector (Out) |
+|  8  | Collision with walls | Attacking Player, Defending Player (Boss) |  Trigger Boolean Value (In), 2D Force Vector (Out) |
 |  9  | View Hero Statistics | Attacking Player | Key Input (In), Statistics Window (Out) |
 |  10 | View defending monster health | Attacking Player | Minion Life Boolean (In)       |
 |  11 | View current objectives | Attacking Player | Key Input (In), Quest Window (Out)   |
@@ -154,30 +154,30 @@ The budget constraint for the development of the game is $200 for possible purch
 |  15 | Hero Dies | Attacking Player | Hero Life Value (In), Hero Life Boolean Value (Out) |
 |  16 | Hero Revive | Attacking Player | Hero Life Boolean Value (In), Key Input (In),  Hero Life Boolean Value (Out)|
 |  17 | Hero Respawn | Attacking Player |  Hero Life Boolean Value (In), Hero Life Value (Out) |
-|  18 | Attackers Win | Attacking Player | Match Status (Out)|
-|  19 | Attackers Lose| Attacking Player | Match Status (Out)            |
-|  20 | Moving the Camera      | Defending Player | Key Input (In), 3D Position Vector (Out)|
+|  18 | Attackers Win | Attacking Player | System Notification (Out) |
+|  19 | Attackers Lose| Attacking Player | System Notification (Out) |
+|  20 | Moving the Camera      | Defending Player | Key Input (In), 2D Position Vector (Out)|
 |  21 | Select Card for Deck | Defending Player | Mouse Input (In), Data Value Change (Out), Card Selection Boolean Change (Out)|
 |  22 | Select Card for placement    | Defending Player | Mouse Input (In), Card Selection Boolean Change (Out) |
-|  23 | Summon minions        | Defending Player | ?            |
-|  24 | Create traps      | Defending Player | ?            |
-|  25 | Create environmental Effect  | Defending Player | ?            |
-|  26 | Create Structures         | Defending Player | ?            |
-|  27 | View World/Level | Defending Player | ?            |
-|  28 | View Attacking Player Position        | Defending Player | ?            |
-|  29 | Resource Generation Destroyed | Defending Player | ?            |
-|  30 | Defender Lose| Defending Player | ?            |
-|  31 | Defender Win        | Defending Player | ?            |
-|  32 | Minion Death         | Defending Player | ?            |
-|  33 | Access In game Menus        | All Players | ?            |
-|  34 | Switch Game Phases       | All Players | ?            |
-|  35 | Search for a Match | All Player | ?            |
-|  36 | Start new Match | All Player | ?            |
-|  37 | Join a Match | All Player | ?            |
-|  38 | Progress Levels         | All Player | ?            |
-|  39 | Finish a Match         | All Player | ?            |
-|  40 | Exiting a Match        | All Player | ?            |
-|  41 | Exit Game         | All Player | ?            |
+|  23 | Summon minions        | Defending Player | 3D Position Vector (In)|
+|  24 | Create traps      | Defending Player | 2D Position Vector (In)    |
+|  25 | Create environmental Effect  | Defending Player | 2D Position Vector (In) |
+|  26 | Create Structures         | Defending Player | 2D Position Vector (In)    |
+|  27 | View World/Level | Defending Player | Key Input (In)  |
+|  28 | View Attacking Player Position | Defending Player | Key Input (In) |
+|  29 | Resource Generation Destroyed | Defending Player | System Notification (Out) |
+|  30 | Defender Lose| Defending Player | System Notification (Out) |
+|  31 | Defender Win | Defending Player | System Notification (Out) |
+|  32 | Minion Death | Defending Player | Game Effect (Out), Statistic Change (Out) |
+|  33 | Access In game Menus | All Players | Mouse Input (In)|
+|  34 | Switch Game Phases   | All Players | Level Status Boolean (In), Load new level (Out) |
+|  35 | Search for a Match | All Players |  Mouse Input (In), Keyboard Input (In) |
+|  36 | Start new Match | All Players | Mouse Input (In), Load Level (Out) |
+|  37 | Join a Match | All Players | Mouse Input (In), Load Level (Out)    |
+|  38 | Transition Between Levels         | All Players | level Status Boolean (In), Load next scene (out) |
+|  39 | Finish a Match         | All Players | level Status Boolean (In), Load next scene (out) |
+|  40 | Exiting a Match        | All Player | Mouse Input (In), Key Input (In), Load Menus (Out) |
+|  41 | Exit Game         | All Players | Key Input (In), Mouse Input (In) |
 
 
 ### Individual Product Use Cases
