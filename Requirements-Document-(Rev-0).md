@@ -596,7 +596,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Each skill will have a predetermined associated tier number attached to it relating to its associated strength. This tier information will be visible on the skill tree. |
 | Priority        | Medium                                                            |
 
-| ID: FR-12       | Type: Functional (Attacker - In-Game Mechanics)                    |
+| ID: FR-14       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 13         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | Locked skills must require necessary resources and qualifications to be achieved before being unlocked. |
@@ -604,7 +604,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Locked skills will require a predetermined amount of currency and current level of the dungeon in order to be unlocked, depending on the tier of the skill. For example, the higher tiered a skill is, the more costly the skill will be. Additionally, higher tiered skills cannot be unlocked until higher levels of the dungeon. Once the hero fulfills these requirements, the skill will be available for unlocking. |
 | Priority        | Medium                                                            |
 
-| ID: FR-14       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-15       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 13         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The hero must be able to equip up to 4 available skills.          |
@@ -612,7 +612,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The attacker player can drag skills from the skill tree window to the on-screen skill display in order to equip them to the currently controlled hero. The on-screen skill display will only show 4 icons, and hold up to a maximum of 4 skills at a time. |
 | Priority        | High                                                              |
 
-| ID: FR-15       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-16       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 3          | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Description     | The hero must be able to perform a basic attack.                  |
@@ -620,7 +620,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Upon the attacker player pressing a hotkey set to attack, the currently controlled hero will perform their basic attack.  |
 | Priority        | High                                                              |
 
-| ID: FR-16       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-17       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 4          | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Description     | The hero must be able to perform their equipped skill moves.      |
@@ -628,7 +628,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Upon the attacker player pressing a hotkey set to a skill, the currently controlled hero will perform the respective skill. |
 | Priority        | High                                                              |
 
-| ID: FR-17       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-18       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 15         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | A hero whose health has reached 0 must die.                       |
@@ -636,7 +636,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When the health of a hero has reached 0 or below, the hero will assume a state of death. |
 | Priority        | Very High                                                         |
 
-| ID: FR-18       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-19       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 15         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | Upon the death of a hero, they will no longer be controllable until respawned. |
@@ -644,7 +644,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When a hero has died, they will remain inactive and uncontrollable in the game for a set period of time. |
 | Priority        | High                                                              |
 
-| ID: FR-19       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-20       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 17         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | A hero who has died must respawn again if the win condition has not yet been met. |
@@ -652,7 +652,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | If the win condition has not been met as a result of a hero's death and their inactive period of time has passed, the hero will respawn on the current level of the game at a predetermined safe respawn location. |
 | Priority        | Very High                                                         |
 
-| ID: FR-20       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 16         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The attacker players controlling a healthy hero must be able to revive other heroes who have fallen in battle. |
@@ -660,7 +660,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Upon a healthy hero approaching another fallen hero, the healthy hero should be presented the option to revive their fallen comrade. If this option is chosen, the healthy hero will take some amount of time to revive the fallen hero, and if the revival action is seen to completion, the attacker side will receive no penalty and both heroes will be healthy. The fallen hero will return with half health, while the reviving hero will keep their current health status. |
 | Priority        | Medium                                                            |
 
-| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-22       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 20, 27     | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The attacker players will have a limited field of vision.         |
@@ -672,7 +672,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### Pre-match Setup
 
-| ID: FR-6      | Type: Functional                                             |
+| ID: FR-23      | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defending player will be given a set amount of currency at the beginning of the game. |
@@ -680,7 +680,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A player gains currency at the start of the game.            |
 | Priority      | High                                                         |
 
-| ID: FR-6      | Type: Functional                                             |
+| ID: FR-24      | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defending player will have access to his extra currency obtained while playing the game during every pre-floor phase. |
@@ -690,7 +690,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### Deck Mechanics
 
-| ID: FR-6      | Type: Functional                                             |
+| ID: FR-25      | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The player will be able able to draft a deck of 8 cards, that can be used to defend against the attackers. |
@@ -698,7 +698,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A player drafts a deck.                                      |
 | Priority      | High                                                         |
 
-| ID: FR-6      | Type: Functional                                             |
+| ID: FR-26      | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The player will be able to buy different cards, by spending currency. |
@@ -706,7 +706,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The player spends half his currency to buy a card            |
 | Priority      | High                                                         |
 
-| ID: FR-6      | Type: Functional                                             |
+| ID: FR-27      | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | Different cards will have different currency cost. The better it is, the more expensive. |
@@ -714,7 +714,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The player buys 1 expensive card, and 4 cheap cards.         |
 | Priority      | High                                                         |
 
-| ID: FR-6      | Type: Functional                                             |
+| ID: FR-28      | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | Cards must have different ranks (1-3). Higher ranked cards will only be obtainable at higher floors. |
@@ -722,7 +722,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The player buys a rank 3 card at the pre-floor phase before the final map. |
 | Priority      | Medium                                                       |
 
-| ID: FR-6      | Type: Functional                                             |
+| ID: FR-29      | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A defender's card must either be a minion, curse, or trap card. |
@@ -730,7 +730,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A card the player picks is a curse card.                     |
 | Priority      | Medium                                                       |
 
-| ID: FR-6      | Type: Functional                               |
+| ID: FR-30      | Type: Functional                               |
 | :------------ | :--------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)      |
 | Description   | Each defender's card must have some effect.    |
@@ -738,7 +738,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A specific card spawns a rolling boulder trap. |
 | Priority      | Medium                                         |
 
-| ID: FR-6      | Type: Functional                                             |
+| ID: FR-31      | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A defender's minion card will spawn an enemy/enemies.        |
@@ -746,7 +746,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A goblin minion card will spawn a goblin enemy.              |
 | Priority      | High                                                         |
 
-| ID: FR-6      | Type: Functional                                             |
+| ID: FR-32      | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A trap card will spawn some kind of trap to hinder the attackers. |
@@ -754,7 +754,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A trap card creates a spiked pit the attackers can fall into. |
 | Priority      | High                                                         |
 
-| ID: FR-6      | Type: Functional                                             |
+| ID: FR-33      | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A curse will cause an on-going debilitating effect that hinders the attackers for a set duration. |
@@ -762,7 +762,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A curse card slows the movement speed of all attackers by 10%. |
 | Priority      | High                                                         |
 
-| ID: FR-6      | Type: Functional                                             |
+| ID: FR-34      | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A curse will cause an on-going debilitating effect that hinders the attackers for a set duration. |
@@ -772,7 +772,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### In-Game Mechanics
 
-| ID: FR-6      | Type: Functional                                             |
+| ID: FR-35      | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator:                                                  |
 | Description   | The game shall display a bird's eye view of the game map for the defender. |
@@ -780,7 +780,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The defender will see a bird eye's view of the game map during the game. |
 | Priority      | High                                                         |
 
-| ID: FR-6      | Type: Functional                                             |
+| ID: FR-36      | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defender should be able to move camera view around the game map. |
@@ -788,7 +788,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The defender moves to the top right-most of the map.         |
 | Priority      | High                                                         |
 
-| ID: FR-18     | Type: Functional                                             |
+| ID: FR-37     | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator:                                                  |
 | Description   | The system must always display the cards available to the defender player. |
@@ -796,7 +796,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The cards including their availability will always be displayed on-screen during defending gameplay. |
 | Priority      | High                                                         |
 
-| ID: FR-22     | Type: Functional                                             |
+| ID: FR-238     | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Zihao Chen (Oct 12, 2018)                        |
 | Description   | The system must display the energy bar of the defender.      |
@@ -804,7 +804,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The energy bar and its status will be displayed on-screen at all times to the defender during defending gameplay. |
 | Priority      | High                                                         |
 
-| ID: FR-23     | Type: Functional                                             |
+| ID: FR-39     | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Zihao Chen (Oct 12, 2018)                        |
 | Description   | The system must only allow a defender's card to be used when the necessary energy is available. |
@@ -812,7 +812,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | When the defender attempts to use a card and the amount of available energy is sufficient for the card's cost, the system will consume the necessary amount of energy and perform the card's effects in the game. |
 | Priority      | High                                                         |
 
-| ID: FR-6      | Type: Functional                                             |
+| ID: FR-40      | Type: Functional                                             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defender will be able to see the attacking characters at all time during gameplay. |
@@ -822,7 +822,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### In-Game Mechanics
 
-| ID: FR-6        | Type: Functional                                                  |
+| ID: FR-41        | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator:                              |
 | Description     | The game shall display a game map for the defender. |
@@ -830,7 +830,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The defender shall be able to request this service anytime during the game play. |
 | Priority        | High                                                              |
 
-| ID: FR-18       | Type: Functional                                                  |
+| ID: FR-42       | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator:                              |
 | Description     | The system must always display the cards available to the defender player. |
@@ -838,7 +838,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The cards including their availability will always be displayed on-screen during defending gameplay. |
 | Priority        | High                                                              |
 
-| ID: FR-22       | Type: Functional                                                  |
+| ID: FR-43       | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must display the energy bar of the defender.           |
@@ -846,7 +846,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The energy bar and its status will be displayed on-screen at all times to the defender during defending gameplay. |
 | Priority        | High                                                              |
 
-| ID: FR-23       | Type: Functional                                                  |
+| ID: FR-44       | Type: Functional                                                  |
 |:----------------|:------------------------------------------------------------------|
 | PUC: ?          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must only allow a defender's card to be used when the necessary energy is available. |
@@ -856,7 +856,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 #### Primary Gameplay Mode
 
-| ID: FR-8        | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-45        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 34         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The pre-match setup phase must occur prior to all dungeon-crawling phases and the final boss phase. |
@@ -864,7 +864,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The system will insert a 1 minute pre-match setup phase prior to all dungeon crawling phases and the final boss phase. |
 | Priority        | High                                                              |
 
-| ID: FR-8        | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-46        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 34         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The first phase following the pre-match setup phase must be the dungeon-crawling phase for two iterations. |
@@ -872,7 +872,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Following an initial and necessary pre-match setup phase, the system will start the dungeon-crawling phase. The dungeon-crawling phase will occur twice (once for each level), with a pre-match setup phase in-between. |
 | Priority        | Very High                                                         |
 
-| ID: FR-8        | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-47        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 34         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The final phase must be the final boss phase.                     |
@@ -880,7 +880,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Following all other phases, the system will finally initialize the final boss phase. |
 | Priority        | Very High                                                         |
 
-| ID: FR-8        | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-48        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 23         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall be able to spawn minions.                        |
@@ -889,7 +889,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Priority        | High                                                              |
 
 
-| ID: FR-9        | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-49        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 23         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The minions spawned by the defender must be able to automatically follow and attack opposing players. |
@@ -897,7 +897,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The system shall know the heroes' real-time location and the AI will control minions to automatically follow and attack them. |
 | Priority        | High                                                              |
 
-| ID: FR-11       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-50       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 3, 4       | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall correctly calculate damage of characters during a fight. |
@@ -905,7 +905,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The system will analyze character attributes and a combination of other factors to calculate the resulting damage using pre-determined rules set in the game. |
 | Priority        | High                                                              |
 
-| ID: FR-11       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-51       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 3, 4, 10   | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The system shall correctly apply damage to affected characters upon an attack. |
@@ -913,7 +913,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The system will analyze attacks performed in the game and apply the correct damage done by depleting the health of affected characters in accordance. |
 | Priority        | Very High                                                         |
 
-| ID: FR-12       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-52       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:-------------------------------------------------------------------|
 | PUC: 9          | Originator: Zihao Chen (Oct 12, 2018)                              |
 | Description     | The system must be able to display the character attributes.       |
@@ -921,7 +921,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When the user selects the respective menu option or hotkey setting, the attribute window will open. The system will keep track of the attributes of each character in the game. |
 | Priority        | High                                                               |
 
-| ID: FR-14       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-53       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 6          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The effect of items shall take place as soon as players use it.   |
@@ -929,7 +929,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When an item is selected from the inventory window, its predetermined effect occurs immediately. |
 | Priority        | Medium                                                            |
 
-| ID: FR-15       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-54       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 11          | Originator: Zihao Chen (Oct 12, 2018)                            |
 | Description     | The system must be able to display the objectives list of the players. |
@@ -937,7 +937,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The objectives list will always be on-screen during gameplay when in effect.  |
 | Priority        | High                                                              |
 
-| ID: FR-16       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-55       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 9          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must display the player's current in-game currency count. |
@@ -945,7 +945,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The player's currency will always be on-screen during gameplay.   |
 | Priority        | High                                                              |
 
-| ID: FR-19       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-56       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 2, 3, 4, 6 | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must be able to control the unused attacker characters when the number of attacker players is less than 3. |
@@ -953,7 +953,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The system will be programmed with an AI to automatically control the actions of uncontrolled attacker characters, such as automatically attacking hostile minions and using skills based on the current situation. |
 | Priority        | High                                                              |
 
-| ID: FR-20       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-57       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 9, 10      | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must be able to display the health of all characters.  |
@@ -961,7 +961,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Health status will be visible on-screen at all times during gameplay with combat components, shown above the head of all characters possessing health. |
 | Priority        | High                                                              |
 
-| ID: FR-GP1    | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-58    | Type: Functional (Primary Gameplay Mode)                          |
 |:--------------|:------------------------------------------------------------------|
 | PUC: 31        | Originator: Zihao Chen (Oct 12, 2018)                            |
 | Description   | The game shall end with the defender's victory when attackers lose all six lives from their shared life pool. |
@@ -969,7 +969,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The attackers will begin with a shared life pool of six lives. The attackers lose a life when one of the hero's health reaches 0, which is subtracted by one from the shared life pool. The game ends and the defender wins when the attackers' shared life pool reaches 0. |
 | Priority      | Very High                                                         |
 
-| ID: FR-GP2      | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-59      | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 31         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall end with the defender's victory if the attackers do not clear the current dungeon floor within the set time limit. |
@@ -977,7 +977,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The start of a dungeon stage will begin with a set time limit of 5 minutes, which will decrement based on real-world time. If the attackers cannot clear the final objective of reaching the door to the next floor within the set time limit, the game will end with the defender's victory. |
 | Priority        | Very High                                                         |
 
-| ID: FR-GP2      | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-60      | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 30         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The system shall end with the attacker's victory if the attackers successfully clear all stages. |
@@ -987,7 +987,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 #### Alternate Game Modes
 
-| ID: FR-6        | Type: Functional (Alternate Game Mode)                            |
+| ID: FR-61        | Type: Functional (Alternate Game Mode)                            |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 36         | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Description     | A single player practice mode will be available, where players can play as an attacker or defender. |
@@ -997,7 +997,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ### Menus and other Systems
 
-| ID: FR-2        | Type: Functional (Menu)                                           |
+| ID: FR-M1        | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 33         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must display four menu options: New Game, How to Play, Settings, Quit. |
@@ -1005,7 +1005,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | After the game's initialization, a menu is displayed providing four options to determine the next actions of the system. |
 | Priority        | High                                                              |
 
-| ID: FR-2        | Type: Functional (Menu)                                           |
+| ID: FR-M2        | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 33         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The system must display two menu options in the "New Game" menu: New Match, Practice Mode. |
@@ -1013,7 +1013,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | After the game's initialization and when "New Game" is selected from the first menu, a new menu displays with two options of "New Match" and "Practice Mode". |
 | Priority        | Medium                                                            |
 
-| ID: FR-M1       | Type: Functional (Menu)                   |
+| ID: FR-M3       | Type: Functional (Menu)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 36         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall load a new game when the player selects the "New Match" button from the "New Game" menu. |
@@ -1021,7 +1021,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When the game is initially launched, a menu is displayed. From the "New Game" menu, when the "New Match" button is selected, the game initializes an instance of a new match. |
 | Priority        | Very High                                                         |
 
-| ID: FR-M2        | Type: Functional (Menu)                                          |
+| ID: FR-M4        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 33         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall display the current system configuration setting and options when the player selects the "Settings" button. |
@@ -1029,7 +1029,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When the player accesses the settings options from the main menu or from the in-game menu or hotkey, the system configuration options will open. |
 | Priority        | High                                                              |
 
-| ID: FR-M2        | Type: Functional (Menu)                                          |
+| ID: FR-M5        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 33         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The settings configuration must be accessible at any time.        |
@@ -1037,7 +1037,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The settings menu option will be accessible at all times either on-screen and/or through a hotkey setting that will display the settings configuration menu when selected by the player. |
 | Priority        | High                                                              |
 
-| ID: FR-M3        | Type: Functional (Menu)                                          |
+| ID: FR-M6        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 33         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must allow users to change the configuration of the system. |
@@ -1045,7 +1045,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | After the player has accessed and changed the configurations in the settings options, the system will apply the new changes accordingly. |
 | Priority        | High                                                              |
 
-| ID: FR-M4        | Type: Functional (Menu)                                          |
+| ID: FR-M7        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 33         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall display a simple tutorial when the player selects the "How to Play" button. |
@@ -1053,7 +1053,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | After players select the "Help" button from the menu, a tutorial window in the form of a text message with possible images will inform them of the controls and mechanics of the game. |
 | Priority        | Medium                                                            |
 
-| ID: FR-M5       | Type: Functional (Menu)                                           |
+| ID: FR-M8       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 33, 41     | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must terminate when the player selects the "Quit" button. |
@@ -1062,7 +1062,6 @@ The budget constraint for the development of the game is $200 for possible purch
 | Priority        | High                                                              |
 
 <!-- ------------------------------------------------------------------------------------------------------------- -->
-<!-- 4. NON-FUNCTIONAL REQUIREMENTS @Chaozs -->
 
 ## Look and Feel Requirements
 
