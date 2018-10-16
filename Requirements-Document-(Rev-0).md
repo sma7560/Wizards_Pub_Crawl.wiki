@@ -181,7 +181,6 @@ The budget constraint for the development of the game is $200 for possible purch
 
 
 ### Individual Product Use Cases
-- TODO: Give each use case number, name, trigger condition, preconditions, procedure, and outcome.
 
 |   PUC No. 1   | Event: Moving the Camera            |
 |---------------|:-------------------|
