@@ -672,13 +672,153 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### Pre-match Setup
 
-| ID: FR-6        | Type: Functional                                                  |
-|:----------------|:------------------------------------------------------------------|
-| PUC: ?          | Originator:                              |
-| Description     | The defending player will be given a set amount of currency (plus more from playing the game.) that they can use to buy cards of varying costs during every pre-match phase. |
-| Rationale       | The player should be allowed to customize their deck to fit their playstyle. |
-| Fit Criterion   | A player uses half his acquired currency to buy a card. |
-| Priority        | Medium                                                              |
+| ID: FR-6      | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | The defending player will be given a set amount of currency at the beginning of the game. |
+| Rationale     | The player should be given initial resources to prepare their character for the game. |
+| Fit Criterion | A player gains currency at the start of the game.            |
+| Priority      | High                                                         |
+
+| ID: FR-6      | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | The defending player will have access to his extra currency obtained while playing the game during every pre-floor phase. |
+| Rationale     | The player should be able to utilize their "prizes" for further developing their character |
+| Fit Criterion | A player gains the currency acquired during game-play during pre-floor phase. |
+| Priority      | High                                                         |
+
+##### Deck Mechanics
+
+| ID: FR-6      | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | The player will be able able to draft a deck of 8 cards, that can be used to defend against the attackers. |
+| Rationale     | The player should be given some means to defend against the attacker with their own style of gameplay. |
+| Fit Criterion | A player drafts a deck.                                      |
+| Priority      | High                                                         |
+
+| ID: FR-6      | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | The player will be able to buy different cards, by spending currency. |
+| Rationale     | The player should have a means of spending their currency.   |
+| Fit Criterion | The player spends half his currency to buy a card            |
+| Priority      | High                                                         |
+
+| ID: FR-6      | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | Different cards will have different currency cost. The better it is, the more expensive. |
+| Rationale     | Different cost cards will add the strategy aspect of managing your resources. |
+| Fit Criterion | The player buys 1 expensive card, and 4 cheap cards.         |
+| Priority      | High                                                         |
+
+| ID: FR-6      | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | Cards must have different ranks (1-3). Higher ranked cards will only be obtainable at higher floors. |
+| Rationale     | Better cards should not be available to the player until later, for a sense of progression. |
+| Fit Criterion | The player buys a rank 3 card at the pre-floor phase before the final map. |
+| Priority      | Medium                                                       |
+
+| ID: FR-6      | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | A defender's card must either be a minion, curse, or trap card. |
+| Rationale     | Cards should be divided into 3 diverse types.                |
+| Fit Criterion | A card the player picks is a curse card.                     |
+| Priority      | Medium                                                       |
+
+| ID: FR-6      | Type: Functional                               |
+| :------------ | :--------------------------------------------- |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)      |
+| Description   | Each defender's card must have some effect.    |
+| Rationale     | Cards should have different effects.           |
+| Fit Criterion | A specific card spawns a rolling boulder trap. |
+| Priority      | Medium                                         |
+
+| ID: FR-6      | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | A defender's minion card will spawn an enemy/enemies.        |
+| Rationale     | Minion cards should spawn enemies for the attacker to fight against. |
+| Fit Criterion | A goblin minion card will spawn a goblin enemy.              |
+| Priority      | High                                                         |
+
+| ID: FR-6      | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | A trap card will spawn some kind of trap to hinder the attackers. |
+| Rationale     | A trap card should spawn some form of physical trap to defend against the attackers. |
+| Fit Criterion | A trap card creates a spiked pit the attackers can fall into. |
+| Priority      | High                                                         |
+
+| ID: FR-6      | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | A curse will cause an on-going debilitating effect that hinders the attackers for a set duration. |
+| Rationale     | The defender should be given some means to guarantee a negative effect on the attackers. |
+| Fit Criterion | A curse card slows the movement speed of all attackers by 10%. |
+| Priority      | High                                                         |
+
+| ID: FR-6      | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | A curse will cause an on-going debilitating effect that hinders the attackers for a set duration. |
+| Rationale     | The defender should be given some means to guarantee a negative effect on the attackers. |
+| Fit Criterion | A curse card slows the movement speed of all attackers by 10%. |
+| Priority      | High                                                         |
+
+##### In-Game Mechanics
+
+| ID: FR-6      | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator:                                                  |
+| Description   | The game shall display a bird's eye view of the game map for the defender. |
+| Rationale     | Knowledge of the map is an essential component of the strategical aspect of the defender's game play. |
+| Fit Criterion | The defender will see a bird eye's view of the game map during the game. |
+| Priority      | High                                                         |
+
+| ID: FR-6      | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | The defender should be able to move camera view around the game map. |
+| Rationale     | The defender should be allowed to check what is going on in the game map at all time. |
+| Fit Criterion | The defender moves to the top right-most of the map.         |
+| Priority      | High                                                         |
+
+| ID: FR-18     | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator:                                                  |
+| Description   | The system must always display the cards available to the defender player. |
+| Rationale     | The defender player needs to know the cards they own and their availability in order to be aware of their possible next actions and to aid in their decision making. |
+| Fit Criterion | The cards including their availability will always be displayed on-screen during defending gameplay. |
+| Priority      | High                                                         |
+
+| ID: FR-22     | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Zihao Chen (Oct 12, 2018)                        |
+| Description   | The system must display the energy bar of the defender.      |
+| Rationale     | Energy is a core mechanic of the defender's strategical gameplay. The defender player will need to access its status in order to help with their decision making of their future actions. |
+| Fit Criterion | The energy bar and its status will be displayed on-screen at all times to the defender during defending gameplay. |
+| Priority      | High                                                         |
+
+| ID: FR-23     | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Zihao Chen (Oct 12, 2018)                        |
+| Description   | The system must only allow a defender's card to be used when the necessary energy is available. |
+| Rationale     | To ensure fair gameplay, the use of defender cards must be limited to a reasonable interval. |
+| Fit Criterion | When the defender attempts to use a card and the amount of available energy is sufficient for the card's cost, the system will consume the necessary amount of energy and perform the card's effects in the game. |
+| Priority      | High                                                         |
+
+| ID: FR-6      | Type: Functional                                             |
+| :------------ | :----------------------------------------------------------- |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | The defender will be able to see the attacking characters at all time during gameplay. |
+| Rationale     | The defender should be given knowledge of what the attacker is doing, in order to defend against them. |
+| Fit Criterion | The defender sees 3 attackers running down a hallway.        |
+| Priority      | High                                                         |
 
 ##### In-Game Mechanics
 
