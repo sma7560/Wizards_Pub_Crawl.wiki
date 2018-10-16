@@ -1395,7 +1395,10 @@ The game does not have any adaptability requirements. It only needs to run on it
 <!-- 5. PROJECT ISSUES @sma7560 -->
 
 ## Project Schedule
-- TODO: Break project down into a list of tasks and schedule them appropriately
+| Deliverable   | Due Date | Description |
+|:--------------|:---------|:----------------------------------------------------------|
+| High Concept Doc | Sept 25, 2018| High level description of game, backstory, and mechanics |
+| Sales Pitch Demo | Oct 2, 2018| Presentation of gameplay (akin to a "Sales Pitch") |
 
 ## Risks
 - TODO: Identify any risks to the success of your project or its quality
