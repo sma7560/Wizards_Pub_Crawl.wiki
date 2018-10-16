@@ -1376,7 +1376,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 Due to the time constraints, the game must be created and assembled in a timely manner at the risk of producing a sub-standard product which will negatively affect course grades.
 
 ## Costs
-Though there is no budget requirements put in place by Dr. Carette, the group is in agreement that the cost should not exceed $50 CAD per person. This project is being developed with Unity Personal Edition, with additional paid and free assets acquired from the Unity Asset Store.
+Though there is no budget requirements put in place by Dr. Carette, the group is in agreement that the cost should not exceed $200 CAD. This project is being developed with Unity Personal Edition, with additional paid and free assets acquired from the Unity Asset Store.
 
 The game is projected to take 7 months time to complete with a hard deadline at the time of the final Demo in April 2019.
 
