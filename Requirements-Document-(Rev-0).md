@@ -531,7 +531,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Users can interact with usable objects with their controlled heroes anytime during the game play when available and when they meet the required conditions to perform the interaction. |
 | Priority        | Very High                                                               |
 
-| ID: FR-6        | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-7        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 5, 6, 7    | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The heroes must gain currency upon overcoming an obstacle.        |
@@ -539,7 +539,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Heroes whom overcome obstacles such as disarming a trap or defeating minions will be rewarded with a set amount of currency depending on the difficulty and strength of the obstacle. The system will keep track of the currency of each hero. |
 | Priority        | High                                                              |
 
-| ID: FR-7       | Type: Functional (Attacker - In-Game Mechanics)                    |
+| ID: FR-8       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 38         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The attacking players shall be able to open doors to access different areas. |
@@ -547,7 +547,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The state of the doors and the currently accessible rooms or floor will change depending on the player's actions. |
 | Priority        | Very High                                                         |
 
-| ID: FR-8        | Type: Functional (Attacker - In-Game Mechanics)                    |
+| ID: FR-9        | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 9          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must be able to display the currently controlled hero's inventory. |
@@ -555,7 +555,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When the user selects the respective menu option or hotkey setting, the inventory window will open. The system will keep track of items that the hero has gained or lost during gameplay. |
 | Priority        | High                                                              |
 
-| ID: FR-9        | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-10        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 12         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must always display the equipped skills of the hero.   |
@@ -563,7 +563,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | All equipped skills of the currently controlled hero will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
-| ID: FR-10       | Type: Functional (Attacker - In-Game Mechanics)                    |
+| ID: FR-11       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 12         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must be able to display the cool-down time of the hero's equipped skills. |
@@ -571,7 +571,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | All equipped skills of the currently controlled hero with their cool-down status will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
-| ID: FR-11       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-12       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 12         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The system must be able to display the hero's skill tree.         |
@@ -579,7 +579,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When the user selects the respective menu option or hotkey setting, the skill tree window will open displaying all skills learnable to the hero. |
 | Priority        | Medium                                                            |
 
-| ID: FR-12       | Type: Functional (Attacker - In-Game Mechanics)                    |
+| ID: FR-13       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 13         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The attacker player must be allowed to unlock new skills of their hero. |
@@ -587,7 +587,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When the attacker player selects to unlock a new skill from the skill tree and the controlled hero meets the requirements to unlock the new skill, the required resources will be consumed, the wanted skill will be unlocked, and it will become equipable to the hero. |
 | Priority        | Medium                                                            |
 
-| ID: FR-13       | Type: Functional (Attacker - In-Game Mechanics)                    |
+| ID: FR-14       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 4, 13      | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | Each skill must have an associated tier number describing its strength. |
@@ -595,7 +595,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Each skill will have a predetermined associated tier number attached to it relating to its associated strength. This tier information will be visible on the skill tree. |
 | Priority        | Medium                                                            |
 
-| ID: FR-14       | Type: Functional (Attacker - In-Game Mechanics)                    |
+| ID: FR-15       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 13         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | Locked skills must require necessary resources and qualifications to be achieved before being unlocked. |
@@ -603,7 +603,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Locked skills will require a predetermined amount of currency and current level of the dungeon in order to be unlocked, depending on the tier of the skill. For example, the higher tiered a skill is, the more costly the skill will be. Additionally, higher tiered skills cannot be unlocked until higher levels of the dungeon. Once the hero fulfills these requirements, the skill will be available for unlocking. |
 | Priority        | Medium                                                            |
 
-| ID: FR-15       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-16       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 13         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The hero must be able to equip up to 4 available skills.          |
@@ -611,7 +611,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The attacker player can drag skills from the skill tree window to the on-screen skill display in order to equip them to the currently controlled hero. The on-screen skill display will only show 4 icons, and hold up to a maximum of 4 skills at a time. |
 | Priority        | High                                                              |
 
-| ID: FR-16       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-17       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 3          | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Description     | The hero must be able to perform a basic attack.                  |
@@ -619,7 +619,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Upon the attacker player pressing a hotkey set to attack, the currently controlled hero will perform their basic attack.  |
 | Priority        | High                                                              |
 
-| ID: FR-17       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-18       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 4          | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Description     | The hero must be able to perform their equipped skill moves.      |
@@ -627,7 +627,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Upon the attacker player pressing a hotkey set to a skill, the currently controlled hero will perform the respective skill. |
 | Priority        | High                                                              |
 
-| ID: FR-18       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-19       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 15         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | A hero whose health has reached 0 must die.                       |
@@ -635,7 +635,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When the health of a hero has reached 0 or below, the hero will assume a state of death. |
 | Priority        | Very High                                                         |
 
-| ID: FR-19       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-20       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 15         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | Upon the death of a hero, they will no longer be controllable until respawned. |
@@ -643,7 +643,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When a hero has died, they will remain inactive and uncontrollable in the game for a set period of time. |
 | Priority        | High                                                              |
 
-| ID: FR-20       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 17         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | A hero who has died must respawn again if the win condition has not yet been met. |
@@ -651,7 +651,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | If the win condition has not been met as a result of a hero's death and their inactive period of time has passed, the hero will respawn on the current level of the game at a predetermined safe respawn location. |
 | Priority        | Very High                                                         |
 
-| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-22       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 16         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The attacker players controlling a healthy hero must be able to revive other heroes who have fallen in battle. |
@@ -659,7 +659,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Upon a healthy hero approaching another fallen hero, the healthy hero should be presented the option to revive their fallen comrade. If this option is chosen, the healthy hero will take some amount of time to revive the fallen hero, and if the revival action is seen to completion, the attacker side will receive no penalty and both heroes will be healthy. The fallen hero will return with half health, while the reviving hero will keep their current health status. |
 | Priority        | Medium                                                            |
 
-| ID: FR-22       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-23       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 20, 27     | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The attacker players will have a limited field of vision.         |
@@ -671,7 +671,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### Pre-match Setup
 
-| ID: FR-23      | Type: Functional (Defender - Pre-match Setup)               |
+| ID: FR-24      | Type: Functional (Defender - Pre-match Setup)               |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defending player will be given a set amount of currency at the beginning of the game. |
@@ -679,7 +679,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A player gains currency at the start of the game.            |
 | Priority      | High                                                         |
 
-| ID: FR-24      | Type: Functional (Defender - Pre-match Setup)               |
+| ID: FR-25      | Type: Functional (Defender - Pre-match Setup)               |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defending player will have access to his extra currency obtained while playing the game during every pre-floor phase. |
@@ -689,7 +689,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### Deck Mechanics
 
-| ID: FR-25      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-26      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The player will be able able to draft a deck of 8 cards, that can be used to defend against the attackers. |
@@ -697,7 +697,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A player drafts a deck.                                      |
 | Priority      | High                                                         |
 
-| ID: FR-26      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-27      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The player will be able to buy different cards, by spending currency. |
@@ -705,7 +705,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The player spends half his currency to buy a card            |
 | Priority      | High                                                         |
 
-| ID: FR-27      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-28      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | Different cards will have different currency cost. The better it is, the more expensive. |
@@ -713,7 +713,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The player buys 1 expensive card, and 4 cheap cards.         |
 | Priority      | High                                                         |
 
-| ID: FR-28      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-29      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | Cards must have different ranks (1-3). Higher ranked cards will only be obtainable at higher floors. |
@@ -721,7 +721,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The player buys a rank 3 card at the pre-floor phase before the final map. |
 | Priority      | Medium                                                       |
 
-| ID: FR-29      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-30      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A defender's card must either be a minion, curse, or trap card. |
@@ -729,7 +729,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A card the player picks is a curse card.                     |
 | Priority      | Medium                                                       |
 
-| ID: FR-30      | Type: Functional (Defender - Deck Mechanics)  |
+| ID: FR-31      | Type: Functional (Defender - Deck Mechanics)  |
 | :------------ | :--------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)      |
 | Description   | Each defender's card must have some effect.    |
@@ -737,7 +737,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A specific card spawns a rolling boulder trap. |
 | Priority      | Medium                                         |
 
-| ID: FR-31      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-32      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 23        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A defender's minion card will spawn an enemy/enemies.        |
@@ -745,7 +745,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A goblin minion card will spawn a goblin enemy.              |
 | Priority      | High                                                         |
 
-| ID: FR-32      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-33      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 24,26        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A trap card will spawn some kind of trap to hinder the attackers. |
@@ -753,7 +753,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A trap card creates a spiked pit the attackers can fall into. |
 | Priority      | High                                                         |
 
-| ID: FR-33      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-34      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 25        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A curse will cause an on-going debilitating effect that hinders the attackers for a set duration. |
