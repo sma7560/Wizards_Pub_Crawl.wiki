@@ -368,86 +368,86 @@ The budget constraint for the development of the game is $200 for possible purch
 |   PUC No. 27   | Event: View World/Level           |
 |---------------|:-------------------|
 | Trigger       | Key press is activated by the defending player.                  |
-| Preconditions |                   |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Preconditions | In a dungeon floor and not an intermediate floor.                  |
+| Procedure     | 1. Display a map to the player of the current environment.                  |
+| Outcome       | The defending player is now able to see the game level as a whole map.                  |
 
 |   PUC No. 28   | Event: View Attacking Player Position  |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Key Press by Defending player.                  |
+| Preconditions | The Level map is displayed.                  |
+| Procedure     | 1. Determine the location of the attacking players within the game level. 2. Highlight their presence on the map for the defending player.                  |
+| Outcome       | The defending player now has access to a tracker for more efficient strategy building.                  |
 
 |   PUC No. 29   | Event: Resource Generation Destroyed           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | The hit points of resource generator hits zero.                  |
+| Preconditions | None.                  |
+| Procedure     | 1. Render a replacement model for what was the resource generator. 2. Adjust resource collection calculations accordingly.                  |
+| Outcome       | The Defending player loses a source of power.                  |
 
 |   PUC No. 30   | Event: Defender Lose           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | End Game conditions set.              |
+| Preconditions | At least a single player is alive but the defeat of the boss.                  |
+| Procedure     | 1. Display game statistics and player win/lose statuses. 2. Exit the match and return to main menu.                  |
+| Outcome       | The match is complete.                  |
 
 |   PUC No. 31   | Event: Defender Win           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | The end game conditions set.                  |
+| Preconditions | The attackers are all defeated.                  |
+| Procedure     | 1. Display game statistics and player win/lose statuses. 2. Exit the match and return to main menu.                  |
+| Outcome       | The match is complete.                  |
 
 |   PUC No. 32   | Event: Minion Death           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Minion Health is reduced to zero by a damage source.                |
+| Preconditions | None.                  |
+| Procedure     | 1. Remove model of the minion from game world. 2. Play corresponding particles to show attacking player.                 |
+| Outcome       | The attacking player is shown when minions are dead.                  |
 
 |   PUC No. 33   | Event: Access In game Menus           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Menu Button Activated by player.   |
+| Preconditions | In a match.                 |
+| Procedure     | 1. The menu is brought up for the requesting player to see. 2. The game continues at normal pace without pause.                  |
+| Outcome       | This gives players access to technical functions that do not affect game mechanics.                  |
 
 |   PUC No. 34   | Event: Switch Game Phases           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Game Phase Completion, Game State Change.                  |
+| Preconditions | Current Stage/Phase Complete.                  |
+| Procedure     | 1. Determine what the next phase to load. 2. Load next scene.                  |
+| Outcome       | Progression of the match.                  |
 
 |   PUC No. 35   | Event: Search for a Match           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Key inputs by the player in the main menu.                  |
+| Preconditions | In the Main menu of the game.                  |
+| Procedure     | 1. Set up query for all available servers. 2. List connections for the player to join. |
+| Outcome       | Player is able to see all active games.                 |
 
 |   PUC No. 36   | Event: Start new Match           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Selecting the correct menu items to initiate a match.                  |
+| Preconditions | In the main menus of the game.                  |
+| Procedure     | 1. Launch loading screen for player. 2. Load match pre-phase scene. 3. Wait for additional players to join.               |
+| Outcome       | A match is started.                   |
 
 |   PUC No. 37   | Event: Join a Match           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Mouse input when selecting menu items from the main menu screen.                  |
+| Preconditions | Not in a game.                  |
+| Procedure     | 1. Launch a loading screen for the player. 2. Access server. 3. Load pre-phase scene with other players.                  |
+| Outcome       | Player filled out vacant slot in game.                  |
 
 |   PUC No. 38   | Event: Transition Between Levels           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Level completion state reached.                  |
+| Preconditions | In game, not at boss phase.                  |
+| Procedure     | 1. Save current player progress. 2. Load new scene with saved stats.                  |
+| Outcome       | Bringing players over to new levels/dungeons.                  |
 
 |   PUC No. 39   | Event: Finish a Match           |
 |---------------|:-------------------|
