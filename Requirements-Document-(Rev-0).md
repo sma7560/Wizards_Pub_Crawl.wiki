@@ -513,6 +513,30 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-8        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
+| PUC: 34         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The pre-match setup phase must occur prior to all dungeon-crawling phases and the final boss phase. |
+| Rationale       | Players need time to familiarize themselves with their resources prior to the beginning of competitive gameplay. |
+| Fit Criterion   | The system will insert a 1 minute pre-match setup phase prior to all dungeon crawling phases and the final boss phase. |
+| Priority        | High                                                              |
+
+| ID: FR-8        | Type: Functional (Primary Gameplay Mode)                          |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 34         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The first phase following the pre-match setup phase must be the dungeon-crawling phase for two iterations. |
+| Rationale       | The game's storyline progresses in a way that heroes initially start off invading the dungeon, thus translating to the dungeon-crawling phase. |
+| Fit Criterion   | Following an initial and necessary pre-match setup phase, the system will start the dungeon-crawling phase. The dungeon-crawling phase will occur twice (once for each level), with a pre-match setup phase in-between. |
+| Priority        | Very High                                                         |
+
+| ID: FR-8        | Type: Functional (Primary Gameplay Mode)                          |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 34         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The final phase must be the final boss phase.                     |
+| Rationale       | The game's storyline progresses in a way that heroes end up fighting the final boss of the dungeon in order to achieve their final objective. |
+| Fit Criterion   | Following all other phases, the system will finally initialize the final boss phase. |
+| Priority        | Very High                                                         |
+
+| ID: FR-8        | Type: Functional (Primary Gameplay Mode)                          |
+|:----------------|:------------------------------------------------------------------|
 | PUC: 23         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall be able to spawn minions.                        |
 | Rationale       | Minions are a necessary component of the combat mechanics of the game, and an essential strategical tool for the defender. |
