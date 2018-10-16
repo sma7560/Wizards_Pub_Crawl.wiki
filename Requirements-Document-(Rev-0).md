@@ -987,7 +987,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 #### Alternate Game Modes
 
-| ID: FR-61        | Type: Functional (Alternate Game Mode)                            |
+| ID: FR-AGM-1        | Type: Functional (Alternate Game Mode)                            |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 36         | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Description     | A single player practice mode will be available, where players can play as an attacker or defender. |
