@@ -241,229 +241,229 @@ The budget constraint for the development of the game is $200 for possible purch
 
 |   PUC No. 9   | Event: View Hero Statistics           |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | Key input by attacking player.        |
+| Preconditions | Player is in a match.                 |
+| Procedure     | 1. Determine which character corresponds to the player. 2. Display the statistics window for the player.  |
+| Outcome       | The player gets to view their hero's stats and attributes.                  |
 
-|   PUC No. 10   | Event: ?           |
+|   PUC No. 10   | Event: View defending monster health |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 11   | Event: ?           |
+|   PUC No. 11   | Event: View current objectives            |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 12   | Event: ?           |
+|   PUC No. 12   | Event: View equipped skills           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 13   | Event: ?           |
+|   PUC No. 13   | Event: Change equipped skills            |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 14   | Event: ?           |
+|   PUC No. 14   | Event: Select Hero           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 15   | Event: ?           |
+|   PUC No. 15   | Event: Hero Dies           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 16   | Event: ?           |
+|   PUC No. 16   | Event: Hero Revive           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 17   | Event: ?           |
+|   PUC No. 17   | Event: Hero Respawn           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 18   | Event: ?           |
+|   PUC No. 18   | Event: Attackers Win           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 19   | Event: ?           |
+|   PUC No. 19   | Event: Attackers Lose|           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 20   | Event: ?           |
+|   PUC No. 20   | Event: Moving the Camera           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 21   | Event: ?           |
+|   PUC No. 21   | Event:  Select Card for Deck            |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 22   | Event: ?           |
+|   PUC No. 22   | Event: Select Card for placement           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 23   | Event: ?           |
+|   PUC No. 23   | Event: Summon minions            |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 24   | Event: ?           |
+|   PUC No. 24   | Event: Create traps           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 25   | Event: ?           |
+|   PUC No. 25   | Event: Create environmental Effect           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 26   | Event: ?           |
+|   PUC No. 26   | Event: Create Structures           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 27   | Event: ?           |
+|   PUC No. 27   | Event: View World/Level           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 28   | Event: ?           |
+|   PUC No. 28   | Event: View Attacking Player Position  |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 29   | Event: ?           |
+|   PUC No. 29   | Event: Resource Generation Destroyed           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 30   | Event: ?           |
+|   PUC No. 30   | Event: Defender Lose           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 31   | Event: ?           |
+|   PUC No. 31   | Event: Defender Win           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 32   | Event: ?           |
+|   PUC No. 32   | Event: Minion Death           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 33   | Event: ?           |
+|   PUC No. 33   | Event: Access In game Menus           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 34   | Event: ?           |
+|   PUC No. 34   | Event: Switch Game Phases           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 35   | Event: ?           |
+|   PUC No. 35   | Event: Search for a Match           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 36   | Event: ?           |
+|   PUC No. 36   | Event: Start new Match           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 37   | Event: ?           |
+|   PUC No. 37   | Event: Join a Match           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 38   | Event: ?           |
+|   PUC No. 38   | Event: Transition Between Levels           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 39   | Event: ?           |
+|   PUC No. 39   | Event: Finish a Match           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 40   | Event: ?           |
+|   PUC No. 40   | Event: Exiting a Match            |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
 | Procedure     | ?                  |
 | Outcome       | ?                  |
 
-|   PUC No. 41   | Event: ?           |
+|   PUC No. 41   | Event: Exit Game            |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
