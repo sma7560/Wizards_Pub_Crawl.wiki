@@ -144,7 +144,7 @@ The budget constraint for the development of the game is $200 for possible purch
 |  5  | Trigger Environmental Hazard| Attacking Player | Trigger Boolean Value (In)  |
 |  6  | Pick up items | Attacking Player | Key Input (In), Data Value Change (Out)   |
 |  7  | Collision with minions | Attacking Player |  Trigger Boolean Value (In), 2D Force Vector (Out) |
-|  8  | Collision with walls | Attacking Player, Defending Player (Boss) |  Trigger Boolean Value (In), 2D Force Vector (Out) |
+|  8  | Collision with structures| Attacking Player, Defending Player (Boss) |  Trigger Boolean Value (In), 2D Force Vector (Out) |
 |  9  | View Hero Statistics | Attacking Player | Key Input (In), Statistics Window (Out) |
 |  10 | View defending monster health | Attacking Player | Minion Life Boolean (In)       |
 |  11 | View current objectives | Attacking Player | Key Input (In), Quest Window (Out)   |
@@ -232,21 +232,14 @@ The budget constraint for the development of the game is $200 for possible purch
 | Procedure     | 1. Determine a collision has happened. 2. Calculate a force vector. 3. Apply the vector to the characters involved.                  |
 | Outcome       | The involved minion and other character are no longer in overlapping space.|
 
-|   PUC No. 7   | Event: ?           |
+|   PUC No. 8   | Event: Collision with structures |
 |---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
+| Trigger       | A character is inside the space of a structure.                  |
+| Preconditions | The structure and character are in overlapping space.                   |
+| Procedure     | 1. Determine a collision is happening. 2. Calculate a force vector. 3. Apply force vector to character in question. |
+| Outcome       | The character does not go through the wall. |
 
-|   PUC No. 8   | Event: ?           |
-|---------------|:-------------------|
-| Trigger       | ?                  |
-| Preconditions | ?                  |
-| Procedure     | ?                  |
-| Outcome       | ?                  |
-
-|   PUC No. 9   | Event: ?           |
+|   PUC No. 9   | Event: View Hero Statistics           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
@@ -275,6 +268,202 @@ The budget constraint for the development of the game is $200 for possible purch
 | Outcome       | ?                  |
 
 |   PUC No. 13   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 14   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 15   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 16   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 17   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 18   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 19   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 20   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 21   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 22   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 23   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 24   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 25   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 26   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 27   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 28   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 29   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 30   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 31   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 32   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 33   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 34   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 35   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 36   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 37   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 38   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 39   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 40   | Event: ?           |
+|---------------|:-------------------|
+| Trigger       | ?                  |
+| Preconditions | ?                  |
+| Procedure     | ?                  |
+| Outcome       | ?                  |
+
+|   PUC No. 41   | Event: ?           |
 |---------------|:-------------------|
 | Trigger       | ?                  |
 | Preconditions | ?                  |
