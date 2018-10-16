@@ -1107,11 +1107,11 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-5     | Type: Non-Functional (Requisite Assets - Audio) |
 |:--------------|:------------------------------------------------|
-| PUC: ?        | Originator: ?                                   |
-| Description   | ?                                               |
-| Rationale     | ?                                               |
-| Fit Criterion | ?                                               |
-| Priority      | ?                                               |
+| PUC: ?        | Originator: Thien Trandinh (Oct 15, 2018)                                  |
+| Description   | The game will have at least 4 different soundtracks.                                               |
+| Rationale     | There must be at least a soundtrack for menu, pre-floor phase, floor phse, and boss phase.                                               |
+| Fit Criterion | A menu theme plays on the menu screen.                                               |
+| Priority      | Low                                               |
 
 #### Visual (Models, Sprites, Menu icons, etc.)
 
@@ -1291,8 +1291,8 @@ The game does not have any robustness or fault tolerance requirements.
 |:--------------|:----------------------------------------------------------------------------------|
 | PUC: ?        | Originator: Thien Trandinh (Oct 12, 2018)                                         |
 | Description   | The game will run on Windows 7 and up, or Linux desktops with a graphic card of GTX 550 (or equivalent) or higher. |
-| Rationale     | ?                                                                                 |
-| Fit Criterion | ?                                                                                 |
+| Rationale     | This will support the platform of most PC gamers.                                                                                 |
+| Fit Criterion | A person boots this game on a windows 8 desktop with a GTX 550 graphics card.                                                                                 |
 | Priority      | High                                                                              |
 
 | ID: NFR-24    | Type: Non-Functional (Operational - Release)                                         |
