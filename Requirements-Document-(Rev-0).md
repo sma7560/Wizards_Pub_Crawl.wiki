@@ -33,7 +33,8 @@ The goals of the players are to experience both a competitive and co-operative g
 The customers of the game are members of the general public aged 13+ whom are interested in dungeon crawler or real-time strategy games, and are looking for a multiplayer game encompassing these elements to play with their friends. Customers of the game also may be looking for a competitive and/or co-op experience, and have friends whom share these interests.
 
 #### Other Stakeholders
-Other stakeholders of the project include **Natural 1 Games**, as this project will serve as game development experience for its developers. It will be the first project developed by the studio, and will act as important foundation for the studio's future outlook.
+* **Natural 1**: This project will serve as game development experience for its developers. It will be the first project developed by the studio, and will act as important foundation for the studio's future outlook. The outcome of this project will also impact the grades of the developers, as well as possible future career opportunities depending upon final judgement from judges whom are members of the game industry.
+* **Judges**: This project will also be judged by members of the game industry upon the project's final deadline. The judges will play a part in the grading of the final product.
 
 ## Mandated Constraints
 
@@ -1398,8 +1399,8 @@ No training is required because common computer hardware is being used.
 
 ## Waiting Room
 Due to the time constraints, the following features are placed in the waiting room:
-* Dynamic/random map generation for replayability
-* Single player support
+* Dynamic/random map generation for replayability.
+* Single player support.
 
 ## Ideas for Solutions
-No solutions offered at this time.
+There are no ideas for solutions offered at this time.
