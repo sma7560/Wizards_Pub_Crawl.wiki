@@ -472,7 +472,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 
 <!-- ------------------------------------------------------------------------------------------------------------- -->
-<!-- 3. FUNCTIONAL REQUIREMENTS (Zihao) -->
+<!-- 3. FUNCTIONAL REQUIREMENTS -->
 
 ## Functional Requirements
 
@@ -482,17 +482,17 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### Pre-match Setup
 
-| ID: FR-1        | Type: Functional (Attacker - Pre-match setup)                     |
+| ID: FR-1        | Type: Functional (Attacker - Pre-match Setup)                     |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 13, 14     | Originator: Thien Trandinh (Oct 15, 2018)                         |
+| PUC: 14     | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Description     | The attacking players must be able to customize their hero by selecting 3 skills from a list. |
 | Rationale       | The player should be allowed to customize their hero to fit their play style. |
 | Fit Criterion   | Upon the start of a new game, the system will present a list of available starter skills that the player can choose from. The player will select 3 different skills from the list based on their preferred play style, and their hero will adopt the 3 chosen skills. |
 | Priority        | High                                                              |
 
-| ID: FR-2        | Type: Functional (Attacker - Pre-match setup)                     |
+| ID: FR-2        | Type: Functional (Attacker - Pre-match Setup)                     |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 14         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 15         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The attacking players must be able to choose the appearance of the heroes. |
 | Rationale       | The player should be allowed to customize their hero's appearance to suit their taste. |
 | Fit Criterion   | Upon the start of a new game, the system will present a random appearance for each hero. The player will be able to cycle through all preset appearances to select their desired look before the start of the game. |
@@ -502,7 +502,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-3        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 27         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: N/A         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The number of heroes in the game must be 3.                       |
 | Rationale       | In order to have a sense of co-operation within the attacking party and to realistically and fairly achieve the attacker's objectives, 3 heroes should be present in the game. |
 | Fit Criterion   | There will always be 3 heroes active and present in the game at all times. |
@@ -510,7 +510,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-4        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 2, 20      | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 2      | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The playable characters shall perform 2D movement including: up, down, left, right. |
 | Rationale       | Character movement is an essential part of gameplay, and is necessary to give the players a sense of control and their presence in the game world. |
 | Fit Criterion   | The attacker players can request character movement anytime during the main phase of game. |
@@ -518,7 +518,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-5        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 5, 6, 7, 8 | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 6 | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The heroes shall be able to interact with other objects during the game. |
 | Rationale       | Object interaction is an essential part of the gameplay. Players must be able to interact with objects in order to complete their objective and perform actions. |
 | Fit Criterion   | Users can interact with usable objects with their controlled heroes anytime during the game play when available and when they meet the required conditions to perform the interaction. |
@@ -526,7 +526,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-6        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 5, 6, 7    | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: N/A    | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The heroes must gain currency upon overcoming an obstacle.        |
 | Rationale       | The currency system is essential to unlocking tools that help with character progression. Therefore, a means of gaining currency is necessary. |
 | Fit Criterion   | Heroes whom overcome obstacles such as disarming a trap or defeating minions will be rewarded with a set amount of currency depending on the difficulty and strength of the obstacle. The system will keep track of the currency of each hero. |
@@ -534,7 +534,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-7       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 38         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 44        | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The attacking players shall be able to open doors to access different areas. |
 | Rationale       | Accessing different areas is essential to the game's progression. Therefore, performing the necessary mechanic to access the next stage is necessary. |
 | Fit Criterion   | The state of the doors and the currently accessible rooms or floor will change depending on the player's actions. |
@@ -542,69 +542,77 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-8        | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 9          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system must be able to display the currently controlled hero's inventory. |
-| Rationale       | The inventory window is an essential component of allowing item usage in the game. Players will need to access a display of their items during gameplay in order to interact with them. |
-| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the inventory window will open. The system will keep track of items that the hero has gained or lost during gameplay. |
+| PUC: 19          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system must be able to display the currently controlled hero's status window where players can see their items and statistics. |
+| Rationale       | The status window is an essential component of allowing players to review their statistics and items currently held. Players will have the ability to interact with their items during gameplay through this window. |
+| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the status window will open. The system will keep track of items that the hero has gained or lost during gameplay, as well as current hero statistics. |
 | Priority        | High                                                              |
 
-| ID: FR-9        | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-9       | Type: Functional (Attacker - In-Game Mechanics)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 12         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 21          | Originator: Zihao Chen (Oct 12, 2018)                            |
+| Description     | The system must be able to display the objectives list for the attackers. |
+| Rationale       | The objective list is necessary to help re-enforce the player's goal. |
+| Fit Criterion   | The objectives list will always be on-screen during gameplay when in effect.  |
+| Priority        | High                                                              |
+
+| ID: FR-10        | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 11         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must always display the equipped skills of the hero.   |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players need to know the equipped skills they have to be aware of their possible next actions and to aid in their decision making. |
 | Fit Criterion   | All equipped skills of the currently controlled hero will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
-| ID: FR-10       | Type: Functional (Attacker - In-Game Mechanics)                    |
+| ID: FR-11       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 12         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 11         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must be able to display the cool-down time of the hero's equipped skills. |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players must be aware of the status of their equipped skills in order to know which actions are available to them at the moment. |
 | Fit Criterion   | All equipped skills of the currently controlled hero with their cool-down status will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
-| ID: FR-11       | Type: Functional (Attacker - In-Game Mechanics)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 12         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | The system must be able to display the hero's skill tree.         |
-| Rationale       | The skill tree is an essential component of skill and character progression in the game. Players will need to access a display of their skill tree in order to know which skills are already unlocked by their character, and which ones have yet to be unlocked, including the cost to unlock them. This will aid in the players' decision making. |
-| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the skill tree window will open displaying all skills learnable to the hero. |
-| Priority        | Medium                                                            |
-
-| ID: FR-12       | Type: Functional (Attacker - In-Game Mechanics)                    |
+| ID: FR-13       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 13         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | The attacker player must be allowed to unlock new skills of their hero. |
-| Rationale       | New skills are an essential component of character progression in the game. |
-| Fit Criterion   | When the attacker player selects to unlock a new skill from the skill tree and the controlled hero meets the requirements to unlock the new skill, the required resources will be consumed, the wanted skill will be unlocked, and it will become equipable to the hero. |
-| Priority        | Medium                                                            |
-
-| ID: FR-13       | Type: Functional (Attacker - In-Game Mechanics)                    |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 4, 13      | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | Each skill must have an associated tier number describing its strength. |
-| Rationale       | Tiered skills help incite a better sense of progression, as higher tiered skills result in more powerful skills. As the game progresses, heroes feel that they become stronger by unlocking higher tiered skills. |
-| Fit Criterion   | Each skill will have a predetermined associated tier number attached to it relating to its associated strength. This tier information will be visible on the skill tree. |
+| Description     | The system must be able to display the hero's skill bank.         |
+| Rationale       | The skill bank is an essential component of skill and character progression in the game. Players will need to access a display of their skill bank in order to know which skills are already unlocked by their character, and which ones have yet to be unlocked, including the cost to unlock them. This will aid in the players' decision making. |
+| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the skill bank window will open displaying all skills learnable to the hero. |
 | Priority        | Medium                                                            |
 
 | ID: FR-14       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 13         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 12         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The attacker player must be allowed to unlock new skills of their hero. |
+| Rationale       | New skills are an essential component of character progression in the game. |
+| Fit Criterion   | When the attacker player selects to unlock a new skill from the skill bank and the controlled hero meets the requirements to unlock the new skill, the required resources will be consumed, the wanted skill will be unlocked, and it will become equipable to the hero. |
+| Priority        | Medium                                                            |
+
+| ID: FR-15       | Type: Functional (Attacker - In-Game Mechanics)                    |
+|:----------------|:------------------------------------------------------------------|
+| PUC: N/A      | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | Each skill must have an associated tier number describing its strength. |
+| Rationale       | Tiered skills help incite a better sense of progression, as higher tiered skills result in more powerful skills. As the game progresses, heroes feel that they become stronger by unlocking higher tiered skills. |
+| Fit Criterion   | Each skill will have a predetermined associated tier number attached to it relating to its associated strength. This tier information will be visible in the skill bank. |
+| Priority        | Medium                                                            |
+
+| ID: FR-16       | Type: Functional (Attacker - In-Game Mechanics)                    |
+|:----------------|:------------------------------------------------------------------|
+| PUC: N/A         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | Locked skills must require necessary resources and qualifications to be achieved before being unlocked. |
 | Rationale       | New skills should not be unlocked unless earned by the hero. This instills a sense of accomplishment in the player's progression thus far, and prevents unlocking strong skills too early on in the game to ensure fairness. |
 | Fit Criterion   | Locked skills will require a predetermined amount of currency and current level of the dungeon in order to be unlocked, depending on the tier of the skill. For example, the higher tiered a skill is, the more costly the skill will be. Additionally, higher tiered skills cannot be unlocked until higher levels of the dungeon. Once the hero fulfills these requirements, the skill will be available for unlocking. |
 | Priority        | Medium                                                            |
 
-| ID: FR-15       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-17       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 13         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: N/A         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The hero must be able to equip up to 4 available skills.          |
 | Rationale       | The hero should have an upper limit on the amount of skills they can currently equip in order to limit their skill usage in game and ensure fairness. |
-| Fit Criterion   | The attacker player can drag skills from the skill tree window to the on-screen skill display in order to equip them to the currently controlled hero. The on-screen skill display will only show 4 icons, and hold up to a maximum of 4 skills at a time. |
+| Fit Criterion   | The attacker player can drag skills from the skill bank window to the on-screen skill display in order to equip them to the currently controlled hero. The on-screen skill display will only show 4 icons, and hold up to a maximum of 4 skills at a time. |
 | Priority        | High                                                              |
 
-| ID: FR-16       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-18       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 3          | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Description     | The hero must be able to perform a basic attack.                  |
@@ -612,7 +620,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Upon the attacker player pressing a hotkey set to attack, the currently controlled hero will perform their basic attack.  |
 | Priority        | High                                                              |
 
-| ID: FR-17       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-19       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 4          | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Description     | The hero must be able to perform their equipped skill moves.      |
@@ -620,75 +628,74 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Upon the attacker player pressing a hotkey set to a skill, the currently controlled hero will perform the respective skill. |
 | Priority        | High                                                              |
 
-| ID: FR-18       | Type: Functional (Attacker - In-Game Mechanics)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 15         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | A hero whose health has reached 0 must die.                       |
-| Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have run out of health should die. |
-| Fit Criterion   | When the health of a hero has reached 0 or below, the hero will assume a state of death. |
-| Priority        | Very High                                                         |
-
-| ID: FR-19       | Type: Functional (Attacker - In-Game Mechanics)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 15         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | Upon the death of a hero, they will no longer be controllable until respawned. |
-| Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have died should not be controllable for a set amount of time. |
-| Fit Criterion   | When a hero has died, they will remain inactive and uncontrollable in the game for a set period of time. |
-| Priority        | High                                                              |
-0
 | ID: FR-20       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 17         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | A hero who has died must respawn again if the win condition has not yet been met. |
-| Rationale       | In order to progress the game and reset the attacker side's available actions, deceased heroes must return to the game as a healthy and controllable unit. |
-| Fit Criterion   | If the win condition has not been met as a result of a hero's death and their inactive period of time has passed, the hero will respawn on the current level of the game at a predetermined safe respawn location. |
-| Priority        | Very High                                                         |
-
-| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
-|:---------------|:------------------------------------------------------------------|
-| PUC: 16         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | The attacker players controlling a healthy hero must be able to revive other heroes who have fallen in battle. |
-| Rationale       | In order to incite an additional layer of strategical complexity and challenge, attacker players controlling healthy heroes should be able to revive fallen heroes without penalty, but with great challenge in order to ensure fairness. |
-| Fit Criterion   | Upon a healthy hero approaching another fallen hero, the healthy hero should be presented the option to revive their fallen comrade. If this option is chosen, the healthy hero will take some amount of time to revive the fallen hero, and if the revival action is seen to completion, the attacker side will receive no penalty and both heroes will be healthy. The fallen hero will return with half health, while the reviving hero will keep their current health status. |
-| Priority        | Medium                                                            |
-
-| ID: FR-22       | Type: Functional (Attacker - In-Game Mechanics)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 20, 27     | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | The attacker players will have a limited field of vision.         |
-| Rationale       | In order to incite a sense of mystery and ensure fairness between the attacker and defender sides, the attacker players should have a limited view of the map surrounding their hero's location. |
-| Fit Criterion   | The field of the view for the attacker player will consist of a cone directly in front of the controlled hero. |
-| Priority        | Medium                                                            |
-
-| ID: FR-23       | Type: Functional (Attacker - In-Game Mechanics)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 15         | Originator: Zihao Chen (Oct 18, 2018)                             |
-| Description     | The heroes will lose HP when injured by an obstacle.              |
-| Rationale       | This function is the enforcement of game rules and a core mechanic of the game. |
-| Fit Criterion   | When a malicious obstacle affects a hero, the hero will lose a predetermined amount of HP associated with the damage that the obstacles does. |
-| Priority        | High                                                              |
-
-| ID: FR-24       | Type: Functional (Attacker - In-Game Mechanics)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 17         | Originator: Zihao Chen (Oct 18, 2018)                             |
+| PUC: N/A         | Originator: Zihao Chen (Oct 18, 2018)                             |
 | Description     | The attackers will spawn with full HP of 100 health points.       |
 | Rationale       | This function is the enforcement of game rules and a core mechanic of the game's combat system. |
 | Fit Criterion   | When the system spawns the heroes, it will spawn them with full 100 HP. |
 | Priority        | High                                                              |
 
-| ID: FR-25       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 17     | Originator: Zihao Chen (Oct 18, 2018)                              |
-| Description     | Health can be recovered through the use of items or automatically regenerated overtime at a constant rate. |
-| Rationale       | This function is the enforcement of game rules and is a core mechanic of the combat system. |
-| Fit Criterion   | Upon use of an item that regenerates health, the hero will gain the amount of health associated with the item, with a cap of 100 HP for the hero. The system will also recover HP of the heroes at a constant rate. |
+| PUC: 8     | Originator: Zihao Chen (Oct 18, 2018)                              |
+| Description     | Health of heroes can be recovered through the use of health recovery items. |
+| Rationale       | This function is a core mechanic of the combat system and serves as an additional tool the attacker gameplay. |
+| Fit Criterion   | Upon use of an item that regenerates health, the hero will gain the amount of health associated with the item, with a cap of 100 HP for the hero. |
 | Priority        | High                                                              |
 
-                                                          |
-#### Defender Mechanics
-| ID: FR-26       | Type: Functional (Defender - Mechanics)                   |
+| ID: FR-22       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 30     | Originator: Zihao Chen (Oct 18, 2018)                              |
+| PUC: 16         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | A hero whose health has reached 0 must die.                       |
+| Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have run out of health should die. |
+| Fit Criterion   | When the health of a hero has reached 0 or below, the hero will assume a state of death. |
+| Priority        | Very High                                                         |
+
+| ID: FR-23       | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: N/A         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | Upon the death of a hero, they will no longer be controllable until respawned. |
+| Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have died should not be controllable for a set amount of time. |
+| Fit Criterion   | When a hero has died, they will remain inactive and uncontrollable in the game for a set period of time. |
+| Priority        | High                                                              |
+0
+| ID: FR-24       | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 18         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | A hero who has died must respawn again if the win condition has not yet been met. |
+| Rationale       | In order to progress the game and reset the attacker side's available actions, deceased heroes must return to the game as a healthy and controllable unit. |
+| Fit Criterion   | If the win condition has not been met as a result of a hero's death and their inactive period of time has passed, the hero will respawn on the current level of the game at a predetermined safe respawn location. |
+| Priority        | Very High                                                         |
+
+| ID: FR-25       | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:---------------|:------------------------------------------------------------------|
+| PUC: 17         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The attacker players controlling a healthy hero must be able to revive other heroes who have fallen in battle. |
+| Rationale       | In order to incite an additional layer of strategical complexity and challenge, attacker players controlling healthy heroes should be able to revive fallen heroes without penalty, but with great challenge in order to ensure fairness. |
+| Fit Criterion   | Upon a healthy hero approaching another fallen hero, the healthy hero should be presented the option to revive their fallen comrade. If this option is chosen, the healthy hero will take some amount of time to revive the fallen hero, and if the revival action is seen to completion, the attacker side will receive no penalty and both heroes will be healthy. The fallen hero will return with half health, while the reviving hero will keep their current health status. |
+| Priority        | Medium                                                            |
+
+| ID: FR-26       | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: N/A     | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The attacker players will have a limited field of vision.         |
+| Rationale       | In order to incite a sense of mystery and ensure fairness between the attacker and defender sides, the attacker players should have a limited view of the map surrounding their hero's location. |
+| Fit Criterion   | The field of the view for the attacker player will consist of a cone directly in front of the controlled hero. |
+| Priority        | Medium                                                            |
+
+| ID: FR-27       | Type: Functional (Attacker - In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: N/A         | Originator: Zihao Chen (Oct 18, 2018)                             |
+| Description     | The heroes will lose HP when injured by an obstacle.              |
+| Rationale       | This function is the enforcement of game rules and a core mechanic of the game. |
+| Fit Criterion   | When a malicious obstacle affects a hero, the hero will lose a predetermined amount of HP associated with the damage that the obstacles does. |
+| Priority        | High                                                              |
+                                                          
+#### Defender Mechanics
+| ID: FR-28       | Type: Functional (Defender - Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: N/A     | Originator: Zihao Chen (Oct 18, 2018)                              |
 | Description     | The defender boss will lose health from the heroes' attacks during the final boss phase. |
 | Rationale       | This function is an enforcement of game rules and a core mechanic of the combat system. |
 | Fit Criterion   | Upon heroes' hits on the defender boss, the defender will lose HP relative to the damage done by the heroes' attacks. |
@@ -696,7 +703,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### Pre-match Setup
 
-| ID: FR-23      | Type: Functional (Defender - Pre-match Setup)               |
+| ID: FR-29      | Type: Functional (Defender - Pre-match Setup)               |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defending player will be given a set amount of currency at the beginning of the game. |
@@ -704,7 +711,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The defending player is given currency at the start of the game. |
 | Priority      | High                                                         |
 
-| ID: FR-24      | Type: Functional (Defender - Pre-match Setup)               |
+| ID: FR-30      | Type: Functional (Defender - Pre-match Setup)               |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defending player will have access to their extra currency obtained while playing the game during every pre-match setup phase. |
@@ -714,7 +721,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### Deck Mechanics
 
-| ID: FR-25      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-26      | Type: Functional (Defender - Deck Mechanics)                |
 | :--------------| :-----------------------------------------------------------|
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The player will be able to draft a deck of 8 cards that can be used to defend against the attackers. |
@@ -722,7 +729,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The system will present options of cards to the defender, and the defender will be able to draft a deck of 8 cards by picking from the available cards. |
 | Priority      | High                                                         |
 
-| ID: FR-26     | Type: Functional (Defender - Deck Mechanics)                 |
+| ID: FR-24     | Type: Functional (Defender - Deck Mechanics)                 |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21       | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The player will be able to buy different cards by spending currency. |
@@ -730,7 +737,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A shop will be available listing all available cards in the game, with prices attached to each card. The shop will also display which cards the defender already owns, and which ones the defender does not own. The defending player will be able to purchase cards they do not own in the shop, and if their current amount of currency is sufficient, the cost will be depleted from their balance and the card will become available to them to draft to their deck. |
 | Priority      | High                                                         |
 
-| ID: FR-27      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-26     | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | Different cards will have a different currency cost. The stronger the card is, the more costly it will be. |
@@ -738,64 +745,64 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The card shop will have predetermined prices attached to each card, depending on how strong the card is. |
 | Priority      | High                                                         |
 
-| ID: FR-28      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-34      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
-| PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| PUC: 24, 26 | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | Cards must have different tiers, ranging from 1 (weakest) to 3 (strongest). Higher tiered cards will only be purchasable through the card shop, and only at higher floors. |
 | Rationale     | In order to incite a sense of progression, higher tiered cards should not be available until later on in the game, at higher levels of the dungeon.  |
 | Fit Criterion | Cards will have a predetermined tier attached to them. Tier 1 cards will be available prior to the first level of the dungeon, Tier 2 cards will be available for purchase prior to the second level of the dungeon, and Tier 3 cards will be available for purchase prior to the final boss stage. |
 | Priority      | Medium                                                       |
 
-| ID: FR-29      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-35      | Type: Functional (Defender - Deck Mechanics)                |
 | :--------------|:----------------------------------------------------------- |
-| PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
-| Description   | A defender's card must either be a minion, curse, or trap card. |
-| Rationale     | Cards should be divided into 3 diverse types to simplify the gameplay. |
-| Fit Criterion | The abilities of cards will be related to one of the three categories of minion, curse, or trap, and the category of the card will correspond to their type. The system will present the cards in a stylized manner according to their type. |
+| PUC: 24, 26        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | A defender's card must either be a minion, curse, trap, or boss effect card. |
+| Rationale     | Cards should be divided into 4 diverse types to simplify the gameplay. |
+| Fit Criterion | The abilities of cards will be related to one of the four categories of minion, curse, trap, or boss effect, and the category of the card will correspond to their type. The system will present the cards in a stylized manner according to their type. |
 
-| ID: FR-29      | Type: Functional (Defender - Deck Mechanics)                |
-| :------------ | :----------------------------------------------------------- |
-| PUC: 21        | Originator: Zihao Chen (Oct 18, 2018)                    |
-| Description   | The game shall enforce a game rule that different cards used bt attackers will affect the ability of final boss character.  |
-| Rationale     | This function is the enforcement of game rules. |
-| Fit Criterion | The different cards obtained by the attackers will translate to a individual skills for the final and buffs for final boss character. |
-| Priority      | Medium                                                       |
-
-| ID: FR-30      | Type: Functional (Defender - Deck Mechanics)  |
+| ID: FR-36      | Type: Functional (Defender - Deck Mechanics)  |
 | :------------ | :--------------------------------------------- |
-| PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)      |
+| PUC: 24, 26   | Originator: Thien Trandinh (Oct 15, 2018)      |
 | Description   | Each defender's card must have some effect.    |
 | Rationale     | In order to give the defender a well-rounded experience, every card they use should have some visible effect so that they do not feel cheated when using a resource. |
 | Fit Criterion | Every card in the game will produce a visible or audible effect upon use and will affect the game world in some way, either through altering or adding to the game world, or changing a statistic in the game. |
 | Priority      | Medium                                         |
 
-| ID: FR-31      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-37      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
-| PUC: 23        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| PUC: 29        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A defender's minion card will spawn an enemy/enemies.        |
 | Rationale     | The purpose of a minion card is to spawn an enemy that defends to the dungeon and attacks the attackers. |
 | Fit Criterion | Upon use of a minion card, the system will spawn the corresponding entity/entities in the game world with their proper programming and AI to follow and/or attack the attackers. |
 | Priority      | High                                                         |
 
-| ID: FR-32      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-38      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
-| PUC: 24,26    | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| PUC: 30    | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A trap card will spawn some kind of trap to hinder the attackers. |
 | Rationale     | The purpose of a trap card is to spawn a trap that hinders the attackers, therefore it should act as expected. |
 | Fit Criterion | Upon use of a trap card, the system will spawn the corresponding trap in the game world with its proper programming that hinders the attackers. |
 | Priority      | High                                                         |
 
-| ID: FR-33      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-39      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
-| PUC: 25        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| PUC: 33, 34  | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A curse will cause an on-going debilitating effect that hinders the attackers for a set duration. |
 | Rationale     | The purpose of a curse card is guarantee a negative effect on the attackers, thus it should act as expected. |
 | Fit Criterion | Upon use of a curse card, the system will update the game statistics in order to reflect the effects of the curse card, and will show a visible or audible effect showing that the card's actions have taken place. |
 | Priority      | High                                                         |
 
+| ID: FR-40      | Type: Functional (Defender - Deck Mechanics)                |
+| :------------ | :----------------------------------------------------------- |
+| PUC: 4        | Originator: Zihao Chen (Oct 18, 2018)                    |
+| Description   | A boss effect card will have some effect on the final boss character of the defender for the final boss phase.  |
+| Rationale     | In order to personalize defender gameplay and their final boss phase, this requirement is necessary. |
+| Fit Criterion | When the defender owns a boss effect card, their final boss character will gain the effect associated with the card, which can be either buffs to the boss or a new skill. |
+| Priority      | Medium                                                       |
+
 ##### In-Game Mechanics
 
-| ID: FR-34      | Type: Functional (Defender - In-Game Mechanics)             |
+| ID: FR-41      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 27        | Originator: Zihao Chen (Oct 12, 2018)                       |
 | Description   | The game shall display a bird's eye view of the game map for the defender. |
@@ -803,7 +810,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The defender will see a bird eye's view of the game map during the game. |
 | Priority      | High                                                         |
 
-| ID: FR-35      | Type: Functional (Defender - In-Game Mechanics)             |
+| ID: FR-42      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 27        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defender must be able to move camera view around the game map. |
@@ -811,7 +818,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | When the defender moves their cursor to the edge of their screen, the camera will move at a constant speed towards the direction the cursor is at. When the defender moves the cursor away from the edge of the screen, the camera will stop moving. |
 | Priority      | High                                                         |
 
-| ID: FR-36     | Type: Functional (Defender - In-Game Mechanics)              |
+| ID: FR-43     | Type: Functional (Defender - In-Game Mechanics)              |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 22        | Originator: Zihao Chen (Oct 12, 2018)                        |
 | Description   | The system must always display the cards available to the defender player. |
@@ -819,7 +826,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The cards including their availability will always be displayed on-screen during defending gameplay. |
 | Priority      | High                                                         |
 
-| ID: FR-37     | Type: Functional (Defender - In-Game Mechanics)             |
+| ID: FR-44     | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 22        | Originator: Zihao Chen (Oct 12, 2018)                        |
 | Description   | The system must display the energy bar of the defender.      |
@@ -827,7 +834,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The energy bar and its status will be displayed on-screen at all times to the defender during defending gameplay. |
 | Priority      | High                                                         |
 
-| ID: FR-38     | Type: Functional (Defender - In-Game Mechanics)             |
+| ID: FR-45     | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 22        | Originator: Zihao Chen (Oct 12, 2018)                        |
 | Description   | The system must only allow a defender's card to be used when the necessary energy is available. |
@@ -835,7 +842,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | When the defender attempts to use a card and the amount of available energy is sufficient for the card's cost, the system will consume the necessary amount of energy and perform the card's effects in the game. |
 | Priority      | High                                                         |
 
-| ID: FR-39      | Type: Functional (Defender - In-Game Mechanics)             |
+| ID: FR-46      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 28        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defender must be able to see the heroes at all times during gameplay. |
@@ -843,7 +850,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The system will display the all heroes' avatars and their actions on the game map that is visible to the defender. |
 | Priority      | High                                                         |
 
-| ID: FR-40        | Type: Functional (Defender - In-Game Mechanics)                          |
+| ID: FR-47        | Type: Functional (Defender - In-Game Mechanics)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 34         | Originator: Thien Trandinh (Oct 15, 2018)                             |
 | Description     | The defender must be able to move the final boss during the boss phase. |
@@ -851,7 +858,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Upon input of directional keys from the defender, the final boss character will move accordingly in a 2D manner corresponding to up, down, left, and right. |
 | Priority        | High                                                              |
 
-| ID: FR-41        | Type: Functional (Defender - In-Game Mechanics)                          |
+| ID: FR-48        | Type: Functional (Defender - In-Game Mechanics)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 34         | Originator: Thien Trandinh (Oct 15, 2018)                             |
 | Description     | The defender must be able to attack as the final boss during the boss phase. |
@@ -859,7 +866,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Upon input of a key from the defender corresponding to attack, the boss character will immediately perform an attack move. |
 | Priority        | High                                                              |
 
-| ID: FR-42        | Type: Functional (Defender - In-Game Mechanics)                          |
+| ID: FR-49        | Type: Functional (Defender - In-Game Mechanics)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 34         | Originator: Thien Trandinh (Oct 15, 2018)                             |
 | Description     | The defender must be able to use skills as the final boss during the boss phase. |
@@ -869,198 +876,180 @@ The budget constraint for the development of the game is $200 for possible purch
 
 #### Primary Gameplay Mode
 
-| ID: FR-43        | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-50        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 34         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 40         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The first phase following the pre-match setup phase must be the dungeon-crawling phase for two iterations. |
 | Rationale       | The game's storyline progresses in a way that heroes initially start off invading the dungeon, thus translating to the dungeon-crawling phase. |
 | Fit Criterion   | Following an initial and necessary pre-match setup phase, the system will start the dungeon-crawling phase. The dungeon-crawling phase will occur twice (once for each level), with a pre-match setup phase in-between. |
 | Priority        | Very High                                                         |
 
-| ID: FR-44        | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-51       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 34         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 40, 44         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The final phase must be the final boss phase.                     |
 | Rationale       | The game's storyline progresses in a way that heroes end up fighting the final boss of the dungeon in order to achieve their final objective. |
 | Fit Criterion   | Following all other phases, the system will finally initialize the final boss phase. |
 | Priority        | Very High                                                         |
 
-| ID: FR-45        | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-52        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 23         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 29         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall be able to spawn minions.                        |
 | Rationale       | Minions are a necessary component of the combat mechanics of the game, and an essential strategical tool for the defender. |
 | Fit Criterion   | The system will spawn minions as directed by the defender according to previously scripted quantity and attributes. |
 | Priority        | High                                                              |
 
 
-| ID: FR-46        | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-53        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 23         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 29         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The minions spawned by the defender must be able to automatically follow and attack opposing players. |
 | Rationale       | Minions are a necessary component of the game. Their actions are a constituent factor in their existence and impact on gameplay. |
 | Fit Criterion   | The system shall know the heroes' real-time location and the AI will control minions to automatically follow and attack them. |
 | Priority        | High                                                              |
 
-| ID: FR-47       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-54       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 3, 4       | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 3, 4, 22       | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall correctly calculate damage of characters during a fight. |
 | Rationale       | Damage is an essential component of combat mechanics, and will need to be properly calculated fairly as the game progresses in order to give the player a sense of accomplishment and fairness. |
 | Fit Criterion   | The system will analyze character attributes and a combination of other factors to calculate the resulting damage using pre-determined rules set in the game. |
 | Priority        | High                                                              |
 
-| ID: FR-48       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-55       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 3, 4, 10   | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 3, 4, 5, 20   | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The system shall correctly apply damage to affected characters upon an attack. |
 | Rationale       | Damage is an essential component of combat mechanics, and will need to be properly applied to affected characters in order to assume fairness. |
 | Fit Criterion   | The system will analyze attacks performed in the game and apply the correct damage done by depleting the health of affected characters in accordance. |
 | Priority        | Very High                                                         |
 
-| ID: FR-49       | Type: Functional (Primary Gameplay Mode)                          |
-|:----------------|:-------------------------------------------------------------------|
-| PUC: 9          | Originator: Zihao Chen (Oct 12, 2018)                              |
-| Description     | The system must be able to display the character attributes.       |
-| Rationale       | The players can analyze and tailor their individual gameplay style accordingly. |
-| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the attribute window will open. The system will keep track of the attributes of each character in the game. |
-| Priority        | High                                                               |
-
-| ID: FR-50       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-56       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 6          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 8          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The effect of items shall take place as soon as players use it.   |
 | Rationale       | The player will require feedback once they use a resource to gain a sense of value for the item's usage. |
-| Fit Criterion   | When an item is selected from the inventory window, its predetermined effect occurs immediately. |
+| Fit Criterion   | When an item is selected from the inventory in the hero status window, its predetermined effect occurs immediately. |
 | Priority        | Medium                                                            |
 
-| ID: FR-51       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-57       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 11          | Originator: Zihao Chen (Oct 12, 2018)                            |
-| Description     | The system must be able to display the objectives list of the players. |
-| Rationale       | The objective list is necessary to help re-enforce the player's goal. |
-| Fit Criterion   | The objectives list will always be on-screen during gameplay when in effect.  |
-| Priority        | High                                                              |
-
-| ID: FR-52       | Type: Functional (Primary Gameplay Mode)                          |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 9          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 19          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must display the player's current in-game currency count. |
 | Rationale       | Currency allows the player to invest in their future progression. Therefore, it must be visible to the player to aid them in their decision making. |
 | Fit Criterion   | The player's currency will always be on-screen during gameplay.   |
 | Priority        | High                                                              |
 
-| ID: FR-53       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-58       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 9, 10      | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 19      | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must be able to display the health of all characters.  |
 | Rationale       | Health is an important part of the win condition, and must be visible to the players at all times to help them assess the current situation and aid them in decision making. The health status of other characters are also integral for assessing the situation. |
 | Fit Criterion   | Health status will be visible on-screen at all times during gameplay with combat components, shown above the head of all characters possessing health. |
 | Priority        | High                                                              |
 
-| ID: FR-54    | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-59    | Type: Functional (Primary Gameplay Mode)                          |
 |:--------------|:------------------------------------------------------------------|
-| PUC: 31        | Originator: Zihao Chen (Oct 12, 2018)                            |
+| PUC: 16, 45        | Originator: Zihao Chen (Oct 12, 2018)                            |
 | Description   | The game shall end with the defender's victory when attackers lose all six lives from their shared life pool. |
 | Rationale     | The win condition must be enforced at the end of the game. In this case, the win condition for the defender side is when the attacker side loses a total of six lives from the heroes' shared life pool. |
 | Fit Criterion | The attackers will begin with a shared life pool of six lives. The attackers lose a life when one of the hero's health reaches 0, which is subtracted by one from the shared life pool. The game ends and the defender wins when the attackers' shared life pool reaches 0. |
 | Priority      | Very High                                                         |
 
-| ID: FR-55      | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-60      | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 31         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 45         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall end with the defender's victory if the attackers do not clear the current dungeon floor within the set time limit. |
 | Rationale       | The win condition must be enforced at the end of the game. In this case, the win condition for the defender side is when the attacker side cannot complete the main objective and clear the current dungeon floor within the set time limit. |
 | Fit Criterion   | The start of a dungeon stage will begin with a set time limit of 5 minutes, which will decrement based on real-world time. If the attackers cannot clear the final objective of reaching the door to the next floor within the set time limit, the game will end with the defender's victory. |
 | Priority        | Very High                                                         |
 
-| ID: FR-56      | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-61      | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 30         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 45         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The system shall end with the attacker's victory if the attackers successfully clear all stages. |
 | Rationale       | The win condition must be enforced at the end of the game. In this case, the win condition for the attacker side is when the attackers successfully clear the main objectives for each stage. |
 | Fit Criterion   | When the attackers complete each stage including successfully defeating the final boss at the last stage, the game ends in the attacker's victory. |
 | Priority        | Very High                                                         |
 
-#### Alternate Game Modes
-
-| ID: FR-AGM-1        | Type: Functional (Alternate Game Mode)                            |
+| ID: FR-62      | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 36         | Originator: Thien Trandinh (Oct 15, 2018)                         |
-| Description     | A single player practice mode will be available, where players can play as an attacker or defender. |
-| Rationale       | There should be a game mode where a player can freely test skills and gameplay mechanics. |
-| Fit Criterion   | A player selects practice mode from the "New Game" menu, then selects which side they would like to play (attacker or defender). Once chosen, a new match fulfilling these requirements is initialized. |
-| Priority        | Low                                                               |
+| PUC: N/A         | Originator: Simon Ma (Oct 18, 2018)                             |
+| Description     | The map shall always contain more than 1 path from the entrance |
+| Rationale       | This allows Attackers more options regarding the route they can take to reach their goal. |
+| Fit Criterion   | When creating maps, the map will be checked to ensure that 2 or more paths exist between the start to finish. |
+| Priority        | Medium                                                         |
 
 ### Menus and other Systems
 
 | ID: FR-M1        | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 33         | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system must display four menu options: New Game, How to Play, Settings, Quit. |
+| PUC: 47, 48, 49        | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system must display four menu options: Start Game, How to Play, Settings, Quit. |
 | Rationale       | The user can easily navigate through the system and request the system to perform the desired action. |
 | Fit Criterion   | After the game's initialization, a menu is displayed providing four options to determine the next actions of the system. |
 | Priority        | High                                                              |
 
 | ID: FR-M2        | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 33         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | The system must display two menu options in the "New Game" menu: New Match, Practice Mode. |
+| PUC: 40, 41, 42, 43         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Description     | The system must display two menu options in the "Start Game" menu: New Match, Join Match. |
 | Rationale       | The user can easily navigate through the system and request the system to perform a desired action. |
-| Fit Criterion   | After the game's initialization and when "New Game" is selected from the first menu, a new menu displays with two options of "New Match" and "Practice Mode". |
+| Fit Criterion   | After the game's initialization and when "Start Game" is selected from the first menu, a new menu displays with two options of "New Match" and "Join Match". |
 | Priority        | Medium                                                            |
 
 | ID: FR-M3       | Type: Functional (Menu)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 36         | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system shall load a new game when the player selects the "New Match" button from the "New Game" menu. |
+| PUC: 42         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system shall load a new game when the player selects the "New Match" button from the "Start Game" menu. |
 | Rationale       | The game needs to transition from its initial start menu to the core gameplay. |
-| Fit Criterion   | When the game is initially launched, a menu is displayed. From the "New Game" menu, when the "New Match" button is selected, the game initializes an instance of a new match. |
+| Fit Criterion   | When the game is initially launched, a menu is displayed. From the "Start Game" menu, when the "New Match" button is selected, the game initializes an instance of a new match. |
 | Priority        | Very High                                                         |
 
-| ID: FR-M4        | Type: Functional (Menu)                                          |
+| ID: FR-M4       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 33         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 41, 43     | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Description     | The system must allow the players to join the match via LAN network when the players select the "Join Match" Button. |
+| Rationale       | The system should allow users to join a match when desired. This is necessary to allow players to connect to each other to play the game.  |
+| Fit Criterion   | When players select the "Join Match" option from the “Start Game” menu, the system will allow them to connect to an existing match with those they are connected to through LAN. |
+| Priority        | High                                                              |
+
+| ID: FR-M5        | Type: Functional (Menu)                                          |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 48         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall display the current system configuration setting and options when the player selects the "Settings" button. |
 | Rationale       | The player will need to view available configurations in order to customize the game's settings to their individual needs and tastes. |
 | Fit Criterion   | When the player accesses the settings options from the main menu or from the in-game menu or hotkey, the system configuration options will open. |
 | Priority        | High                                                              |
 
-| ID: FR-M5        | Type: Functional (Menu)                                          |
+| ID: FR-M6        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 33         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 48         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The settings configuration must be accessible at any time.        |
 | Rationale       | The player will need to customize the game's settings to their individual needs at any point during gameplay. |
 | Fit Criterion   | The settings menu option will be accessible at all times either on-screen and/or through a hotkey setting that will display the settings configuration menu when selected by the player. |
 | Priority        | High                                                              |
 
-| ID: FR-M6        | Type: Functional (Menu)                                          |
+| ID: FR-M7        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 33         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 48         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must allow users to change the configuration of the system. |
 | Rationale       | The player will need to customize the game's settings to their individual needs and tastes. |
 | Fit Criterion   | After the player has accessed and changed the configurations in the settings options, the system will apply the new changes accordingly. |
 | Priority        | High                                                              |
 
-| ID: FR-M7        | Type: Functional (Menu)                                          |
+| ID: FR-M8        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 33         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 49         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall display a simple tutorial when the player selects the "How to Play" button. |
 | Rationale       | The player will need a resource to help them learn the game, thus a tutorial will increase the system's ease of use. |
 | Fit Criterion   | After players select the "Help" button from the menu, a tutorial window in the form of a text message with possible images will inform them of the controls and mechanics of the game. |
 | Priority        | Medium                                                            |
 
-| ID: FR-M8       | Type: Functional (Menu)                                           |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 33, 41     | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system must allow the players to join the match via LAN network when the players select the "Join match" Button. |
-| Rationale       | The system should allow users to join a match when desired. This is necessary to allow players to connect to each other to play the game.  |
-| Fit Criterion   | When players select the "Join Match" option the system will allow them to connect to an existing match with those they are connected to through LAN. |
-| Priority        | High                                                              |
-
 | ID: FR-M9       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 33, 41     | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 46, 47     | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must terminate when the player selects the "Quit" button. |
 | Rationale       | The system should allow users to exit when desired. The availability of the option will also help in protecting the integrity of the current game's status and its files. |
 | Fit Criterion   | When players select the "Quit" option from the menu, the game will safely exit. |
@@ -1090,7 +1079,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-3     | Type: Non-Functional (Look and Feel - Style)                                                      |
 |:--------------|:--------------------------------------------------------------------------------------------------|
-| PUC: 13, 14   | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
+| PUC: 12, 14, 24, 26   | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
 | Description   | The playable characters should not be pre-defined.                                                |
 | Rationale     | Players should be allowed to "create" and customize their characters to fit their own play-style. |
 | Fit Criterion | After creation, players will have created a "unique" character that suits their style.            |
@@ -1132,7 +1121,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-7     | Type: Non-Functional (Usability and Humanity - Ease of Use)                                       |
 |:--------------|:--------------------------------------------------------------------------------------------------|
-| PUC: 33       | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
+| PUC: 1, 11, 13, 25, 39| Originator: Thien Trandinh (Oct 12, 2018)                                                         |
 | Description   | The in-game UI should be quick and easy to use.                                                   |
 | Rationale     | In a real-time competitive game, players should be able to quickly execute any desired actions easily. |
 | Fit Criterion | Most controls available to both attacker and defender will have a use-depth of 1 or 2 at most. This way, the player will not have to perform more than 1 or 2 actions to execute an in-game action. |
@@ -1142,7 +1131,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-8     | Type: Non-Functional (Usability and Humanity - Personalization)                                   |
 |:--------------|:--------------------------------------------------------------------------------------------------|
-| PUC: 14       | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
+| PUC: 12, 14    | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
 | Description   | Attackers will be able to customize their character to suit their style of play.               |
 | Rationale     | The attackers should be made to feel like they them-self are the ones exploring, therefore created character should represent a persona of them-self. |
 | Fit Criterion | Attacking characters will be able to choose different skills before the game starts, as well as customize it further as the game progresses. |
@@ -1150,7 +1139,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-9     | Type: Non-Functional (Usability and Humanity - Personalization)                                   |
 |:--------------|:--------------------------------------------------------------------------------------------------|
-| PUC: 14       | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
+| PUC: 24, 26  | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
 | Description   | The defender will be able to customize their character to suit their play-style.                  |
 | Rationale     | The defender should be made to feel like they are the "evil final boss", so their created character should represent that respective persona of them-self. |
 | Fit Criterion | The defending player will be able to draft a deck that will change how the defender plays.        |
@@ -1158,7 +1147,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-10    | Type: Non-Functional (Usability and Humanity - Personalization)            |
 |:--------------|:---------------------------------------------------------------------------|
-| PUC: 33       | Originator: Thien Trandinh (Oct 12, 2018)                                  |
+| PUC: 48       | Originator: Thien Trandinh (Oct 12, 2018)                                  |
 | Description   | The player will be able to change video and audio settings.                |
 | Rationale     | Players should be able to customize the game settings to their preference. |
 | Fit Criterion | The menu settings will allow players to change video and audio settings.   |
@@ -1207,7 +1196,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-15    | Type: Non-Functional (Performance - Speed and Latency)                                                 |
 |:--------------|:-------------------------------------------------------------------------------------------------------|
-| PUC: 27       | Originator: Thien Trandinh (Oct 12, 2018)                                                              |
+| PUC: N/A       | Originator: Thien Trandinh (Oct 12, 2018)                                                              |
 | Description   | The game will update in real-time corresponding to the actions of all players.                         |
 | Rationale     | To ensure the game is fair, all players must always see the same current state of the game.            |
 | Fit Criterion | All players will see the same current state of the game, although not necessarily the same view of it. |
@@ -1215,7 +1204,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-16    | Type: Non-Functional (Performance - Speed and Latency)                                            |
 |:--------------|:--------------------------------------------------------------------------------------------------|
-| PUC: 27       | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
+| PUC: N/A       | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
 | Description   | Actions performed by players must execute within the game world in real-time instantly.           |
 | Rationale     | To be a real-time adventure game, actions in the real world must directly translate to in-game.   |
 | Fit Criterion | Actions of characters in-game is based directly on the player's input.                            |
@@ -1223,7 +1212,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-17    | Type: Non-Functional (Performance - Speed and Latency)                             |
 |:--------------|:-----------------------------------------------------------------------------------|
-| PUC: 27       | Originator: Thien Trandinh (Oct 12, 2018)                                          |
+| PUC: N/A       | Originator: Thien Trandinh (Oct 12, 2018)                                          |
 | Description   | The current view of each player should be rendered within a quarter of a second.   |
 | Rationale     | To avoid latency/discrepancies between what players see, the view that each player sees should be rendered quickly. |
 | Fit Criterion | When a player's view is changed, the new view is immediately available.            |
@@ -1231,7 +1220,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-18    | Type: Non-Functional (Performance - Speed and Latency)                                   |
 |:--------------|:-----------------------------------------------------------------------------------------|
-| PUC: 27       | Originator: Thien Trandinh (Oct 12, 2018)                                                |
+| PUC: N/A       | Originator: Thien Trandinh (Oct 12, 2018)                                                |
 | Description   | Defeated enemies and consumed resources on the map will be removed after 10 seconds.     |
 | Rationale     | The game should clear out unnecessary assets to avoid clutter on the players' screen, as well as free in-game resources. |
 | Fit Criterion | If a monster is defeated or an item is consumed, it is removed from the playing field.   |
