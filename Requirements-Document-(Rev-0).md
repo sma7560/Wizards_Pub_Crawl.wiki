@@ -78,6 +78,7 @@ The budget constraint for the development of the game is $200 for possible purch
 * **Hero**: An attacker character in the game that is controllable and customizable through appearance and skills by players on the attacking, dungeon-crawling side.
 * **NPC**: Non-playable character. A character present in the game that cannot be controlled by a player, and its actions and interactions with the players are set in the game's mechanics.
 * **AI**: Artificial intelligence. Refers to computer controlled actions of entities in the game, programmed by the developers.
+* **HP**: Health points. The points allocated to heroes that indicate their current health status. The hero is healthy when their HP is above 0, and will be deceased when their health reaches 0.
 
 ## Relevant Facts and Assumptions
 
