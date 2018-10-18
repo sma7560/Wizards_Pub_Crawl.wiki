@@ -911,14 +911,6 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The player's currency will always be on-screen during gameplay.   |
 | Priority        | High                                                              |
 
-| ID: FR-54       | Type: Functional (Primary Gameplay Mode)                          |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 2, 3, 4, 6 | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system must be able to control the unused attacker characters when the number of attacker players is less than 3. |
-| Rationale       | The actions of uncontrolled attacker players should not inhibit the attacker side and should not lessen the challenge of the defender side as a result of an incomplete number of attacker players. |
-| Fit Criterion   | The system will be programmed with an AI to automatically control the actions of uncontrolled attacker characters, such as automatically attacking hostile minions and using skills based on the current situation. |
-| Priority        | High                                                              |
-
 | ID: FR-55       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 9, 10      | Originator: Zihao Chen (Oct 12, 2018)                             |
