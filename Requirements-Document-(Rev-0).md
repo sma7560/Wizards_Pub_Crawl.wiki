@@ -21,7 +21,7 @@ Total Party Kill is developed to provide entertainment to the general public in 
 The goals of the developers are to gain experience in game development, and to set the foundation for the future direction of Natural 1 Games. Additional goals also include to showcase the technical and creative expertise of the developers.
 
 #### Player's Goal
-The goals of the players are to experience both a competitive and co-operative game, depending on what role the player chooses. The goal of the player is also to experience an intensive and engaging real-time strategy or dungeon crawling game, and to ultimately be entertained while bonding with their friends through gaming.
+The goals of the players are to experience both a competitive and cooperative game, depending on what role the player chooses. The goal of the player is also to experience an intensive and engaging real-time strategy or dungeon crawling game, and to ultimately be entertained while bonding with their friends through gaming.
 
 ## Stakeholders
 
@@ -45,7 +45,7 @@ The development of the game must be done on the Unity game engine, as imposed by
 ### Implementation Environment of the Current System
 
 * **Computer system**: the game must be implemented on an computerized device running an operating system which supports the Unity game engine (ver. 2018.2.10f1).
-* **Input devices**: the input devices will be constrained to a keyboard and mouse or track-pad, as these are the available input devices currently on the PC market.
+* **Input devices**: the input devices will be constrained to a keyboard and mouse or trackpad, as these are the available input devices currently on the PC market.
 * **Output devices**: the output device will be constrained to a computer monitor, as this is the only available output device for a computer currently on the PC market.
 
 ### Partner or Collaborative Applications
@@ -144,42 +144,51 @@ The budget constraint for the development of the game is $200 for possible purch
 |  3  | Basic Attacks | Attacking Player, Defending Player (Boss) | Key Input (In)   |
 |  4  | Using skills | Attacking Player, Defending Player (Boss) | Key Input (In)    |
 |  5  | Trigger Environmental Hazard| Attacking Player | Trigger Boolean Value (In)  |
-|  6  | Pick up items | Attacking Player | Key Input (In), Data Value Change (Out)   |
-|  7  | Collision with minions | Attacking Player |  Trigger Boolean Value (In), 2D Force Vector (Out) |
-|  8  | Collision with structures| Attacking Player, Defending Player (Boss) |  Trigger Boolean Value (In), 2D Force Vector (Out) |
-|  9  | View Hero Statistics | Attacking Player | Key Input (In), Statistics Window (Out) |
-|  10 | View defending monster health | Attacking Player | Minion Life Boolean (In)       |
-|  11 | View current objectives | Attacking Player | Key Input (In), Quest Window (Out)   |
-|  12 | View equipped skills   | Attacking Player | Key Input (In), Inventory Window (Out |
-|  13 | Change equipped skills | Attacking Player | Mouse Input (In)|
-|  14 | Select Hero | Attacking Player | Mouse Input (In), Data Value Change (Out)        |
-|  15 | Hero Dies | Attacking Player | Hero Life Value (In), Hero Life Boolean Value (Out) |
-|  16 | Hero Revive | Attacking Player | Hero Life Boolean Value (In), Key Input (In),  Hero Life Boolean Value (Out)|
-|  17 | Hero Respawn | Attacking Player |  Hero Life Boolean Value (In), Hero Life Value (Out) |
-|  18 | Attackers Win | Attacking Player | System Notification (Out) |
-|  19 | Attackers Lose| Attacking Player | System Notification (Out) |
-|  20 | Moving the Camera      | Defending Player | Key Input (In), 2D Position Vector (Out)|
-|  21 | Select Card for Deck | Defending Player | Mouse Input (In), Data Value Change (Out), Card Selection Boolean Change (Out)|
-|  22 | Select Card for placement    | Defending Player | Mouse Input (In), Card Selection Boolean Change (Out) |
-|  23 | Summon minions        | Defending Player | 3D Position Vector (In)|
-|  24 | Create traps      | Defending Player | 2D Position Vector (In)    |
-|  25 | Create environmental Effect  | Defending Player | 2D Position Vector (In) |
-|  26 | Create Structures         | Defending Player | 2D Position Vector (In)    |
-|  27 | View World/Level | Defending Player | Key Input (In)  |
-|  28 | View Attacking Player Position | Defending Player | Key Input (In) |
-|  29 | Resource Generation Destroyed | Defending Player | System Notification (Out) |
-|  30 | Defender Lose| Defending Player | System Notification (Out) |
-|  31 | Defender Win | Defending Player | System Notification (Out) |
-|  32 | Minion Death | Defending Player | Game Effect (Out), Statistic Change (Out) |
-|  33 | Access In game Menus | All Players | Mouse Input (In)|
-|  34 | Switch Game Phases   | All Players | Level Status Boolean (In), Load new level (Out) |
-|  35 | Search for a Match | All Players |  Mouse Input (In), Keyboard Input (In) |
-|  36 | Start new Match | All Players | Mouse Input (In), Load Level (Out) |
-|  37 | Join a Match | All Players | Mouse Input (In), Load Level (Out)    |
-|  38 | Transition Between Levels         | All Players | level Status Boolean (In), Load next scene (out) |
-|  39 | Finish a Match         | All Players | level Status Boolean (In), Load next scene (out) |
-|  40 | Exiting a Match        | All Player | Mouse Input (In), Key Input (In), Load Menus (Out) |
-|  41 | Exit Game         | All Players | Key Input (In), Mouse Input (In) |
+|  6  | Interact with Environment | Attacking Player | Trigger Boolean Value (In)  |
+|  7  | Pick up items | Attacking Player | Key Input (In), Data Value Change (Out)   |
+|  8  | Use Items | Attacking Player | Key Input (In), Data Value Change (Out)   |
+|  9  | Discard Items | Attacking Player | Key Input (In), Data Value Change (Out)   |
+|  10  | View Items | Attacking Player | Key Input (In), Window Display(Out)   |
+|  11 | View equipped skills   | Attacking Player | Key Input (In), Skill Window (Out) |
+|  12 | Unlock New Skills | Attacking Player | Key Input (in), Add to Skill Bank (Out) |
+|  13 | View Unlocked skills   | Attacking Player | Key Input (In), Skil Window (Out) |
+|  14 | Switch Out Equipped Skills   | Attacking Player | Mouse Input (In), Game Data Change(Out)  |
+|  15 | Select Character | Attacking Player | Mouse Input (In), Data Value Change (Out)        |
+|  16 | Character Dies | Attacking Player | Hero Life Value (In), Hero Life Boolean Value (Out) |
+|  17 | Character Revive | Attacking Player | Hero Life Boolean Value (In), Key Input (In),  Hero Life Boolean Value (Out) |
+|  18 | Character Respawn | Attacking Player |  Hero Life Boolean Value (In), Hero Life Value (Out) |
+|  19 | View Character Statistics | Attacking Player | Key Input (In), Statistics Window (Out) |
+|  20 | View defending monster health | Attacking Player | System Display (Out) |
+|  21 | View current objectives | Attacking Player | Key Input (In), Quest Window (Out)   |
+|  22 | Kill Monsters| Attacking Player | System Notification (Out) |
+|  23 | Moving the Camera      | Defending Player | Key Input (In), 2D Position Vector (Out)|
+|  24 | Purchase Cards  | Defending Player | Mouse Input (In), Game Data Change (Out) |
+|  25 | View Cards in Hand  | Defending Player | System Display (out) |
+|  26 | Switch out Cards from deck | Defending Player | 3D Position Vector (In)|
+|  27 | Draw Cards From Deck  | Defending Player | 3D Position Vector (In)|
+|  28 | Select Card for Placement    | Defending Player | Mouse Input (In), System Display Change (Out) |
+|  29 | Summon minions  | Defending Player | 3D Position Vector (In)|
+|  30 | Create traps      | Defending Player | 2D Position Vector (In)    |
+|  31 | Create environmental Effect  | Defending Player | 2D Position Vector (In) |
+|  32 | Create Structures         | Defending Player | 2D Position Vector (In)    |
+|  33 | Use Target Curses          | Defending Player | 2D Position Vector (In)    |
+|  34 | Use Global Curses          | Defending Player | 2D Position Vector (In)    |
+|  35 | View World/Level | Defending Player | Key Input (In), System Display (Out)  |
+|  36 | View Accumulated Energy | Defending Player | System Display (Out) |
+|  37 | Generation Destroyed | Defending Player | System Notification (Out) |
+|  38 | View Currency         | All Players | System Display (Out) |
+|  39 | View Health | All Players |System Display (Out)|
+|  40 | Switch Game Phases   | All Players | Level Status Boolean (In), Load new level (Out) |
+|  41 | Search for a Match | All Players |  Mouse Input (In), Keyboard Input (In) |
+|  42 | Start new Match | All Players | Mouse Input (In), Load Level (Out) |
+|  43 | Join a Match | All Players | Mouse Input (In), Load Level (Out)    |
+|  44 | Transition Between Levels         | All Players | level Status Boolean (In), Load next scene (out) |
+|  45 | Finish a Match         | All Players | level Status Boolean (In), Load next scene (out) |
+|  46 | Exiting a Match        | All Player | Mouse Input (In), Key Input (In), Load Menus (Out) |
+|  47 | Exit Game         | All Players | Key Input (In), Mouse Input (In) |
+|  48 | Change Game Settings         | All Players | Key Input (In)|
+|  49 | View Help        | All Players | Key Input (In) |
+
 
 
 ### Individual Product Use Cases
@@ -202,7 +211,7 @@ The budget constraint for the development of the game is $200 for possible purch
 |---------------|:-------------------|
 | Trigger       | Key input by attacking player. |
 | Preconditions | The player is in control of a single character. |
-| Procedure     | 1. Get direction that the character is facing. 2. Play the proper animation corresponding to the attack. 3. Damage to near by minions is calculated accordingly.|
+| Procedure     | 1. Get direction that the character is facing. 2. Play the proper animation corresponding to the attack. 3. Damage to nearby minions is calculated accordingly.|
 | Outcome       | The basic attack of the controlled character is performed. |
 
 |   PUC No. 4   | Event: Using skills |
@@ -219,257 +228,311 @@ The budget constraint for the development of the game is $200 for possible purch
 | Procedure     | 1. Determine the terrain type. 2. Activate the function of the terrain. |
 | Outcome       | The function of the given terrain type is activated. |
 
-|   PUC No. 6   | Event: Pick up item |
+|   PUC No. 6   | Event: Interact with Environment |
+|---------------|:-------------------|
+| Trigger       | Attacking player performs key input near functional environment. |
+| Preconditions | In dungeon phase. |
+| Procedure     | 1. Determine proximity to environment piece. 2. Activate the function of the terrain. |
+| Outcome       | The function of the environment piece is activated.  |
+
+|   PUC No. 7   | Event: Pick up item |
 |---------------|:-------------------|
 | Trigger       | Key input by attacking player. |
 | Preconditions | The attacking player's character is within proximity of an item. |
 | Procedure     | 1. Determine what object is closest to the player character. 2. Remove the item from the scene. 3. Add the corresponding item attributes to the player's inventory. |
 | Outcome       | An item is added to the player's inventory. |
 
-|   PUC No. 7   | Event:  Collision with minions |
+|   PUC No. 8   | Event:  Use Item |
 |---------------|:-------------------|
-| Trigger       | A player or other in game character is occupying the same space as a minion. |
-| Preconditions | The characters are within each other's space.                  |
-| Procedure     | 1. Determine a collision has happened. 2. Calculate a force vector. 3. Apply the vector to the characters involved.                  |
-| Outcome       | The involved minion and other character are no longer in overlapping space.|
+| Trigger       | Key input by player with equipment in inventory. |
+| Preconditions | Item is held by player.                  |
+| Procedure     | 1. Determine Item activated. 2. Activate effect with specified parameters. |
+| Outcome       | The item effect comes in play. |
 
-|   PUC No. 8   | Event: Collision with structures |
+|   PUC No. 9   | Event: Discard Items |
 |---------------|:-------------------|
-| Trigger       | A character is inside the space of a structure.                  |
-| Preconditions | The structure and character are in overlapping space.                   |
-| Procedure     | 1. Determine a collision is happening. 2. Calculate a force vector. 3. Apply force vector to character in question. |
-| Outcome       | The character does not go through the wall. |
+| Trigger       | Key Input by player with item context.               |
+| Preconditions | In inventory Screen/Menu                   |
+| Procedure     | 1. Determine Item chosen. 2. Delete item from data. |
+| Outcome       | Item is removed from player use and play. |
 
-|   PUC No. 9   | Event: View Hero Statistics           |
+|   PUC No. 10   | Event: View items |
 |---------------|:-------------------|
-| Trigger       | Key input by attacking player.        |
-| Preconditions | Player is in a match.                 |
-| Procedure     | 1. Determine which character corresponds to the player. 2. Display the statistics window for the player.  |
-| Outcome       | The player gets to view their hero's stats and attributes.                  |
+| Trigger       | Key Input by player.            |
+| Preconditions | In dungeon phase.    |
+| Procedure     | 1. Open screen to display items.|
+| Outcome       | Player can view held items.. |
 
-|   PUC No. 10   | Event: View defending monster health |
+|   PUC No. 11   | Event: View equipped skills           |
 |---------------|:-------------------|
-| Trigger       | Monster receives damage. |
-| Preconditions | Player is on the attacker's side.                  |
-| Procedure     | 1. Perform damage calculations. 2. Display health to attacking players.                  |
-| Outcome       | The attacking players can better target and plan around defending player's minions.                  |
+| Trigger       | In Game  |
+| Preconditions | Skills are equipped.  |
+| Procedure     | 1.Display skills equipped. |
+| Outcome       | The player can now see their current equipped skills.       |
 
-|   PUC No. 11   | Event: View current objectives            |
-|---------------|:-------------------|
-| Trigger       | Button press from players.                 |
-| Preconditions | The player is on the attacking side.                  |
-| Procedure     | 1. Display current quest objectives for the dungeon.                  |
-| Outcome       | The player can now see available objectives in the game world.                  |
-
-|   PUC No. 12   | Event: View equipped skills           |
+|   PUC No. 12   | Event: Unlock New Skills           |
 |---------------|:-------------------|
 | Trigger       | Launching Dungeon Crawl Phase of game.  |
 | Preconditions | Skills are equipped to current controlled character.  |
 | Procedure     | 1. Determine which slots attach to what skills. 2. Render on screen for player viewing .  |
-| Outcome       | The attacking player is now able to see what abilities are available at any given moment.                  |
+| Outcome       | The attacking player is now able to see what abilities are available at any given moment.       |
 
-|   PUC No. 13   | Event: Change equipped skills            |
+|   PUC No. 13   | Event: View unlocked Skills           |
+|---------------|:-------------------|
+| Trigger       | Key input by player. |
+| Preconditions | In a match. |
+| Procedure     | 1. Open display listing all unlocked skills..  |
+| Outcome       | The attacking player is now able to see what abilities are unlocked at any given moment.       |
+
+|   PUC No. 14   | Event:  Switch out equipped skills            |
 |---------------|:-------------------|
 | Trigger       | Two mouse clicks with delay in-between.                  |
 | Preconditions | In the intermediate phase between dungeon levels.                  |
 | Procedure     | 1. Determine which skills are selected. 2. Remove skill that is equipped to character. 3. Attach new selected skill to character.                  |
-| Outcome       | A new skill is gained by the player.                  |
+| Outcome       | A new skill is gained by the player.  |
 
-|   PUC No. 14   | Event: Select Hero           |
+|   PUC No. 15   | Event: Select Character          |
 |---------------|:-------------------|
 | Trigger       | Mouse input                  |
 | Preconditions | In the pre phase of the game, at game match start.  |
 | Procedure     | 1. Determine which hero is selected by the player. 2. Assign character to player for control.                  |
 | Outcome       | The attacking player now has an character to control in the match.                  |
 
-|   PUC No. 15   | Event: Hero Dies           |
+
+|   PUC No. 16   | Event: Character Dies           |
 |---------------|:-------------------|
 | Trigger       | Revive timer runs to zero or character health reaches zero.                  |
 | Preconditions | No extra lives left for attackers.                 |
 | Procedure     | 1. Remove the character/hero from play.                 |
 | Outcome       | The attacking players move towards a lose state.                  |
 
-|   PUC No. 16   | Event: Hero Revive           |
+|   PUC No. 17   | Event: Character Revive           |
 |---------------|:-------------------|
 | Trigger       | Interaction between a downed character and an alive character.                  |
-| Preconditions | Both characters must be withiin proximity to each other. One of the characters must have more than zero hit points.                  |
+| Preconditions | Both characters must be within proximity to each other. One of the characters must have more than zero hit points.                  |
 | Procedure     | 1. Bring the downed character to a playable state. 2. Give the newly revived player hit points to continue playing.                  |
 | Outcome       | The downed player becomes able to join the match again without loss to the team.                  |
 
-|   PUC No. 17   | Event: Hero Respawn           |
+|   PUC No. 18   | Event: Character Respawn           |
 |---------------|:-------------------|
 | Trigger       | Revive timer runs out.                  |
 | Preconditions | There are lives left for the attackers.                 |
 | Procedure     | 1. Remove old character avatar from scene. 2. Re-add the character in different location in the game world. 3. Deduct 1 life from the lives pool of the attacking team. 4. All player to resume control of character.               |
 | Outcome       | Allows a killed character's player to continue playing.                  |
 
-|   PUC No. 18   | Event: Attackers Win           |
+|   PUC No. 19   | Event: View Character Statistics           |
 |---------------|:-------------------|
-| Trigger       | Main Quest Objective is completed and the Defending player's boss is defeated.     |
-| Preconditions | At least a single player on the attacking side is alive.                  |
-| Procedure     | 1. Display game statistics and player win/lose statuses. 2. Exit the match and return to main menu.                  |
-| Outcome       | The match is complete.                  |
+| Trigger       | Key input by attacking player.        |
+| Preconditions | Player is in a match.                 |
+| Procedure     | 1. Determine which character corresponds to the player. 2. Display the status window for the player.  |
+| Outcome       | The player gets to view their hero's stats and attributes.                  |
 
-|   PUC No. 19  | Event: Attackers Lose| 
+|   PUC No. 20   | Event: View defending monster health |
 |---------------|:-------------------|
-| Trigger       | The attacking side loses all their lives.                  |
-| Preconditions | None.                  |
-| Procedure     | 1. Display game statistics and player win/lose statuses. 2. Exit the match and return to main menu.                  |
-| Outcome       | The match is complete.
+| Trigger       | Monster receives damage. |
+| Preconditions | Player is on the attacker's side.                  |
+| Procedure     | 1. Perform damage calculations. 2. Display health to attacking players.                  |
+| Outcome       | The attacking players can better target and plan around defending player's minions.                  |
 
-|   PUC No. 20   | Event: Moving the Camera           |
+|   PUC No. 21   | Event: View current objectives            |
+|---------------|:-------------------|
+| Trigger       | Button press from players.                 |
+| Preconditions | The player is on the attacking side.                  |
+| Procedure     | 1. Display current quest objectives for the dungeon.                  |
+| Outcome       | The player can now see available objectives in the game world.     |
+
+
+|   PUC No. 22   | Event: Kill Monsters           |
+|---------------|:-------------------|
+| Trigger       | Monster health dropping to 0.          |
+| Preconditions | The player is on the attacking side.                |
+| Procedure     | 1. Delete model from rendering.                  |
+| Outcome       | The monster is destroyed and out of play.   |          
+
+
+|   PUC No. 23   | Event: Moving the Camera           |
 |---------------|:-------------------|
 | Trigger       | Desire to move camera indicated by defending player. |
 | Preconditions | Playing as a defender, not in boss mode.                  |
 | Procedure     | 1. Determine direction indicated by the player. 2. Increment the camera position by a certain amount.                  |
 | Outcome       | The camera for the defender now presents a different view.                  |
 
-|   PUC No. 21   | Event:  Select Card for Deck            |
+|   PUC No. 24   | Event:  Purchase Cards           |
 |---------------|:-------------------|
 | Trigger       | Mouse input.                  |
-| Preconditions | In the deck building phase before main content of match.                  |
+| Preconditions | In the deck building phase before main content of match or in intermittent phase.    |
 | Procedure     | 1. Determine which card is selected. 2. Add a copy to player deck.                  |
 | Outcome       | The player adds a card to their tool set for the match.                  |
 
-|   PUC No. 22   | Event: Select Card for placement           |
+|   PUC No. 25  | Event:  View Cards in hand            |
+|---------------|:-------------------|
+| Trigger       | In Game                  |
+| Preconditions | Playing as defending, in Dungeon phase.                 |
+| Procedure     | 1. Determine cards in hand. 2. Render Appropriate display for player.       |
+| Outcome       | The player sees their hand for play.                |
+
+|   PUC No. 27  | Event:  Switch Out Cards from Deck|
+|---------------|:-------------------|
+| Trigger       | Mouse Input by player.                 |
+| Preconditions | Playing as defending, in intermittent phase.                 |
+| Procedure     | 1. Determine cards in hand. 2.Determine selected cards. 3. Switch game data/positioning.       |
+| Outcome       | The player modifies their deck.                 |
+
+|   PUC No. 28   | Event: Select Card for placement           |
 |---------------|:-------------------|
 | Trigger       | Mouse Click Input                  |
 | Preconditions | In the Dungeon/defending portion of the game.                  |
 | Procedure     | 1. Determine which card is selected via screen coordinates. 2. Set card as context focus.                  |
 | Outcome       | The player now has a card active that they now can use. |
 
-|   PUC No. 23   | Event: Summon minions            |
+|   PUC No. 29   | Event: Summon minions            |
 |---------------|:-------------------|
 | Trigger       | A position in the game world is selected.                  |
 | Preconditions | A Minion Card is selected by the Defender.                  |
 | Procedure     | 1. Determine the location in the game world that is selected. 2. Create minion in location selected as per card descriptions and parameters. |
 | Outcome       | A new minion is now in the game world impeding progress of the attacking team.                 |
 
-|   PUC No. 24   | Event: Create traps           |
+|   PUC No. 30   | Event: Create traps           |
 |---------------|:-------------------|
 | Trigger       | A position in the game world is selected.                  |
 | Preconditions | A Trap card is selected by the Defender.                  |
 | Procedure     | 1. Determine the location in the game world that is selected. 2. Alter terrain type to trap at the specified location. |
 | Outcome       | A trap is now in the game world which is designed to stop the attacking players.                  |
 
-|   PUC No. 25   | Event: Create environmental Effect           |
+|   PUC No. 31   | Event: Create environmental Effect           |
 |---------------|:-------------------|
 | Trigger       | A position in the game world is selected.                  |
 | Preconditions | An Environmental ability card is selected by the Defender.                  |
 | Procedure     | 1. Determine the location in the game world that is selected. 2. Create the desired environmental effect in the specified location.                  |
 | Outcome       | There is now a new obstacle the attacking players must bypass.                  |
 
-|   PUC No. 26   | Event: Create Structures           |
+|   PUC No. 32   | Event: Create Structures           |
 |---------------|:-------------------|
 | Trigger       | A position in the game world is selected.                  |
 | Preconditions | A Structure card is selected by the Defender.                  |
 | Procedure     | 1. Determine the location in the game world that is selected. 2. Create the structure determined by the card at the specified location.                  |
 | Outcome       | A new structure will now be found in the game world.                  |
 
-|   PUC No. 27   | Event: View World/Level           |
+|   PUC No. 33   | Event: Use Target Curses           |
+|---------------|:-------------------|
+| Trigger       | Mouse Input                 |
+| Preconditions | A Targeted Curse card is selected by the Defender.                  |
+| Procedure     | 1. Determine the location in the game world that is selected. 2. Alter selected character stats.  |
+| Outcome       | A curse is now affecting the attacking players now in the game world which is designed to hinder the attacking players.  |
+
+|   PUC No. 34   | Event: Use Global Curses           |
+|---------------|:-------------------|
+| Trigger       | Mouse Input                 |
+| Preconditions | A global Curse card is selected by the Defender.                  |
+| Procedure     | 1. Apply specified effect to all attacking player characters.  |
+| Outcome       | A curse is now affecting the attacking players now in the game world which is designed to hinder the attacking players.  |
+
+|   PUC No. 35   | Event: View World/Level           |
 |---------------|:-------------------|
 | Trigger       | Key press is activated by the defending player.                  |
 | Preconditions | In a dungeon floor and not an intermediate floor.                  |
 | Procedure     | 1. Display a map to the player of the current environment.                  |
 | Outcome       | The defending player is now able to see the game level as a whole map.                  |
 
-|   PUC No. 28   | Event: View Attacking Player Position  |
+|   PUC No. 36   | Event: View Accumulated  energy           |
 |---------------|:-------------------|
-| Trigger       | Key Press by Defending player.                  |
-| Preconditions | The Level map is displayed.                  |
-| Procedure     | 1. Determine the location of the attacking players within the game level. 2. Highlight their presence on the map for the defending player.                  |
-| Outcome       | The defending player now has access to a tracker for more efficient strategy building.                  |
+| Trigger       | Game event caused system.                  |
+| Preconditions | In a dungeon floor and not an intermediate floor. Playing as a defender.                  |
+| Procedure     | 1. Display energy as visual element to player.                 |
+| Outcome       | The defending player is now able to see energy available for play. |
 
-|   PUC No. 29   | Event: Resource Generation Destroyed           |
+|   PUC No. 37 | Event: Generation Destroyed  |
 |---------------|:-------------------|
-| Trigger       | The hit points of resource generator hits zero.                  |
-| Preconditions | None.                  |
-| Procedure     | 1. Render a replacement model for what was the resource generator. 2. Adjust resource collection calculations accordingly.                  |
-| Outcome       | The Defending player loses a source of power.                  |
+| Trigger       | Game event caused by attacking players.                  |
+| Preconditions | In a dungeon floor and not an intermediate floor. Playing as a defender.                  |
+| Procedure     | 1. Display notification to defending player.               |
+| Outcome       | The defender now knows there is a destroyed resource facility in the game world.  |
 
-|   PUC No. 30   | Event: Defender Lose           |
+|   PUC No. 38 | Event: View Currency  |
 |---------------|:-------------------|
-| Trigger       | End Game conditions set.              |
-| Preconditions | At least a single player is alive but the defeat of the boss.                  |
-| Procedure     | 1. Display game statistics and player win/lose statuses. 2. Exit the match and return to main menu.                  |
-| Outcome       | The match is complete.                  |
+| Trigger       | Getting in game.               |
+| Preconditions | In a dungeon floor and not an intermediate floor. Playing as a defender.  |
+| Procedure     | 1. Display currency counter to defending player.               |
+| Outcome       | The defender now knows how much currency they possess.  |
 
-|   PUC No. 31   | Event: Defender Win           |
+
+|   PUC No. 39 | Event: View health |
 |---------------|:-------------------|
-| Trigger       | The end game conditions set.                  |
-| Preconditions | The attackers are all defeated.                  |
-| Procedure     | 1. Display game statistics and player win/lose statuses. 2. Exit the match and return to main menu.                  |
-| Outcome       | The match is complete.                  |
+| Trigger       | Getting in game.  |
+| Preconditions | In a dungeon floor and not an intermediate floor.  |
+| Procedure     | 1. Display health counter to player or respective characters.               |
+| Outcome       | The players now knows how much health they possess.  |
 
-|   PUC No. 32   | Event: Minion Death           |
-|---------------|:-------------------|
-| Trigger       | Minion Health is reduced to zero by a damage source.                |
-| Preconditions | None.                  |
-| Procedure     | 1. Remove model of the minion from game world. 2. Play corresponding particles to show attacking player.                 |
-| Outcome       | The attacking player is shown when minions are dead.                  |
-
-|   PUC No. 33   | Event: Access In game Menus           |
-|---------------|:-------------------|
-| Trigger       | Menu Button Activated by player.   |
-| Preconditions | In a match.                 |
-| Procedure     | 1. The menu is brought up for the requesting player to see. 2. The game continues at normal pace without pause.                  |
-| Outcome       | This gives players access to technical functions that do not affect game mechanics.                  |
-
-|   PUC No. 34   | Event: Switch Game Phases           |
+|   PUC No. 40   | Event: Switch Game Phases           |
 |---------------|:-------------------|
 | Trigger       | Game Phase Completion, Game State Change.                  |
 | Preconditions | Current Stage/Phase Complete.                  |
 | Procedure     | 1. Determine what the next phase to load. 2. Load next scene.                  |
 | Outcome       | Progression of the match.                  |
 
-|   PUC No. 35   | Event: Search for a Match           |
+|   PUC No. 41   | Event: Search for a Match           |
 |---------------|:-------------------|
 | Trigger       | Key inputs by the player in the main menu.                  |
 | Preconditions | In the Main menu of the game.                  |
 | Procedure     | 1. Set up query for all available servers. 2. List connections for the player to join. |
 | Outcome       | Player is able to see all active games.                 |
 
-|   PUC No. 36   | Event: Start new Match           |
+|   PUC No. 42   | Event: Start new Match           |
 |---------------|:-------------------|
 | Trigger       | Selecting the correct menu items to initiate a match.                  |
 | Preconditions | In the main menus of the game.                  |
 | Procedure     | 1. Launch loading screen for player. 2. Load match pre-phase scene. 3. Wait for additional players to join.               |
 | Outcome       | A match is started.                   |
 
-|   PUC No. 37   | Event: Join a Match           |
+|   PUC No. 43   | Event: Join a Match           |
 |---------------|:-------------------|
 | Trigger       | Mouse input when selecting menu items from the main menu screen.                  |
 | Preconditions | Not in a game.                  |
 | Procedure     | 1. Launch a loading screen for the player. 2. Access server. 3. Load pre-phase scene with other players.                  |
 | Outcome       | Player filled out vacant slot in game.                  |
 
-|   PUC No. 38   | Event: Transition Between Levels           |
+|   PUC No. 44   | Event: Transition Between Levels           |
 |---------------|:-------------------|
 | Trigger       | Level completion state reached.                  |
 | Preconditions | In game, not at boss phase.                  |
 | Procedure     | 1. Save current player progress. 2. Load new scene with saved stats.                  |
 | Outcome       | Bringing players over to new levels/dungeons.                  |
 
-|   PUC No. 39   | Event: Finish a Match           |
+|   PUC No. 45   | Event: Finish a Match           |
 |---------------|:-------------------|
 | Trigger       | End Game booleans set.                  |
 | Preconditions | In a match. End game conditions met between all participating players.                  |
 | Procedure     | 1. Display game status and winners. 2. Exit match. 3. Return to main menu.                  |
 | Outcome       | Game is complete.                  |
 
-|   PUC No. 40   | Event: Exiting a Match            |
+|   PUC No. 46   | Event: Exiting a Match            |
 |---------------|:-------------------|
 | Trigger       | Mouse click while in menus.                  |
 | Preconditions | In game accessing the in game menu.                  |
 | Procedure     | 1. Disconnect player from server. 2. Return quitting player to main menu screen.                  |
 | Outcome       | Player exits game and is back on the main menu.                  |
 
-|   PUC No. 41   | Event: Exit Game            |
+|   PUC No. 47   | Event: Exit Game            |
 |---------------|:-------------------|
 | Trigger       | Menu navigation and selection.                  |
 | Preconditions | In the main menu screen.                  |
 | Procedure     | 1. Close game program.                  |
 | Outcome       | Player is not in the game system anymore.                  |
+
+|   PUC No. 48   | Event: Change Game Setting           |
+|---------------|:-------------------|
+| Trigger       | Key input.                  |
+| Preconditions | In the main menu screen.                  |
+| Procedure     | 1. Display Game options.                  |
+| Outcome       | Player is able to change game options.             |
+
+|   PUC No. 49   | Event: View Help           |
+|---------------|:-------------------|
+| Trigger       | Menu navigation and selection.                  |
+| Preconditions | In the main menu screen.                  |
+| Procedure     | 1. Display controls and additional information.                  |
+| Outcome       | Player becomes educated on the game.                  |
+
 
 
 <!-- ------------------------------------------------------------------------------------------------------------- -->
@@ -553,7 +616,7 @@ The budget constraint for the development of the game is $200 for possible purch
 |:----------------|:------------------------------------------------------------------|
 | PUC: 21          | Originator: Zihao Chen (Oct 12, 2018)                            |
 | Description     | The system must be able to display the objectives list for the attackers. |
-| Rationale       | The objective list is necessary to help re-enforce the player's goal. |
+| Rationale       | The objective list is necessary to help reinforce the player's goal. |
 | Fit Criterion   | The objectives list will always be on-screen during gameplay when in effect.  |
 | Priority        | High                                                              |
 
@@ -915,7 +978,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | PUC: 3, 4, 22       | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system shall correctly calculate damage of characters during a fight. |
 | Rationale       | Damage is an essential component of combat mechanics, and will need to be properly calculated fairly as the game progresses in order to give the player a sense of accomplishment and fairness. |
-| Fit Criterion   | The system will analyze character attributes and a combination of other factors to calculate the resulting damage using pre-determined rules set in the game. |
+| Fit Criterion   | The system will analyze character attributes and a combination of other factors to calculate the resulting damage using predetermined rules set in the game. |
 | Priority        | High                                                              |
 
 | ID: FR-55       | Type: Functional (Primary Gameplay Mode)                          |
@@ -1402,7 +1465,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 | Final Demo             | TBD April 2019 | Final demonstration of game in front of judges |
 
 ## Risks
-Due to the time constraints, the game must be created and assembled in a timely manner at the risk of producing a sub-standard product which will negatively affect course grades.
+Due to the time constraints, the game must be created and assembled in a timely manner at the risk of producing a substandard product which will negatively affect course grades.
 
 ## Costs
 Though there is no budget requirements put in place by Dr. Carette, the group is in agreement that the cost should not exceed $200 CAD. This project is being developed with Unity Personal Edition, with additional paid and free assets acquired from the Unity Asset Store.
