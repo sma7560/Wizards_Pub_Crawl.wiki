@@ -660,7 +660,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have died should not be controllable for a set amount of time. |
 | Fit Criterion   | When a hero has died, they will remain inactive and uncontrollable in the game for a set period of time. |
 | Priority        | High                                                              |
-0
+
 | ID: FR-24       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 18         | Originator: Susan Yuen (Oct 15, 2018)                             |
