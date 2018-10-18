@@ -99,10 +99,10 @@ The budget constraint for the development of the game is $200 for possible purch
 ## The Scope of the Work
 
 ### Existing Inspirations
-* **Trine**: A side scrolling puzzle game in which 3 characters must work together to progress. The elements of skill usage and character personalization for the attackers are referenced from this game.
+* **Trine**: side scrolling puzzle game in which 3 characters must work together to progress. The elements of skill usage and character personalization for the attackers are referenced from this game.
 * **Gauntlet (1985)**: One of the first dungeon crawlers where the player chooses one of 4 heroes to go through a dungeon with friends/other players. Typical elements of a dungeon crawler are referenced from this game for the attacker side of gameplay.
-* **Clash Royale**: A mobile player versus player deck building game where the cards in the player's deck determines what can be done. The use of cards and energy limitations are referenced from this game for the defender's side of gameplay.
-* **Heroes of Hammerwatch**, a rogue-lite action-adventure game in which a party of players progress through a procedurally generated dungeon. The project's dungeon structure and dungeon crawling aspect will be a reference to this game.
+* **Clash Royale**: mobile player versus player deck building game where the cards in the player's deck determines what can be done. The use of cards and energy limitations are referenced from this game for the defender's side of gameplay.
+* **Heroes of Hammerwatch**: rogue-lite action-adventure game in which a party of players progress through a procedurally generated dungeon. The project's dungeon structure and dungeon crawling aspect will be a reference to this game.
 
 ### Context of the Work
 * This game is developed for Dr. Jacques Carette and all associated teaching assistants for the capstone course SFWRENG 4GP6.
@@ -508,14 +508,6 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | There will always be 3 heroes active and present in the game at all times. |
 | Priority        | High                                                              |
 
-| ID: FR-4        | Type: Functional (Attacker - In-Game Mechanics)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 14         | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The attacker players shall be able to switch between available heroes when the number of attacker players is less than 3. |
-| Rationale       | The players gain a sense of control on the attacking party even with an incomplete number of players. |
-| Fit Criterion   | Attacker players can request the character switch anytime during the game to an available hero whom is not currently being controlled by another player. |
-| Priority        | Medium                                                            |
-
 | ID: FR-5        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 2, 20      | Originator: Zihao Chen (Oct 12, 2018)                             |
@@ -676,97 +668,97 @@ The budget constraint for the development of the game is $200 for possible purch
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The defending player will be given a set amount of currency at the beginning of the game. |
-| Rationale     | The player should be given initial resources to prepare their character for the game. |
-| Fit Criterion | A player gains currency at the start of the game.            |
+| Rationale     | The player needs resources to prepare their setup for the game, therefore an initial amount is required to allow them to access important features in their gameplay. |
+| Fit Criterion | The defending player is given currency at the start of the game. |
 | Priority      | High                                                         |
 
 | ID: FR-25      | Type: Functional (Defender - Pre-match Setup)               |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
-| Description   | The defending player will have access to his extra currency obtained while playing the game during every pre-floor phase. |
-| Rationale     | The player should be able to utilize their "prizes" for further developing their character |
-| Fit Criterion | A player gains the currency acquired during game-play during pre-floor phase. |
+| Description   | The defending player will have access to their extra currency obtained while playing the game during every pre-match setup phase. |
+| Rationale     | The player should be able to utilize their "prizes" for further development of their defenses. |
+| Fit Criterion | During the pre-match setup, a defending player is rewarded with currency they have acquired during gameplay. The defender will then be able to use this extra currency to help them achieve victory. |
 | Priority      | High                                                         |
 
 ##### Deck Mechanics
 
 | ID: FR-26      | Type: Functional (Defender - Deck Mechanics)                |
-| :------------ | :----------------------------------------------------------- |
+| :--------------| :-----------------------------------------------------------|
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
-| Description   | The player will be able able to draft a deck of 8 cards, that can be used to defend against the attackers. |
-| Rationale     | The player should be given some means to defend against the attacker with their own style of gameplay. |
-| Fit Criterion | A player drafts a deck.                                      |
+| Description   | The player will be able to draft a deck of 8 cards that can be used to defend against the attackers. |
+| Rationale     | The means of defense against attackers is a deck of cards, which needs to be made available to the defender. This is a core mechanic to the defender gameplay. |
+| Fit Criterion | The system will present options of cards to the defender, and the defender will be able to draft a deck of 8 cards by picking from the available cards. |
 | Priority      | High                                                         |
 
-| ID: FR-27      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-27     | Type: Functional (Defender - Deck Mechanics)                 |
 | :------------ | :----------------------------------------------------------- |
-| PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
-| Description   | The player will be able to buy different cards, by spending currency. |
-| Rationale     | The player should have a means of spending their currency.   |
-| Fit Criterion | The player spends half his currency to buy a card            |
+| PUC: 21       | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | The player will be able to buy different cards by spending currency. |
+| Rationale     | In order to create secondary objectives for defender gameplay and give the player a sense of progression in their strength, some means of gaining newer and stronger cards must exist. |
+| Fit Criterion | A shop will be available listing all available cards in the game, with prices attached to each card. The shop will also display which cards the defender already owns, and which ones the defender does not own. The defending player will be able to purchase cards they do not own in the shop, and if their current amount of currency is sufficient, the cost will be depleted from their balance and the card will become available to them to draft to their deck. |
 | Priority      | High                                                         |
 
 | ID: FR-28      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
-| Description   | Different cards will have different currency cost. The better it is, the more expensive. |
-| Rationale     | Different cost cards will add the strategy aspect of managing your resources. |
-| Fit Criterion | The player buys 1 expensive card, and 4 cheap cards.         |
+| Description   | Different cards will have a different currency cost. The stronger the card is, the more costly it will be. |
+| Rationale     | Varying costs in cards with varying strength will add an additional layer to the strategical aspect of defender gameplay, as the defender will need to properly manage their resources. |
+| Fit Criterion | The card shop will have predetermined prices attached to each card, depending on how strong the card is. |
 | Priority      | High                                                         |
 
 | ID: FR-29      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
-| Description   | Cards must have different ranks (1-3). Higher ranked cards will only be obtainable at higher floors. |
-| Rationale     | Better cards should not be available to the player until later, for a sense of progression. |
-| Fit Criterion | The player buys a rank 3 card at the pre-floor phase before the final map. |
+| Description   | Cards must have different tiers, ranging from 1 (weakest) to 3 (strongest). Higher tiered cards will only be purchasable through the card shop, and only at higher floors. |
+| Rationale     | In order to incite a sense of progression, higher tiered cards should not be available until later on in the game, at higher levels of the dungeon.  |
+| Fit Criterion | Cards will have a predetermined tier attached to them. Tier 1 cards will be available prior to the first level of the dungeon, Tier 2 cards will be available for purchase prior to the second level of the dungeon, and Tier 3 cards will be available for purchase prior to the final boss stage. |
 | Priority      | Medium                                                       |
 
 | ID: FR-30      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A defender's card must either be a minion, curse, or trap card. |
-| Rationale     | Cards should be divided into 3 diverse types.                |
-| Fit Criterion | A card the player picks is a curse card.                     |
+| Rationale     | Cards should be divided into 3 diverse types to simplify the gameplay. |
+| Fit Criterion | The abilities of cards will be related to one of the three categories of minion, curse, or trap, and the category of the card will correspond to their type. The system will present the cards in a stylized manner according to their type. |
 | Priority      | Medium                                                       |
 
 | ID: FR-31      | Type: Functional (Defender - Deck Mechanics)  |
 | :------------ | :--------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)      |
 | Description   | Each defender's card must have some effect.    |
-| Rationale     | Cards should have different effects.           |
-| Fit Criterion | A specific card spawns a rolling boulder trap. |
+| Rationale     | In order to give the defender a well-rounded experience, every card they use should have some visible effect so that they do not feel cheated when using a resource. |
+| Fit Criterion | Every card in the game will produce a visible or audible effect upon use and will affect the game world in some way, either through altering or adding to the game world, or changing a statistic in the game. |
 | Priority      | Medium                                         |
 
 | ID: FR-32      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 23        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A defender's minion card will spawn an enemy/enemies.        |
-| Rationale     | Minion cards should spawn enemies for the attacker to fight against. |
-| Fit Criterion | A goblin minion card will spawn a goblin enemy.              |
+| Rationale     | The purpose of a minion card is to spawn an enemy that defends to the dungeon and attacks the attackers. |
+| Fit Criterion | Upon use of a minion card, the system will spawn the corresponding entity/entities in the game world with their proper programming and AI to follow and/or attack the attackers. |
 | Priority      | High                                                         |
 
 | ID: FR-33      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
-| PUC: 24,26        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| PUC: 24,26    | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A trap card will spawn some kind of trap to hinder the attackers. |
-| Rationale     | A trap card should spawn some form of physical trap to defend against the attackers. |
-| Fit Criterion | A trap card creates a spiked pit the attackers can fall into. |
+| Rationale     | The purpose of a trap card is to spawn a trap that hinders the attackers, therefore it should act as expected. |
+| Fit Criterion | Upon use of a trap card, the system will spawn the corresponding trap in the game world with its proper programming that hinders the attackers. |
 | Priority      | High                                                         |
 
 | ID: FR-34      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 25        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | A curse will cause an on-going debilitating effect that hinders the attackers for a set duration. |
-| Rationale     | The defender should be given some means to guarantee a negative effect on the attackers. |
-| Fit Criterion | A curse card slows the movement speed of all attackers by 10%. |
+| Rationale     | The purpose of a curse card is guarantee a negative effect on the attackers, thus it should act as expected. |
+| Fit Criterion | Upon use of a curse card, the system will update the game statistics in order to reflect the effects of the curse card, and will show a visible or audible effect showing that the card's actions have taken place. |
 | Priority      | High                                                         |
 
 ##### In-Game Mechanics
 
 | ID: FR-35      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
-| PUC: 27        | Originator:                                                  |
+| PUC: 27        | Originator: Zihao Chen (Oct 12, 2018)                       |
 | Description   | The game shall display a bird's eye view of the game map for the defender. |
 | Rationale     | Knowledge of the map is an essential component of the strategical aspect of the defender's game play. |
 | Fit Criterion | The defender will see a bird eye's view of the game map during the game. |
@@ -775,9 +767,9 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-36      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 27        | Originator: Thien Trandinh (Oct 15, 2018)                    |
-| Description   | The defender should be able to move camera view around the game map. |
-| Rationale     | The defender should be allowed to check what is going on in the game map at all time. |
-| Fit Criterion | The defender moves to the top right-most of the map.         |
+| Description   | The defender must be able to move camera view around the game map. |
+| Rationale     | The defender should be allowed to check the current status of the game map at all times, as it is important information to the defender. |
+| Fit Criterion | When the defender moves their cursor to the edge of their screen, the camera will move at a constant speed towards the direction the cursor is at. When the defender moves the cursor away from the edge of the screen, the camera will stop moving. |
 | Priority      | High                                                         |
 
 | ID: FR-37     | Type: Functional (Defender - In-Game Mechanics)              |
@@ -807,36 +799,36 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-40      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 28        | Originator: Thien Trandinh (Oct 15, 2018)                    |
-| Description   | The defender will be able to see the attacking characters at all time during gameplay. |
-| Rationale     | The defender should be given knowledge of what the attacker is doing, in order to defend against them. |
-| Fit Criterion | The defender sees 3 attackers running down a hallway.        |
+| Description   | The defender must be able to see the heroes at all times during gameplay. |
+| Rationale     | The defender should be given knowledge of what the heroes are doing in order to strategize against them. |
+| Fit Criterion | The system will display the all heroes' avatars and their actions on the game map that is visible to the defender. |
 | Priority      | High                                                         |
 
+| ID: FR-41        | Type: Functional (Defender - In-Game Mechanics)                          |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 34         | Originator: Thien Trandinh (Oct 15, 2018)                             |
+| Description     | The defender must be able to move the final boss during the boss phase. |
+| Rationale       | The player should be able to move their character during the boss phase as it is a core mechanic of defender gameplay as the final boss. |
+| Fit Criterion   | Upon input of directional keys from the defender, the final boss character will move accordingly in a 2D manner corresponding to up, down, left, and right. |
+| Priority        | High                                                              |
+
+| ID: FR-42        | Type: Functional (Defender - In-Game Mechanics)                          |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 34         | Originator: Thien Trandinh (Oct 15, 2018)                             |
+| Description     | The defender must be able to attack as the final boss during the boss phase. |
+| Rationale       | The player should be able to attack with their character during the boss phase, as it is a core combat mechanic of the defender gameplay during the boss phase. |
+| Fit Criterion   | Upon input of a key from the defender corresponding to attack, the boss character will immediately perform an attack move. |
+| Priority        | High                                                              |
+
+| ID: FR-43        | Type: Functional (Defender - In-Game Mechanics)                          |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 34         | Originator: Thien Trandinh (Oct 15, 2018)                             |
+| Description     | The defender must be able to use skills as the final boss during the boss phase. |
+| Rationale       | The player should be able to cast their acquired skills as it helps give them a sense of a personalized boss character with skills suited to their play-style. |
+| Fit Criterion   | Upon input of a key from the defender corresponding to a skill, the boss character will immediately perform the corresponding skill. |
+| Priority        | High                                                              |
+
 #### Primary Gameplay Mode
-
-| ID: FR-41        | Type: Functional (Primary Gameplay Mode)                          |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 34         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | The defender will be able to move the final boss during the boss phase. |
-| Rationale       | The player should be able to move their character during the boss phase. |
-| Fit Criterion   | The defender moves up on the map as the final boss. |
-| Priority        | High                                                              |
-
-| ID: FR-42        | Type: Functional (Primary Gameplay Mode)                          |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 34         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | The defender will be able to attack as the final boss during the boss phase. |
-| Rationale       | The player should be able to attack with their character during the boss phase. |
-| Fit Criterion   | The defender attacks the attacker. |
-| Priority        | High                                                              |
-
-| ID: FR-43        | Type: Functional (Primary Gameplay Mode)                          |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 34         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | The defender will be able to use skills as the final boss. |
-| Rationale       | The player should be able to cast different skills to suit their playstyle. |
-| Fit Criterion   | The defender casts earthquake as the final boss. |
-| Priority        | High                                                              |
 
 | ID: FR-44        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
@@ -1045,7 +1037,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                     |
 | Description   | The game model should adopt a realistic high-fantasy world.                                   |
 | Rationale     | The game should appear to be high fantasy, but still look like it could realistically exist.  |
-| Fit Criterion | Users relate the graphics to the "Lord of the Rings" game.                                    |
+| Fit Criterion | The assets used will resemble a realistic high-fantasy world, and will be put together in a way which conveys this style. |
 | Priority      | Medium                                                                                        |
 
 ### Style Requirements
@@ -1257,7 +1249,6 @@ The game does not have any robustness or fault tolerance requirements.
 ## Operational and Environmental Requirements
 
 ### Release Requirements
-<!-- Ex. Hardware, audio levels, lighting levels, etc. -->
 
 | ID: NFR-23    | Type: Non-Functional (Operational - Release)                                      |
 |:--------------|:----------------------------------------------------------------------------------|
@@ -1399,8 +1390,9 @@ No training is required because common computer hardware is being used.
 
 ## Waiting Room
 Due to the time constraints, the following features are placed in the waiting room:
-* Dynamic/random map generation for replayability.
-* Single player support.
+* Dynamic/random map generation for replayability
+* Single player support
+* 1 defender vs. 1-3 attackers support
 
 ## Ideas for Solutions
 There are no ideas for solutions offered at this time.
