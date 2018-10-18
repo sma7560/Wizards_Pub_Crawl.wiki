@@ -662,44 +662,38 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-23       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 15     | Originator: Zihao Chen (Oct 18, 2018)                             |
-| Description     | The attackers will lose HP when injured by an obstacle.         |
-| Rationale       | This function is the enforcement of game rules. |
-| Fit Criterion   | The enforcement of game rules give the players full game experience.|
-| Priority        | High                                                            |
+| PUC: 15         | Originator: Zihao Chen (Oct 18, 2018)                             |
+| Description     | The heroes will lose HP when injured by an obstacle.              |
+| Rationale       | This function is the enforcement of game rules and a core mechanic of the game. |
+| Fit Criterion   | When a malicious obstacle affects a hero, the hero will lose a predetermined amount of HP associated with the damage that the obstacles does. |
+| Priority        | High                                                              |
 
 | ID: FR-24       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 17     | Originator: Zihao Chen (Oct 18, 2018)                              |
-| Description     | The attackers will spawn with full HP of 100 health points.         |
-| Rationale       | This function is the enforcement of game rules. |
-| Fit Criterion   | The enforcement of game rules give the players full game experience. |
-| Priority        | High                                                           |
+| PUC: 17         | Originator: Zihao Chen (Oct 18, 2018)                             |
+| Description     | The attackers will spawn with full HP of 100 health points.       |
+| Rationale       | This function is the enforcement of game rules and a core mechanic of the game's combat system. |
+| Fit Criterion   | When the system spawns the heroes, it will spawn them with full 100 HP. |
+| Priority        | High                                                              |
 
 | ID: FR-25       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 17     | Originator: Zihao Chen (Oct 18, 2018)                              |
-| Description     | Health can be recovered through the use of items or automatically regenerated overtime at a constant rate.        |
-| Rationale       | This function is the enforcement of game rules. |
-| Fit Criterion   | The enforcement of game rules give the players full game experience. |
-| Priority        | High                                                           |
+| Description     | Health can be recovered through the use of items or automatically regenerated overtime at a constant rate. |
+| Rationale       | This function is the enforcement of game rules and is a core mechanic of the combat system. |
+| Fit Criterion   | Upon use of an item that regenerates health, the hero will gain the amount of health associated with the item, with a cap of 100 HP for the hero. The system will also recover HP of the heroes at a constant rate. |
+| Priority        | High                                                              |
 
                                                           |
 #### Defender Mechanics
 | ID: FR-26       | Type: Functional (Defender - Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 30     | Originator: Zihao Chen (Oct 18, 2018)                              |
-| Description     | Defender at Phase 3 will lose health from the attacker's hits.       |
-| Rationale       | This function is the enforcement of game rules. |
-| Fit Criterion   | So the defender can be defeated in order to complete the player's experience. |
+| Description     | The defender boss will lose health from the heroes' attacks during the final boss phase. |
+| Rationale       | This function is an enforcement of game rules and a core mechanic of the combat system. |
+| Fit Criterion   | Upon heroes' hits on the defender boss, the defender will lose HP relative to the damage done by the heroes' attacks. |
 | Priority        | High                                                           |
-| ID: FR-23       | Type: Functional (Attacker - In-Game Mechanics)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 15    | Originator: Zihao Chen (Oct 18, 2018)                             |
-| Description     | The attackers will lose HP when injured by an obstacle.         |
-| Rationale       | This function is the enforcement of game rules. |
-| Fit Criterion   | The enforcement of game rules give the players full game experience.|
-| Priority        | High                                                            |
+
 ##### Pre-match Setup
 
 | ID: FR-23      | Type: Functional (Defender - Pre-match Setup)               |
@@ -751,6 +745,13 @@ The budget constraint for the development of the game is $200 for possible purch
 | Rationale     | In order to incite a sense of progression, higher tiered cards should not be available until later on in the game, at higher levels of the dungeon.  |
 | Fit Criterion | Cards will have a predetermined tier attached to them. Tier 1 cards will be available prior to the first level of the dungeon, Tier 2 cards will be available for purchase prior to the second level of the dungeon, and Tier 3 cards will be available for purchase prior to the final boss stage. |
 | Priority      | Medium                                                       |
+
+| ID: FR-29      | Type: Functional (Defender - Deck Mechanics)                |
+| :--------------|:----------------------------------------------------------- |
+| PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Description   | A defender's card must either be a minion, curse, or trap card. |
+| Rationale     | Cards should be divided into 3 diverse types to simplify the gameplay. |
+| Fit Criterion | The abilities of cards will be related to one of the three categories of minion, curse, or trap, and the category of the card will correspond to their type. The system will present the cards in a stylized manner according to their type. |
 
 | ID: FR-29      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
@@ -1052,11 +1053,9 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-M8       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 33, 41     | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Description     | The system must allow the players to join match via LAN network when the players select the "Join match" Button.|
-| Rationale       | The system should allow users to Join a match when desired. It gives the players complete game experiecne.  |
-    
-Edit mode:  
-| Fit Criterion   | When players select the "Quit" option from the menu, the game will safely exit. |
+| Description     | The system must allow the players to join the match via LAN network when the players select the "Join match" Button. |
+| Rationale       | The system should allow users to join a match when desired. This is necessary to allow players to connect to each other to play the game.  |
+| Fit Criterion   | When players select the "Join Match" option the system will allow them to connect to an existing match with those they are connected to through LAN. |
 | Priority        | High                                                              |
 
 | ID: FR-M9       | Type: Functional (Menu)                                           |
