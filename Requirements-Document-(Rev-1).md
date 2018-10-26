@@ -1,3 +1,5 @@
+**! NOTE: THIS IS FOR FUTURE MILESTONE AND IS CURRENTLY BEING SIMULTANEOUSLY UPDATED WHILE WE WORK ON GAME IMPLEMENTATION. DO NOT MARK (yet). !**
+
 **Prepared by:** Natural 1 Games
 
 **Team Members:** 1) Ethan Chan, 2) Simon Ma, 3) Susan Yuen, 4) Thien Trandinh, 5) Zihao Chen
