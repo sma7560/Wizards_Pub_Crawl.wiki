@@ -1,5 +1,3 @@
-**! NOTE: THIS IS FOR FUTURE MILESTONE AND IS CURRENTLY BEING SIMULTANEOUSLY UPDATED WHILE WE WORK ON GAME IMPLEMENTATION. !**
-
 **Prepared by:** Natural 1 Games
 
 **Team Members:** 1) Ethan Chan, 2) Simon Ma, 3) Susan Yuen, 4) Thien Trandinh, 5) Zihao Chen
@@ -1165,27 +1163,43 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-5     | Type: Non-Functional (Requisite Assets - Audio) |
 |:--------------|:------------------------------------------------|
-| PUC: N/A      | Originator: Thien Trandinh (Oct 15, 2018)                                  |
-| Description   | The game will have at least 4 different soundtracks.                                               |
-| Rationale     | There must be at least a soundtrack for a menu, pre-floor phase, floor phase, and boss phase.                                               |
-| Fit Criterion | A menu theme plays on the menu screen.                                               |
-| Priority      | Low                                               |
+| PUC: N/A      | Originator: Thien Trandinh (Oct 15, 2018)       |
+| Description   | The game will have at least 4 different soundtracks. |
+| Rationale     | There must be at minimum a soundtrack for the menu, pre-phase, dungeon phase, and boss phase. |
+| Fit Criterion | A menu theme plays on the menu screen.          |
+| Priority      | Low                                             |
+
+| ID: NFR-6     | Type: Non-Functional (Requisite Assets - Audio) |
+|:--------------|:------------------------------------------------|
+| PUC: N/A      | Originator: Susan Yuen (Nov 5, 2018)            |
+| Description   | The game's soundtrack will be grandiose and epic. |
+| Rationale     | The soundtrack should incite a sense of adventure to the player, which plays a critical role in the overall player experience that the game is aiming for. |
+| Fit Criterion | Select pieces from the "Ultimate Game Music Collection" on the Unity Asset Store which sound grandiose and epic will play when the user plays the game. |
+| Priority      | Medium                                          |
+
+| ID: NFR-7     | Type: Non-Functional (Requisite Assets - Audio) |
+|:--------------|:------------------------------------------------|
+| PUC: N/A      | Originator: Susan Yuen (Nov 5, 2018)            |
+| Description   | The game shall have sound effects upon player input and actions. |
+| Rationale     | In order to provide feedback to the player on their actions, sound effects shall play. The sound effects should relate to the action performed, and be consistent throughout the game in order to provide proper feedback to the user. |
+| Fit Criterion | Select pieces from the "Universal Sound FX" on the Unity Asset Store will play corresponding to the action the player has performed. |
+| Priority      | Medium                                          |
 
 #### Visual (Models, Sprites, Menu icons, etc.)
 
-| ID: NFR-6     | Type: Non-Functional (Requisite Assets - Visual) |
+| ID: NFR-8     | Type: Non-Functional (Requisite Assets - Visual) |
 |:--------------|:-------------------------------------------------|
-| PUC: N/A      | Originator: Ethan Chan (Oct 15, 2018)                                    |
-| Description   | The game will follow a very stylized and simplistic approach to graphics. Settling for low polygon 3D assets used in a 2D game way.                                                |
-| Rationale     | To improve the graphical longevity of the game as well as access for the target audience regardless of their own computer set up.                                                |
-| Fit Criterion | The game is able to run on many computers, each varying in graphics processing ability.                                                |
+| PUC: N/A      | Originators: Susan Yuen, Ethan Chan (Nov 5, 2018) |
+| Description   | The game will follow a very stylized and simplistic approach to graphics, settling for low polygon 3D assets used in a 2D way. |
+| Rationale     | The game is aiming for a more casual feel. Incorporating low polygon graphics will help achieve this goal by giving the game a simplistic feel. The secondary reason is for performance optimization, as low polygon graphics should render without much graphical latency on lower-end PCs. All character models, enemy models, in-game props, and dungeon environmental pieces should follow this low polygon style to keep the graphics consistent between assets. |
+| Fit Criterion | The game is able to run on many computers, each varying in graphics processing ability. The rendered graphics of the game will consist of models from the "POLYGON Dungeons Pack" on the Unity Asset Store, used for the hero models, enemy models, in-game props, and some dungeon environmental decorative pieces. |
 | Priority      | Medium                                                |
 
 ## Usability and Humanity Requirements
 
 ### Ease of Use Requirements
 
-| ID: NFR-7     | Type: Non-Functional (Usability and Humanity - Ease of Use)                                       |
+| ID: NFR-9     | Type: Non-Functional (Usability and Humanity - Ease of Use)                                       |
 |:--------------|:--------------------------------------------------------------------------------------------------|
 | PUC: 1, 11, 13, 25, 39| Originator: Thien Trandinh (Oct 12, 2018)                                                         |
 | Description   | The in-game UI should be quick and easy to use.                                                   |
@@ -1195,7 +1209,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ### Personalization Requirements
 
-| ID: NFR-8     | Type: Non-Functional (Usability and Humanity - Personalization)                                   |
+| ID: NFR-10    | Type: Non-Functional (Usability and Humanity - Personalization)                                   |
 |:--------------|:--------------------------------------------------------------------------------------------------|
 | PUC: 12, 14    | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
 | Description   | Attackers will be able to customize their character to suit their style of play.               |
@@ -1203,7 +1217,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | Attacking characters will be able to choose different skills before the game starts, as well as customize it further as the game progresses. |
 | Priority      | High                                                                                              |
 
-| ID: NFR-9     | Type: Non-Functional (Usability and Humanity - Personalization)                                   |
+| ID: NFR-11    | Type: Non-Functional (Usability and Humanity - Personalization)                                   |
 |:--------------|:--------------------------------------------------------------------------------------------------|
 | PUC: 24, 26  | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
 | Description   | The defender will be able to customize their character to suit their play-style.                  |
@@ -1211,7 +1225,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The defending player will be able to draft a deck that will change how the defender plays.        |
 | Priority      | High                                                                                              |
 
-| ID: NFR-10    | Type: Non-Functional (Usability and Humanity - Personalization)            |
+| ID: NFR-12    | Type: Non-Functional (Usability and Humanity - Personalization)            |
 |:--------------|:---------------------------------------------------------------------------|
 | PUC: 48       | Originator: Thien Trandinh (Oct 12, 2018)                                  |
 | Description   | The player will be able to change video and audio settings.                |
@@ -1219,7 +1233,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The menu settings will allow players to change video and audio settings.   |
 | Priority      | Medium                                                                     |
 
-| ID: NFR-11    | Type: Non-Functional (Usability and Humanity - Personalization)                             |
+| ID: NFR-13    | Type: Non-Functional (Usability and Humanity - Personalization)                             |
 |:--------------|:--------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                   |
 | Description   | The system will be able to change video and audio settings.                                 |
@@ -1229,7 +1243,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ### Learning Requirements
 
-| ID: NFR-12    | Type: Non-Functional (Usability and Humanity - Learning)                                         |
+| ID: NFR-14    | Type: Non-Functional (Usability and Humanity - Learning)                                         |
 |:--------------|:-------------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                        |
 | Description   | The game should be attractive to competitive gamers.                                             |
@@ -1239,7 +1253,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ### Understandability and Politeness Requirements
 
-| ID: NFR-13    | Type: Non-Functional (Usability and Humanity - Understandability and Politeness)                 |
+| ID: NFR-15    | Type: Non-Functional (Usability and Humanity - Understandability and Politeness)                 |
 |:--------------|:-------------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                        |
 | Description   | The game and all its mechanics will be understandable through natural intuition or in-game tutorials/hints. |
@@ -1248,7 +1262,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Priority      | High                                                                                             |
 
 ### Accessibility Requirements
-| ID: NFR-14    | Type: Non-Functional (Usability and Humanity - Accessibility)                                   |
+| ID: NFR-16    | Type: Non-Functional (Usability and Humanity - Accessibility)                                   |
 |:--------------|:------------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                       |
 | Description   | The game will be accessible through any PC running supported platforms.                         |
@@ -1260,7 +1274,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ### Speed and Latency Requirements
 
-| ID: NFR-15    | Type: Non-Functional (Performance - Speed and Latency)                                                 |
+| ID: NFR-17    | Type: Non-Functional (Performance - Speed and Latency)                                                 |
 |:--------------|:-------------------------------------------------------------------------------------------------------|
 | PUC: N/A       | Originator: Thien Trandinh (Oct 12, 2018)                                                              |
 | Description   | The game will update in real-time corresponding to the actions of all players.                         |
@@ -1268,7 +1282,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | All players will see the same current state of the game, although not necessarily the same view of it. |
 | Priority      | Very High                                                                                              |
 
-| ID: NFR-16    | Type: Non-Functional (Performance - Speed and Latency)                                            |
+| ID: NFR-18    | Type: Non-Functional (Performance - Speed and Latency)                                            |
 |:--------------|:--------------------------------------------------------------------------------------------------|
 | PUC: N/A       | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
 | Description   | Actions performed by players must execute within the game world in real-time instantly.           |
@@ -1276,7 +1290,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | Actions of characters in-game is based directly on the player's input.                            |
 | Priority      | Very High                                                                                         |
 
-| ID: NFR-17    | Type: Non-Functional (Performance - Speed and Latency)                             |
+| ID: NFR-19    | Type: Non-Functional (Performance - Speed and Latency)                             |
 |:--------------|:-----------------------------------------------------------------------------------|
 | PUC: N/A       | Originator: Thien Trandinh (Oct 12, 2018)                                          |
 | Description   | The current view of each player should be rendered within a quarter of a second.   |
@@ -1284,7 +1298,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | When a player's view is changed, the new view is immediately available.            |
 | Priority      | Very High                                                                          |
 
-| ID: NFR-18    | Type: Non-Functional (Performance - Speed and Latency)                                   |
+| ID: NFR-20    | Type: Non-Functional (Performance - Speed and Latency)                                   |
 |:--------------|:-----------------------------------------------------------------------------------------|
 | PUC: N/A       | Originator: Thien Trandinh (Oct 12, 2018)                                                |
 | Description   | Defeated enemies and consumed resources on the map will be removed after 10 seconds.     |
@@ -1294,7 +1308,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ### Precision or Accuracy Requirements
 
-| ID: NFR-19    | Type: Non-Functional (Performance - Precision or Accuracy)                               |
+| ID: NFR-21    | Type: Non-Functional (Performance - Precision or Accuracy)                               |
 |:--------------|:-----------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                |
 | Description   | Inputs performed by the user that correspond to an in-game action should accurately and consistently be translated to some in-game action. |
@@ -1312,7 +1326,7 @@ The game does not have any robustness or fault tolerance requirements.
 
 ### Capacity Requirements
 
-| ID: NFR-20    | Type: Non-Functional (Performance - Capacity)                                                       |
+| ID: NFR-22    | Type: Non-Functional (Performance - Capacity)                                                       |
 |:--------------|:----------------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                           |
 | Description   | The system should be able to handle 3 attacker characters, the current floor, and a total number of 30 enemies and traps. |
@@ -1322,7 +1336,7 @@ The game does not have any robustness or fault tolerance requirements.
 
 ### Scalability and Extensibility Requirements
 
-| ID: NFR-21    | Type: Non-Functional (Performance - Scalability and Extensibility)                        |
+| ID: NFR-23    | Type: Non-Functional (Performance - Scalability and Extensibility)                        |
 |:--------------|:------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                 |
 | Description   | The game should logically allow for upgrades and new features in the future.              |
@@ -1332,7 +1346,7 @@ The game does not have any robustness or fault tolerance requirements.
 
 ### Longevity Requirements
 
-| ID: NFR-22    | Type: Non-Functional (Performance - Longevity)                                    |
+| ID: NFR-24    | Type: Non-Functional (Performance - Longevity)                                    |
 |:--------------|:----------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                         |
 | Description   | A match of the game must have a play-time of at least fifteen minutes.            |
@@ -1344,7 +1358,7 @@ The game does not have any robustness or fault tolerance requirements.
 
 ### Release Requirements
 
-| ID: NFR-23    | Type: Non-Functional (Operational - Release)                                      |
+| ID: NFR-25    | Type: Non-Functional (Operational - Release)                                      |
 |:--------------|:----------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                         |
 | Description   | The game will run on Windows 7 and up, or Linux desktops with a graphic card of GTX 550 (or equivalent) or higher. |
@@ -1352,7 +1366,7 @@ The game does not have any robustness or fault tolerance requirements.
 | Fit Criterion | A person boots this game on a windows 8 desktop with a GTX 550 graphics card.                                                                                 |
 | Priority      | High                                                                              |
 
-| ID: NFR-24    | Type: Non-Functional (Operational - Release)                                         |
+| ID: NFR-26    | Type: Non-Functional (Operational - Release)                                         |
 |:--------------|:-------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                            |
 | Description   | The user must have a monitor supporting 1280*720 minimum resolution.                 |
@@ -1360,7 +1374,7 @@ The game does not have any robustness or fault tolerance requirements.
 | Fit Criterion | A person with a 1280*720 resolution will be able to easily launch and play the game. |
 | Priority      | High                                                                                 |
 
-| ID: NFR-25    | Type: Non-Functional (Operational - Release)                                      |
+| ID: NFR-27    | Type: Non-Functional (Operational - Release)                                      |
 |:--------------|:----------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                         |
 | Description   | The user must have some form of audio device for the full experience.             |
@@ -1369,7 +1383,7 @@ The game does not have any robustness or fault tolerance requirements.
 | Priority      | Medium                                                                            |
 
 ### Expected Physical Environment
-| ID: NFR-26    | Type: Non-Functional (Environmental - Physical Environment)                                   |
+| ID: NFR-28    | Type: Non-Functional (Environmental - Physical Environment)                                   |
 |:--------------|:----------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                     |
 | Description   | The user will be sitting at a computer in an indoor environment.                              |
@@ -1393,7 +1407,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 
 ## Security Requirements
 
-| ID: NFR-27    | Type: Non-Functional (Security)                                                   |
+| ID: NFR-29    | Type: Non-Functional (Security)                                                   |
 |:--------------|:----------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                         |
 | Description   | The game will not allow players to modify any in-game data, attributes, or properties that are not intended to be tampered with. |
@@ -1403,7 +1417,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 
 ## Cultural Requirements
 
-| ID: NFR-28    | Type: Non-Functional (Cultural)                                                   |
+| ID: NFR-30    | Type: Non-Functional (Cultural)                                                   |
 |:--------------|:----------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                         |
 | Description   | The product will not purposefully be offensive to any religious or ethnic group.  |
@@ -1415,7 +1429,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 
 ### Compliance Requirements
 
-| ID: NFR-29    | Type: Non-Functional (Legal - Compliance)                   |
+| ID: NFR-31    | Type: Non-Functional (Legal - Compliance)                   |
 |:--------------|:------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                   |
 | Description   | The game will follow all terms and conditions set by Unity. |
@@ -1423,7 +1437,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 | Fit Criterion | Unity terms and conditions will be followed.                |
 | Priority      | Very High                                                   |
 
-| ID: NFR-30    | Type: Non-Functional (Legal - Compliance)            |
+| ID: NFR-32    | Type: Non-Functional (Legal - Compliance)            |
 |:--------------|:-----------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)            |
 | Description   | The game will follow all terms and conditions set out by the course and McMaster University's academic integrity regulations. |
@@ -1431,7 +1445,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 | Fit Criterion | The rules and regulations will be followed.          |
 | Priority      | Very High                                            |
 
-| ID: NFR-31    | Type: Non-Functional (Legal - Compliance)                                       |
+| ID: NFR-33    | Type: Non-Functional (Legal - Compliance)                                       |
 |:--------------|:--------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                       |
 | Description   | The game will follow all terms and conditions of the Creative Commons License.  |
@@ -1441,7 +1455,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 
 ### Standards Requirements
 
-| ID: NFR-32    | Type: Non-Functional (Legal - Standards)                           |
+| ID: NFR-34    | Type: Non-Functional (Legal - Standards)                           |
 |:--------------|:-------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                          |
 | Description   | The game will follow standards set by Professor Carette.           |
