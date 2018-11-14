@@ -45,4 +45,14 @@ TODO
 
 ## System Test Description
 
-TODO
+### Menu
+
+| ID: M1      | Test Type: System Test (Menu)                                                              |
+|:------------|:-------------------------------------------------------------------------------------------|
+| Requirement | FR-M1 (Functional Test)                                                                    |
+| Description | Checks that the main menu is the only active menu upon initial launch of the "Menu" scene. |
+
+| ID: M2      | Test Type: System Test (Menu)                                                              |
+|:------------|:-------------------------------------------------------------------------------------------|
+| Requirement | FR-M1 (Functional Test)                                                                    |
+| Description | Checks that all buttons (Start Game, How to Play, Settings, Quit) are present and active.  |
