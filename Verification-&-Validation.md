@@ -20,17 +20,20 @@ Unity's test tools are used to develop and run the automated tests, which also u
 The tests in place are all automated, and are meant to be run during and after the development of the game in order to verify and validate the game's behaviour. The automation of the tests allow the developers to focus more on developing rather than manually running a test case after every change, ultimately improving efficiency and productivity. In addition, the tests also provide guidance on how the game should behave and what the developer must further implement to fulfill the test requirements. As such, these tests are written based off of both the functional and non-functional requirements listed in the [Requirements Document](https://github.com/lawlbit/GameNamePlaceHolder/wiki/Requirements-Document-(Rev-1)) to ensure that all desired game behaviour is accounted and tested for. Additionally, these tests are further broken down into unit tests and system tests.
 
 #### Unit Test Methodology
-The unit tests are written to isolate and test each function in the code, and are done so using basic NUnit tests. Therefore, unit tests are run through Edit Mode in Unity's built-in Test Runner, as these tests do not require an instance of the game to run.
+The unit tests are written to isolate and test each function in the code, and are done so using basic NUnit tests. Therefore, unit tests are run through "Edit Mode" in Unity's built-in Test Runner, as these tests do not require an instance of the game to run.
 
 #### System Test Methodology
-The system tests are written to test user scenarios, as well as to test functionality that may require a running instance of the game. These tests can span multiple modules of code, even if they are testing a single interaction. These tests are run through the Play Mode in Unity's built-in Test Runner, as they require an instance of the game to be launched.
+The system tests are written to test user scenarios, as well as to test functionality that may require a running instance of the game. These tests can span multiple modules of code, even if they are testing a single interaction. These tests are run through "Play Mode" in Unity's built-in Test Runner, as they require an instance of the game to be launched.
 
 ### How to Run the Tests
 1. Download the project from the [GitHub repository](https://github.com/lawlbit/GameNamePlaceHolder).
 2. Open the project with Unity, preferably with ver. 2018.2.10f1.
-3. Open the Test Runner window from Window > General > Test Runner.
-4. Select Edit Mode from the Test Runner and select "Run All" to run all the unit tests.
-5. Select Play Mode from the Test Runner and select "Run All" to run all the system tests.
+3. Open the Test Runner window from "Window > General > Test Runner".
+4. Select "Edit Mode" from the Test Runner and select "Run All" to run all the unit tests.
+5. Select "Play Mode" from the Test Runner and select "Run All" to run all the system tests.
+
+### Test Location
+Automated test scripts are located under "Assets > Tests". The tests are further broken into two folders, where unit tests are located in the "EditModeTests" folder and system tests are located in the "PlayModeTests" folder.
 
 <!------------------------------ 2. Unit Tests ------------------------------->
 
