@@ -47,12 +47,62 @@ TODO
 
 ### Menu
 
-| ID: M1      | Test Type: System Test (Menu)                                                              |
+| ID: M1      | Test Type: System Test (Main Menu)                                                         |
 |:------------|:-------------------------------------------------------------------------------------------|
 | Requirement | FR-M1 (Functional Test)                                                                    |
 | Description | Checks that the main menu is the only active menu upon initial launch of the "Menu" scene. |
 
-| ID: M2      | Test Type: System Test (Menu)                                                              |
+| ID: M2      | Test Type: System Test (Main Menu)                                                         |
 |:------------|:-------------------------------------------------------------------------------------------|
 | Requirement | FR-M1 (Functional Test)                                                                    |
-| Description | Checks that all buttons (Start Game, How to Play, Settings, Quit) are present and active.  |
+| Description | Checks that all buttons (Start Game, How to Play, Settings, Quit) are present and active on the main menu.  |
+
+| ID: M3      | Test Type: System Test (Main Menu)                                                                 |
+|:------------|:---------------------------------------------------------------------------------------------------|
+| Requirement | FR-M1 (Functional Test)                                                                            |
+| Description | Checks functionality of the Start Game button, and that it brings the user to the Start Game Menu. |
+
+| ID: M4      | Test Type: System Test (Main Menu)                                                                   |
+|:------------|:-----------------------------------------------------------------------------------------------------|
+| Requirement | FR-M8 (Functional Test)                                                                              |
+| Description | Checks functionality of the How to Play button, and that it brings the user to the How to Play Menu. |
+
+| ID: M5      | Test Type: System Test (Main Menu)                                                             |
+|:------------|:-----------------------------------------------------------------------------------------------|
+| Requirement | FR-M5 (Functional Test)                                                                        |
+| Description | Checks functionality of the Settings button, and that it brings the user to the Settings Menu. |
+
+| ID: M6      | Test Type: System Test (Main Menu)                                    |
+|:------------|:----------------------------------------------------------------------|
+| Requirement | FR-M9 (Functional Test)                                               |
+| Description | Checks functionality of the Quit button.                              |
+
+| ID: M7      | Test Type: System Test (Start Game Menu)                                                       |
+|:------------|:-----------------------------------------------------------------------------------------------|
+| Requirement | FR-M2 (Functional Test)                                                                        |
+| Description | Checks that all buttons (New Match, Join Match) are present and active on the Start Game Menu. |
+
+| ID: M8      | Test Type: System Test (Start Game Menu)                                                       |
+|:------------|:-----------------------------------------------------------------------------------------------|
+| Requirement | FR-M2 (Functional Test)                                                                        |
+| Description | Checks functionality of the Back button on the Start Game Menu, and that it brings the user back to the main menu. |
+
+| ID: M9      | Test Type: System Test (Start Game Menu)                                                          |
+|:------------|:--------------------------------------------------------------------------------------------------|
+| Requirement | FR-M3 (Functional Test)                                                                           |
+| Description | Checks functionality of the New Match button, and that it transitions the user to the next scene (pre-phase scene). |
+
+| ID: M10     | Test Type: System Test (New Match Menu)                                                        |
+|:------------|:-----------------------------------------------------------------------------------------------|
+| Requirement | FR-M2 (Functional Test)                                                                        |
+| Description | Checks functionality of the Back button on the New Match Menu, and that it brings the user back to the Start Game menu. |
+
+| ID: M11     | Test Type: System Test (Start Game Menu)                                                       |
+|:------------|:-----------------------------------------------------------------------------------------------|
+| Requirement | FR-M4 (Functional Test)                                                                        |
+| Description | Checks functionality of the Join Match button, and that it transitions the user to the next scene (prephase scene). |
+
+| ID: M12     | Test Type: System Test (Join Match Menu)                                                       |
+|:------------|:-----------------------------------------------------------------------------------------------|
+| Requirement | FR-M2 (Functional Test)                                                                        |
+| Description | Checks functionality of the Back button on the Join Match Menu, and that it brings the user back to the Start Game menu. |
