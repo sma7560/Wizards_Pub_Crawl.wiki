@@ -20,10 +20,10 @@ Unity's test tools are used to develop and run the automated tests, which also u
 The tests in place are all automated, and are meant to be run during and after the development of the game in order to verify and validate the game's behaviour. The automation of the tests allow the developers to focus more on developing rather than manually running a test case after every change, ultimately improving efficiency and productivity. In addition, the tests also provide guidance on how the game should behave and what the developer must further implement to fulfill the test requirements. As such, these tests are written based off of both the functional and non-functional requirements listed in the [Requirements Document](https://github.com/lawlbit/GameNamePlaceHolder/wiki/Requirements-Document-(Rev-1)) to ensure that all desired game behaviour is accounted and tested for. Additionally, these tests are further broken down into unit tests and system tests.
 
 #### Unit Test Methodology
-The unit tests are written to isolate and test each function in the code, and are done so using basic NUnit tests. Therefore, unit tests are run through "Edit Mode" in Unity's built-in Test Runner, as these tests do not require an instance of the game to run.
+The unit tests are written to isolate and test each function in the code, and are done so using basic NUnit tests. Therefore, unit tests are run through "Edit Mode" in Unity's built-in Test Runner, as these tests do not require an instance of the game to run. These tests aim to test the actual code of the game written by the project members.
 
 #### System Test Methodology
-The system tests are written to test user scenarios, as well as to test functionality that may require a running instance of the game. These tests can span multiple modules of code, even if they are testing a single interaction. These tests are run through "Play Mode" in Unity's built-in Test Runner, as they require an instance of the game to be launched.
+The system tests are written to test user scenarios, as well as to test functionality that may require a running instance of the game. These tests can span multiple modules of code, even if they are testing a single interaction, and can include both code written by project members as well as Unity's functionality. These tests are run through "Play Mode" in Unity's built-in Test Runner, as they require an instance of the game to be launched.
 
 ### How to Run the Tests
 1. Download the project from the [GitHub repository](https://github.com/lawlbit/GameNamePlaceHolder).
@@ -47,62 +47,104 @@ TODO
 
 ### Menu
 
-| ID: M1      | Test Type: System Test (Main Menu)                                                         |
+| ID: T-M1    | Test Type: System Test (Main Menu)                                                         |
 |:------------|:-------------------------------------------------------------------------------------------|
+| Test Name   | MainMenu_IsActive                                                                          |
 | Requirement | FR-M1 (Functional Test)                                                                    |
 | Description | Checks that the main menu is the only active menu upon initial launch of the "Menu" scene. |
 
-| ID: M2      | Test Type: System Test (Main Menu)                                                         |
+| ID: T-M2    | Test Type: System Test (Main Menu)                                                         |
 |:------------|:-------------------------------------------------------------------------------------------|
+| Test Name   | ButtonsAreActive                                                                           |
 | Requirement | FR-M1 (Functional Test)                                                                    |
 | Description | Checks that all buttons (Start Game, How to Play, Settings, Quit) are present and active on the main menu.  |
 
-| ID: M3      | Test Type: System Test (Main Menu)                                                                 |
+| ID: T-M3    | Test Type: System Test (Main Menu)                                                                 |
 |:------------|:---------------------------------------------------------------------------------------------------|
+| Test Name   | StartGameButtonWorks                                                                               |
 | Requirement | FR-M1 (Functional Test)                                                                            |
 | Description | Checks functionality of the Start Game button, and that it brings the user to the Start Game Menu. |
 
-| ID: M4      | Test Type: System Test (Main Menu)                                                                   |
+| ID: T-M4    | Test Type: System Test (Main Menu)                                                                   |
 |:------------|:-----------------------------------------------------------------------------------------------------|
+| Test Name   | HowToPlayButtonWorks                                                                                 |
 | Requirement | FR-M8 (Functional Test)                                                                              |
 | Description | Checks functionality of the How to Play button, and that it brings the user to the How to Play Menu. |
 
-| ID: M5      | Test Type: System Test (Main Menu)                                                             |
+| ID: T-M5    | Test Type: System Test (Main Menu)                                                             |
 |:------------|:-----------------------------------------------------------------------------------------------|
+| Test Name   | SettingsButtonWorks                                                                            |
 | Requirement | FR-M5 (Functional Test)                                                                        |
 | Description | Checks functionality of the Settings button, and that it brings the user to the Settings Menu. |
 
-| ID: M6      | Test Type: System Test (Main Menu)                                    |
+| ID: T-M6    | Test Type: System Test (Main Menu)                                    |
 |:------------|:----------------------------------------------------------------------|
+| Test Name   | QuitButtonWorks                                                       |
 | Requirement | FR-M9 (Functional Test)                                               |
-| Description | Checks functionality of the Quit button.                              |
+| Description | Checks functionality of the Quit button by checking if the Quit button is clickable. Note that we cannot check the condition of whether the game has actually closed or not, because Unity's Application.Quit() function only works on builds of the game. Since automated testing is done in play mode, the Application.Quit() function does nothing and we cannot check if the game has actually quit. Ideally, we would want to automate this, but in this case, it is not possible due to automated tests running in play mode. |
 
-| ID: M7      | Test Type: System Test (Start Game Menu)                                                       |
-|:------------|:-----------------------------------------------------------------------------------------------|
-| Requirement | FR-M2 (Functional Test)                                                                        |
-| Description | Checks that all buttons (New Match, Join Match) are present and active on the Start Game Menu. |
+| ID: T-M7    | Test Type: System Test (Start Game Menu)                                                             |
+|:------------|:-----------------------------------------------------------------------------------------------------|
+| Test Name   | ButtonsAreActive                                                                                     |
+| Requirement | FR-M2 (Functional Test)                                                                              |
+| Description | Checks that all buttons (New Match, Join Match, Back) are present and active on the Start Game Menu. |
 
-| ID: M8      | Test Type: System Test (Start Game Menu)                                                       |
+| ID: T-M8    | Test Type: System Test (Start Game Menu)                                                       |
 |:------------|:-----------------------------------------------------------------------------------------------|
-| Requirement | FR-M2 (Functional Test)                                                                        |
+| Test Name   | BackButtonWorks                                                                                |
+| Requirement | FR-M10 (Functional Test)                                                                       |
 | Description | Checks functionality of the Back button on the Start Game Menu, and that it brings the user back to the main menu. |
 
-| ID: M9      | Test Type: System Test (Start Game Menu)                                                          |
+| ID: T-M9    | Test Type: System Test (Start Game Menu)                                                          |
 |:------------|:--------------------------------------------------------------------------------------------------|
+| Test Name   | NewMatchButtonWorks                                                                               |
 | Requirement | FR-M3 (Functional Test)                                                                           |
 | Description | Checks functionality of the New Match button, and that it transitions the user to the next scene (pre-phase scene). |
 
-| ID: M10     | Test Type: System Test (New Match Menu)                                                        |
+| ID: T-M10   | Test Type: System Test (New Match Menu)                                                        |
 |:------------|:-----------------------------------------------------------------------------------------------|
-| Requirement | FR-M2 (Functional Test)                                                                        |
+| Test Name   | BackButtonWorks                                                                                |
+| Requirement | FR-M10 (Functional Test)                                                                       |
 | Description | Checks functionality of the Back button on the New Match Menu, and that it brings the user back to the Start Game menu. |
 
-| ID: M11     | Test Type: System Test (Start Game Menu)                                                       |
+| ID: T-M11   | Test Type: System Test (Join Match Menu)                                                       |
 |:------------|:-----------------------------------------------------------------------------------------------|
+| Test Name   | ElementsAreActive                                                                              |
 | Requirement | FR-M4 (Functional Test)                                                                        |
-| Description | Checks functionality of the Join Match button, and that it transitions the user to the next scene (prephase scene). |
+| Description | Checks that all elements (Join Match button, IP Address input field, Back button) are present and active on the Join Match menu. |
 
-| ID: M12     | Test Type: System Test (Join Match Menu)                                                       |
+| ID: T-M12   | Test Type: System Test (Join Match Menu)                                                       |
 |:------------|:-----------------------------------------------------------------------------------------------|
-| Requirement | FR-M2 (Functional Test)                                                                        |
+| Test Name   | BackButtonWorks                                                                                |
+| Requirement | FR-M10 (Functional Test)                                                                       |
 | Description | Checks functionality of the Back button on the Join Match Menu, and that it brings the user back to the Start Game menu. |
+
+| ID: T-M13   | Test Type: System Test (How to Play Menu)                                                            |
+|:------------|:-----------------------------------------------------------------------------------------------------|
+| Test Name   | ElementsAreActive                                                                                    |
+| Requirement | FR-M8 (Functional Test)                                                                              |
+| Description | Checks that all elements (Instructions, Back button) are present and active on the How To Play menu. |
+
+| ID: T-M14   | Test Type: System Test (How to Play Menu)                                                      |
+|:------------|:-----------------------------------------------------------------------------------------------|
+| Test Name   | BackButtonWorks                                                                                |
+| Requirement | FR-M10 (Functional Test)                                                                       |
+| Description | Checks functionality of the Back button on the How to Play Menu, and that it brings the user back to the main menu. |
+
+| ID: T-M15   | Test Type: System Test (Settings Menu)                                                         |
+|:------------|:-----------------------------------------------------------------------------------------------|
+| Test Name   | ElementsAreActive                                                                              |
+| Requirement | FR-M5 (Functional Test)                                                                        |
+| Description | Checks that all elements (Volume slider, Graphics Quality, Back button) are present and active on the Settings menu. |
+
+| ID: T-M16   | Test Type: System Test (Settings Menu)                                                         |
+|:------------|:-----------------------------------------------------------------------------------------------|
+| Test Name   | VolumeSliderWorks                                                                              |
+| Requirement | NFR-12 (Functional Test)                                                                       |
+| Description | Checks the functionality of the volume slider and that the volume of the game changes when the slider is moved. |
+
+| ID: T-M17   | Test Type: System Test (Settings Menu)                                                         |
+|:------------|:-----------------------------------------------------------------------------------------------|
+| Test Name   | GraphicsQualitySelectorWorks                                                                   |
+| Requirement | NFR-12 (Functional Test)                                                                       |
+| Description | Checks the functionality of the graphics selector and that the graphics quality of the game changes when the selector is changed. |
