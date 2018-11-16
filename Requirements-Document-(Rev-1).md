@@ -1058,7 +1058,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-M2        | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 40, 41, 42, 43         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | The system must display two menu options in the "Start Game" menu: New Match, Join Match. |
+| Description     | The system must display two menu options in the "Start Game" menu: New Match, Join Match upon clicking the "Start Game" button. |
 | Rationale       | The user can easily navigate through the system and request the system to perform a desired action. |
 | Fit Criterion   | After the game's initialization and when "Start Game" is selected from the first menu, a new menu displays with two options of "New Match" and "Join Match". |
 | Priority        | Medium                                                            |
@@ -1117,6 +1117,14 @@ The budget constraint for the development of the game is $200 for possible purch
 | Description     | The system must terminate when the player selects the "Quit" button. |
 | Rationale       | The system should allow users to exit when desired. The availability of the option will also help in protecting the integrity of the current game's status and its files. |
 | Fit Criterion   | When players select the "Quit" option from the menu, the game will safely exit. |
+| Priority        | High                                                              |
+
+| ID: FR-M10      | Type: Functional (Menu)                                           |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 46, 47     | Originator: Susan Yuen (Nov 16, 2018)                             |
+| Description     | The system must allow the user to return to the previous menu on any menu screen that is not the main menu. |
+| Rationale       | The system should allow users to go back to the previous menu when desired so that they may perform other desired actions that may not be on the current menu screen. |
+| Fit Criterion   | When players select the "Back" option from the menu, the game will return to the previous menu screen. |
 | Priority        | High                                                              |
 
 <!-- ------------------------------------------------------------------------------------------------------------- -->
