@@ -574,7 +574,8 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-4        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 2      | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 2          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | UT-CM1, UT-CM2, UT-CM3, UT-CM4, UT-CM5, UT-CM6, ST-CI1, ST-CI2, ST-CI3, ST-CI4 |
 | Description     | The playable characters shall perform 2D movement including: up, down, left, right. |
 | Rationale       | Character movement is an essential part of gameplay, and is necessary to give the players a sense of control and their presence in the game world. |
 | Fit Criterion   | The attacker players can request character movement anytime during the main phase of game. |
@@ -679,6 +680,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-18       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 3          | Originator: Thien Trandinh (Oct 15, 2018)                         |
+| Test Cases      | ST-CI5                                                            |
 | Description     | The hero must be able to perform a basic attack.                  |
 | Rationale       | The player must have a basic way of damaging enemies to kill them or break obstacles in order to achieve their objectives. |
 | Fit Criterion   | Upon the attacker player pressing a hotkey set to attack, the currently controlled hero will perform their basic attack.  |
@@ -1047,17 +1049,19 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ### Menus and other Systems
 
-| ID: FR-M1        | Type: Functional (Menu)                                           |
+| ID: FR-M1       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 47, 48, 49        | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 47, 48, 49 | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-M1, ST-M2, ST-M3                                               |
 | Description     | The system must display four menu options: Start Game, How to Play, Settings, Quit. |
 | Rationale       | The user can easily navigate through the system and request the system to perform the desired action. |
 | Fit Criterion   | After the game's initialization, a menu is displayed providing four options to determine the next actions of the system. |
 | Priority        | High                                                              |
 
-| ID: FR-M2        | Type: Functional (Menu)                                           |
+| ID: FR-M2        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 40, 41, 42, 43         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 40, 41, 42, 43 | Originator: Susan Yuen (Oct 15, 2018)                         |
+| Test Cases      | ST-M7                                                             |
 | Description     | The system must display two menu options in the "Start Game" menu: New Match, Join Match upon clicking the "Start Game" button. |
 | Rationale       | The user can easily navigate through the system and request the system to perform a desired action. |
 | Fit Criterion   | After the game's initialization and when "Start Game" is selected from the first menu, a new menu displays with two options of "New Match" and "Join Match". |
@@ -1066,6 +1070,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-M3       | Type: Functional (Menu)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 42         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-M9                                                             |
 | Description     | The system shall load a new game when the player selects the "New Match" button from the "Start Game" menu. |
 | Rationale       | The game needs to transition from its initial start menu to the core gameplay. |
 | Fit Criterion   | When the game is initially launched, a menu is displayed. From the "Start Game" menu, when the "New Match" button is selected, the game initializes an instance of a new match. |
@@ -1074,14 +1079,16 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-M4       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 41, 43     | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-M11                                                            |
 | Description     | The system must allow the players to join the match via LAN network when the players select the "Join Match" Button. |
 | Rationale       | The system should allow users to join a match when desired. This is necessary to allow players to connect to each other to play the game.  |
 | Fit Criterion   | When players select the "Join Match" option from the “Start Game” menu, the system will allow them to connect to an existing match with those they are connected to through LAN. |
 | Priority        | High                                                              |
 
-| ID: FR-M5        | Type: Functional (Menu)                                          |
+| ID: FR-M5       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 48         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-M5, ST-M15                                                     |
 | Description     | The system shall display the current system configuration setting and options when the player selects the "Settings" button. |
 | Rationale       | The player will need to view available configurations in order to customize the game's settings to their individual needs and tastes. |
 | Fit Criterion   | When the player accesses the settings options from the main menu or from the in-game menu or hotkey, the system configuration options will open. |
@@ -1106,6 +1113,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-M8        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 49         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-M4, ST-M13                                                     |
 | Description     | The system shall display a simple tutorial when the player selects the "How to Play" button. |
 | Rationale       | The player will need a resource to help them learn the game, thus a tutorial will increase the system's ease of use. |
 | Fit Criterion   | After players select the "Help" button from the menu, a tutorial window in the form of a text message with possible images will inform them of the controls and mechanics of the game. |
@@ -1114,6 +1122,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-M9       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 46, 47     | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-M6                                                             |
 | Description     | The system must terminate when the player selects the "Quit" button. |
 | Rationale       | The system should allow users to exit when desired. The availability of the option will also help in protecting the integrity of the current game's status and its files. |
 | Fit Criterion   | When players select the "Quit" option from the menu, the game will safely exit. |
@@ -1122,6 +1131,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-M10      | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 46, 47     | Originator: Susan Yuen (Nov 16, 2018)                             |
+| Test Cases      | ST-M8, ST-M10, ST-M12, ST-M14                                     |
 | Description     | The system must allow the user to return to the previous menu on any menu screen that is not the main menu. |
 | Rationale       | The system should allow users to go back to the previous menu when desired so that they may perform other desired actions that may not be on the current menu screen. |
 | Fit Criterion   | When players select the "Back" option from the menu, the game will return to the previous menu screen. |
@@ -1236,6 +1246,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: NFR-12    | Type: Non-Functional (Usability and Humanity - Personalization)            |
 |:--------------|:---------------------------------------------------------------------------|
 | PUC: 48       | Originator: Thien Trandinh (Oct 12, 2018)                                  |
+| Test Cases    | ST-M16, ST-M17                                                             |
 | Description   | The player will be able to change video and audio settings.                |
 | Rationale     | Players should be able to customize the game settings to their preference. |
 | Fit Criterion | The menu settings will allow players to change video and audio settings.   |
