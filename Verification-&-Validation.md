@@ -184,3 +184,35 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Test Name   | GraphicsQualitySelectorWorks                                                                   |
 | Requirement | NFR-12                                                                                         |
 | Description | Checks the functionality of the graphics selector and that the graphics quality of the game changes when the selector is changed. |
+
+### Character Input
+
+| ID: ST-CI1  | Test Type: System Test (Character Movement)                                                    |
+|:------------|:-----------------------------------------------------------------------------------------------|
+| Test Name   | MovesAlongXAxis_Right                                                                          |
+| Requirement | FR-4                                                                                           |
+| Description | Checks functionality of character movement along the x-axis (right).                           |
+
+| ID: ST-CI2  | Test Type: System Test (Character Movement)                                                    |
+|:------------|:-----------------------------------------------------------------------------------------------|
+| Test Name   | MovesAlongXAxis_Left                                                                           |
+| Requirement | FR-4                                                                                           |
+| Description | Checks functionality of character movement along the x-axis (left).                            |
+
+| ID: ST-CI3  | Test Type: System Test (Character Movement)                                                    |
+|:------------|:-----------------------------------------------------------------------------------------------|
+| Test Name   | MovesAlongZAxis_Up                                                                             |
+| Requirement | FR-4                                                                                           |
+| Description | Checks functionality of character movement along the z-axis (up).                              |
+
+| ID: ST-CI4  | Test Type: System Test (Character Movement)                                                    |
+|:------------|:-----------------------------------------------------------------------------------------------|
+| Test Name   | MovesAlongZAxis_Down                                                                           |
+| Requirement | FR-4                                                                                           |
+| Description | Checks functionality of character movement along the z-axis (down).                            |
+
+| ID: ST-CI5  | Test Type: System Test (Character Attack)                                                              |
+|:------------|:-------------------------------------------------------------------------------------------------------|
+| Test Name   | PerformBasicAttack                                                                                     |
+| Requirement | FR-18                                                                                                  |
+| Description | Checks functionality of hero basic attack, and that a basic attack is performed when space is pressed. |
