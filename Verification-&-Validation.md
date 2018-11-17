@@ -49,15 +49,33 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 
 | ID: UT-CM2  | Test Type: Unit Test (Character Movement)                                       |
 |:------------|:--------------------------------------------------------------------------------|
-| Test Name   | CharacterMovement_Calculate_ShouldReturnZero                                    |
+| Test Name   | Calculate_ShouldReturnZero                                                      |
 | Requirement | FR-M4                                                                           |
 | Description | Tests function Calculate() in CharacterMovement for expected value (zero case). |
 
 | ID: UT-CM3  | Test Type: Unit Test (Character Movement)                                         |
 |:------------|:----------------------------------------------------------------------------------|
-| Test Name   | CharacterMovement_Calculate_ShouldReturnExpectedNegative                          |
+| Test Name   | Calculate_ShouldReturnExpectedNegative                                            |
 | Requirement | FR-M4                                                                             |
 | Description | Tests function Calculate in CharacterMovement for expected value (negative case). |
+
+| ID: UT-CM4  | Test Type: Unit Test (Character Movement)                                          |
+|:------------|:-----------------------------------------------------------------------------------|
+| Test Name   | GetSpeed_ShouldReturnExpectedPositive                                              |
+| Requirement | FR-M4                                                                              |
+| Description | Tests function GetSpeed() in CharacterMovement for expected value (positive case). |
+
+| ID: UT-CM5  | Test Type: Unit Test (Character Movement)                                      |
+|:------------|:-------------------------------------------------------------------------------|
+| Test Name   | GetSpeed_ShouldReturnZero                                                      |
+| Requirement | FR-M4                                                                          |
+| Description | Tests function GetSpeed() in CharacterMovement for expected value (zero case). |
+
+| ID: UT-CM6  | Test Type: Unit Test (Character Movement)                                      |
+|:------------|:-------------------------------------------------------------------------------|
+| Test Name   | GetSpeed_ShouldReturnZero_NegativeCase                                         |
+| Requirement | FR-M4                                                                          |
+| Description | Tests function GetSpeed() in CharacterMovement for expected value of 0 given a negative speed (negative case). |
 
 <!------------------------------ 3. System Tests ------------------------------->
 
