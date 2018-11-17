@@ -33,7 +33,7 @@ The system tests are written to test user scenarios, as well as to test function
 5. Select "Play Mode" from the Test Runner and select "Run All" to run all the system tests.
 
 ### Test Location
-Automated test scripts are located under "Assets > Tests". The tests are further broken into two folders, where unit tests are located in the "EditModeTests" folder and system tests are located in the "PlayModeTests" folder.
+Automated test scripts are located under "Assets > Tests". The tests are further broken into two folders, where unit tests are located in the "Editor" folder and system tests are located in the "PlayModeTests" folder. Unit tests must be placed in the "Editor" folder in order for Unity to recognize the contained automated tests.
 
 <!------------------------------ 2. Unit Tests ------------------------------->
 
