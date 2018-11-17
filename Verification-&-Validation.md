@@ -176,13 +176,13 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | ID: ST-M16  | Test Type: System Test (Settings Menu)                                                         |
 |:------------|:-----------------------------------------------------------------------------------------------|
 | Test Name   | VolumeSliderWorks                                                                              |
-| Requirement | NFR-12                                                                                         |
+| Requirement | FR-M7                                                                                          |
 | Description | Checks the functionality of the volume slider and that the volume of the game changes when the slider is moved. |
 
 | ID: ST-M17  | Test Type: System Test (Settings Menu)                                                         |
 |:------------|:-----------------------------------------------------------------------------------------------|
 | Test Name   | GraphicsQualitySelectorWorks                                                                   |
-| Requirement | NFR-12                                                                                         |
+| Requirement | FR-M7                                                                                          |
 | Description | Checks the functionality of the graphics selector and that the graphics quality of the game changes when the selector is changed. |
 
 ### Character Input
