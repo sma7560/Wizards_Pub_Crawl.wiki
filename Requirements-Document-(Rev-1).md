@@ -1105,6 +1105,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-M7        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 48         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-M16, ST-M17                                                    |
 | Description     | The system must allow users to change the configuration of the system. |
 | Rationale       | The player will need to customize the game's settings to their individual needs and tastes. |
 | Fit Criterion   | After the player has accessed and changed the configurations in the settings options, the system will apply the new changes accordingly. |
@@ -1246,7 +1247,6 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: NFR-12    | Type: Non-Functional (Usability and Humanity - Personalization)            |
 |:--------------|:---------------------------------------------------------------------------|
 | PUC: 48       | Originator: Thien Trandinh (Oct 12, 2018)                                  |
-| Test Cases    | ST-M16, ST-M17                                                             |
 | Description   | The player will be able to change video and audio settings.                |
 | Rationale     | Players should be able to customize the game settings to their preference. |
 | Fit Criterion | The menu settings will allow players to change video and audio settings.   |
