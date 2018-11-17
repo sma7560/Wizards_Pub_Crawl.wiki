@@ -185,6 +185,20 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Requirement | FR-M7                                                                                          |
 | Description | Checks the functionality of the graphics selector and that the graphics quality of the game changes when the selector is changed. |
 
+### In-Game Menu
+
+| ID: ST-IGM1 | Test Type: System Test (In-Game Menu)                       |
+|:------------|:------------------------------------------------------------|
+| Test Name   | DisplaysWhenEscPressed                                      |
+| Requirement | FR-M6                                                       |
+| Description | Checks that when ESC is pressed, the in-game menu displays. |
+
+| ID: ST-IGM2 | Test Type: System Test (In-Game Menu)                                  |
+|:------------|:-----------------------------------------------------------------------|
+| Test Name   | ResumeButtonWorks                                                      |
+| Requirement | FR-M6                                                                  |
+| Description | Checks that the in-game menu closes when the Resume button is pressed. |
+
 ### Attacker Character Input
 
 | ID: ST-AI1  | Test Type: System Test (Character Movement)                                                    |
@@ -258,9 +272,3 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Test Name   | UseItem_4                                                                                             |
 | Requirement | FR-21                                                                                                 |
 | Description | Checks functionality of hero item usage for key 4, and that when 4 is pressed, equipped item is used. |
-
-| ID: ST-AI13 | Test Type: System Test (In-Game Menu)                       |
-|:------------|:------------------------------------------------------------|
-| Test Name   | DisplayInGameMenu                                           |
-| Requirement | FR-M6                                                       |
-| Description | Checks that when ESC is pressed, the in-game menu displays. |
