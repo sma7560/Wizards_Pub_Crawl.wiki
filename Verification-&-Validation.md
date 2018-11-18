@@ -353,51 +353,87 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 
 | ID: ST-AI6  | Test Type: System Test (Character Skill)              |
 |:------------|:------------------------------------------------------|
-| Test Name   | PerformSkill_Q                                        |
+| Test Name   | PerformSkill_1                                        |
 | Requirement | FR-19                                                 |
-| Description | Checks functionality of hero skill casting for key Q, and when Q is pressed, equipped skill is performed. |
+| Description | Checks functionality of hero skill casting for key 1, and when 1 is pressed, equipped skill is performed. |
 
 | ID: ST-AI7  | Test Type: System Test (Character Skill)              |
 |:------------|:------------------------------------------------------|
-| Test Name   | PerformSkill_E                                        |
+| Test Name   | PerformSkill_2                                        |
 | Requirement | FR-19                                                 |
-| Description | Checks functionality of hero skill casting for key E, and when E is pressed, equipped skill is performed. |
+| Description | Checks functionality of hero skill casting for key 2, and when 2 is pressed, equipped skill is performed. |
 
 | ID: ST-AI8  | Test Type: System Test (Character Skill)              |
 |:------------|:------------------------------------------------------|
-| Test Name   | PerformSkill_R                                        |
+| Test Name   | PerformSkill_3                                        |
 | Requirement | FR-19                                                 |
-| Description | Checks functionality of hero skill casting for key R, and when R is pressed, equipped skill is performed. |
+| Description | Checks functionality of hero skill casting for key 3, and when 3 is pressed, equipped skill is performed. |
 
-| ID: ST-AI9  | Test Type: System Test (Character Items)                                                              |
-|:------------|:------------------------------------------------------------------------------------------------------|
-| Test Name   | UseItem_1                                                                                             |
-| Requirement | FR-21                                                                                                 |
-| Description | Checks functionality of hero item usage for key 1, and that when 1 is pressed, equipped item is used. |
+| ID: ST-AI9  | Test Type: System Test (Character Skill)              |
+|:------------|:------------------------------------------------------|
+| Test Name   | PerformSkill_4                                        |
+| Requirement | FR-19                                                 |
+| Description | Checks functionality of hero skill casting for key 4, and when 4 is pressed, equipped skill is performed. |
 
 | ID: ST-AI10 | Test Type: System Test (Character Items)                                                              |
 |:------------|:------------------------------------------------------------------------------------------------------|
-| Test Name   | UseItem_2                                                                                             |
+| Test Name   | UseItem_Q                                                                                             |
 | Requirement | FR-21                                                                                                 |
-| Description | Checks functionality of hero item usage for key 2, and that when 2 is pressed, equipped item is used. |
+| Description | Checks functionality of hero item usage for key Q, and that when Q is pressed, equipped item is used. |
 
 | ID: ST-AI11 | Test Type: System Test (Character Items)                                                              |
 |:------------|:------------------------------------------------------------------------------------------------------|
-| Test Name   | UseItem_3                                                                                             |
+| Test Name   | UseItem_E                                                                                             |
 | Requirement | FR-21                                                                                                 |
-| Description | Checks functionality of hero item usage for key 3, and that when 3 is pressed, equipped item is used. |
+| Description | Checks functionality of hero item usage for key E, and that when E is pressed, equipped item is used. |
 
 | ID: ST-AI12 | Test Type: System Test (Character Items)                                                              |
 |:------------|:------------------------------------------------------------------------------------------------------|
-| Test Name   | UseItem_4                                                                                             |
+| Test Name   | UseItem_R                                                                                             |
 | Requirement | FR-21                                                                                                 |
-| Description | Checks functionality of hero item usage for key 4, and that when 4 is pressed, equipped item is used. |
+| Description | Checks functionality of hero item usage for key R, and that when R is pressed, equipped item is used. |
 
 | ID: ST-AI13 | Test Type: System Test (Character Movement)                              |
 |:------------|:-------------------------------------------------------------------------|
 | Test Name   | KnockedOut_NoCharacterMovement                                           |
 | Requirement | FR-23                                                                    |
 | Description | Checks that character movement is not possible when hero is knocked out. |
+
+| ID: ST-AI14 | Test Type: System Test (Item Interaction)                     |
+|:------------|:--------------------------------------------------------------|
+| Test Name   | InteractWithItem_F                                            |
+| Requirement | FR-5                                                          |
+| Description | Checks functionality of hero item interaction with the F key. |
+
+| ID: ST-AI15 | Test Type: System Test (Door Interaction)                     |
+|:------------|:--------------------------------------------------------------|
+| Test Name   | InteractWithDoor_F                                            |
+| Requirement | FR-7                                                          |
+| Description | Checks functionality of hero door interaction with the F key, and that the door opens/closes as a result. |
+
+| ID: ST-AI16 | Test Type: System Test (Open Status/Inventory Window)                         |
+|:------------|:------------------------------------------------------------------------------|
+| Test Name   | OpenStatusInventoryWindow_I                                                   |
+| Requirement | FR-8                                                                          |
+| Description | Checks that the hero status/inventory window opens when the key I is pressed. |
+
+| ID: ST-AI17 | Test Type: System Test (Open Skills Window)                         |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | OpenSkillsWindow_K                                                  |
+| Requirement | FR-13                                                               |
+| Description | Checks that the hero skills window opens when the key K is pressed. |
+
+| ID: ST-AI18 | Test Type: System Test (Teammate Revival Interaction)               |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | ReviveKnockedOutTeammate_F                                          |
+| Requirement | FR-25                                                               |
+| Description | Checks functionality of teammate revival with F key, and that the knocked out teammate is revived. |
+
+| ID: ST-AI19 | Test Type: System Test (Character Interaction)                          |
+|:------------|:------------------------------------------------------------------------|
+| Test Name   | KnockedOut_NoInteractions_F                                             |
+| Requirement | FR-23                                                                   |
+| Description | Checks that all interactions are not possible when hero is knocked out. |
 
 ### Attacker State
 
@@ -430,3 +466,39 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Test Name   | HeroKnockedOut_AtZeroHealth                                                |
 | Requirement | FR-22                                                                      |
 | Description | Checks that the hero is at knocked out status when their health reaches 0. |
+
+| ID: ST-AS6  | Test Type: System Test (Attacker UI)                                       |
+|:------------|:---------------------------------------------------------------------------|
+| Test Name   | AttackerUI_ElementsAreActive                                               |
+| Requirement | FR-9, FR-10, FR-11                                                         |
+| Description | Checks that all elements are present on the Attacker UI (skills, HP, items, game status, objectives list). |
+
+| ID: ST-AS7  | Test Type: System Test (Attacker UI - Objectives)                          |
+|:------------|:---------------------------------------------------------------------------|
+| Test Name   | AttackerUI_Objectives_ElementsAreActive                                    |
+| Requirement | FR-9                                                                       |
+| Description | Checks that all elements for the objectives list is present in the Attacker UI (objective1, objective2, objective3). |
+
+| ID: ST-AS8  | Test Type: System Test (Attacker UI - Skills)                                                      |
+|:------------|:---------------------------------------------------------------------------------------------------|
+| Test Name   | AttackerUI_Skills_ElementsAreActive                                                                |
+| Requirement | FR-10                                                                                              |
+| Description | Checks that all important elements in skills is present and correctly active/inactive in the Attacker UI (skills 1-4 are initially active, and cooldown indicators 1-4 are initially inactive). |
+
+| ID: ST-AS9  | Test Type: System Test (Attacker UI - Skills)                                             |
+|:------------|:------------------------------------------------------------------------------------------|
+| Test Name   | AttackerUI_Skills_CooldownIndicatorsAreActive                                             |
+| Requirement | FR-11                                                                                     |
+| Description | Checks that the cooldown indicator appears when skills are used. Tests all skills 1 to 4. |
+
+| ID: ST-AS10 | Test Type: System Test (Attacker Death)                                |
+|:------------|:-----------------------------------------------------------------------|
+| Test Name   | AttackerUI_DeathWorks                                                  |
+| Requirement | FR-22                                                                  |
+| Description | Checks that the hero dies after x amount of time of being knocked out. |
+
+| ID: ST-AS11 | Test Type: System Test (Attacker Respawn)                           |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | AttackerUI_RespawnWorks                                             |
+| Requirement | FR-24                                                               |
+| Description | Checks that the hero respawns after x amount of time of being dead. |
