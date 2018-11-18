@@ -575,7 +575,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-4        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 2          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Test Cases      | UT-CM1, UT-CM2, UT-CM3, UT-CM4, UT-CM5, UT-CM6, ST-CI1, ST-CI2, ST-CI3, ST-CI4 |
+| Test Cases      | UT-CM1, UT-CM2, UT-CM3, UT-CM4, UT-CM5, UT-CM6, ST-AI1, ST-AI2, ST-AI3, ST-AI4 |
 | Description     | The playable characters shall perform 2D movement including: up, down, left, right. |
 | Rationale       | Character movement is an essential part of gameplay, and is necessary to give the players a sense of control and their presence in the game world. |
 | Fit Criterion   | The attacker players can request character movement anytime during the main phase of game. |
@@ -680,7 +680,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-18       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 3          | Originator: Thien Trandinh (Oct 15, 2018)                         |
-| Test Cases      | ST-CI5                                                            |
+| Test Cases      | ST-AI5                                                            |
 | Description     | The hero must be able to perform a basic attack.                  |
 | Rationale       | The player must have a basic way of damaging enemies to kill them or break obstacles in order to achieve their objectives. |
 | Fit Criterion   | Upon the attacker player pressing a hotkey set to attack, the currently controlled hero will perform their basic attack.  |
