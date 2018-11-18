@@ -392,3 +392,17 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Test Name   | UseItem_4                                                                                             |
 | Requirement | FR-21                                                                                                 |
 | Description | Checks functionality of hero item usage for key 4, and that when 4 is pressed, equipped item is used. |
+
+### Attacker State
+
+| ID: ST-AS1  | Test Type: System Test (Hero Initialization)                      |
+|:------------|:------------------------------------------------------------------|
+| Test Name   | HeroInitialization_HeroCamInstantiated                            |
+| Requirement | FR-26                                                             |
+| Description | Checks that the hero camera is instantiated when hero is spawned. |
+
+| ID: ST-AS2  | Test Type: System Test (Hero Initialization)                      |
+|:------------|:------------------------------------------------------------------|
+| Test Name   | HeroInitialization_AttackerUIInstantiated                         |
+| Requirement | FR-9, FR-10, FR-11                                                |
+| Description | Checks that the attacker UI is instantiated when hero is spawned. |
