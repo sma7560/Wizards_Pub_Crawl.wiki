@@ -616,6 +616,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-9       | Type: Functional (Attacker - In-Game Mechanics)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 21          | Originator: Zihao Chen (Oct 12, 2018)                            |
+| Test Case       | ST-AS2                                                            |
 | Description     | The system must be able to display the objectives list for the attackers. |
 | Rationale       | The objective list is necessary to help reinforce the player's goal. |
 | Fit Criterion   | The objectives list will always be on-screen during gameplay when in effect.  |
@@ -624,14 +625,16 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-10        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 11         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Case       | ST-AS2                                                            |
 | Description     | The system must always display the equipped skills of the hero.   |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players need to know the equipped skills they have to be aware of their possible next actions and to aid in their decision making. |
 | Fit Criterion   | All equipped skills of the currently controlled hero will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
-| ID: FR-11       | Type: Functional (Attacker - In-Game Mechanics)                    |
+| ID: FR-11       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 11         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Case       | ST-AS2                                                            |
 | Description     | The system must be able to display the cool-down time of the hero's equipped skills. |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players must be aware of the status of their equipped skills in order to know which actions are available to them at the moment. |
 | Fit Criterion   | All equipped skills of the currently controlled hero with their cool-down status will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
@@ -689,6 +692,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-19       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 4          | Originator: Thien Trandinh (Oct 15, 2018)                         |
+| Test Case       | ST-AI6, ST-AI17, ST-AI18                                          |
 | Description     | The hero must be able to perform their equipped skill moves.      |
 | Rationale       | The players must be able to use the skills they selected for their hero. These skills are necessary to give the players a sense of character customization and individuality to each hero, as well as to use the skill's utility and power to help them achieve their objective. |
 | Fit Criterion   | Upon the attacker player pressing a hotkey set to a skill, the currently controlled hero will perform the respective skill. |
@@ -704,7 +708,8 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 8     | Originator: Zihao Chen (Oct 18, 2018)                              |
+| PUC: 8          | Originator: Zihao Chen (Oct 18, 2018)                             |
+| Test Case       | ST-AI9, ST-AI10, ST-AI11, ST-AI12                                 |
 | Description     | Health of heroes can be recovered through the use of health recovery items. |
 | Rationale       | This function is a core mechanic of the combat system and serves as an additional tool the attacker gameplay. |
 | Fit Criterion   | Upon use of an item that regenerates health, the hero will gain the amount of health associated with the item, with a cap of 100 HP for the hero. |
@@ -744,7 +749,8 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-26       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: N/A     | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Test Case       | ST-AS1                                                            |
 | Description     | The attacker players will have a limited field of vision.         |
 | Rationale       | In order to incite a sense of mystery and ensure fairness between the attacker and defender sides, the attacker players should have a limited view of the map surrounding their hero's location. |
 | Fit Criterion   | The field of the view for the attacker player will consist of a cone directly in front of the controlled hero. |
