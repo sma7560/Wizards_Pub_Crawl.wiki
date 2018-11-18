@@ -592,7 +592,8 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-6        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: N/A    | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Test Cases      | UT-C1                                                             |
 | Description     | The heroes must gain currency upon overcoming an obstacle.        |
 | Rationale       | The currency system is essential to unlocking tools that help with character progression. Therefore, a means of gaining currency is necessary. |
 | Fit Criterion   | Heroes whom overcome obstacles such as disarming a trap or defeating minions will be rewarded with a set amount of currency depending on the difficulty and strength of the obstacle. The system will keep track of the currency of each hero. |
@@ -671,6 +672,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-16       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Test Cases      | UT-C2                                                         |
 | Description     | Locked skills must require necessary resources and qualifications to be achieved before being unlocked. |
 | Rationale       | New skills should not be unlocked unless earned by the hero. This instills a sense of accomplishment in the player's progression thus far, and prevents unlocking strong skills too early on in the game to ensure fairness. |
 | Fit Criterion   | Locked skills will require a predetermined amount of currency and current level of the dungeon in order to be unlocked, depending on the tier of the skill. For example, the higher tiered a skill is, the more costly the skill will be. Additionally, higher tiered skills cannot be unlocked until higher levels of the dungeon. Once the hero fulfills these requirements, the skill will be available for unlocking. |
@@ -705,7 +707,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-20       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Zihao Chen (Oct 18, 2018)                             |
-| Test Case       | ST-AS3	                                                      |
+| Test Case       | ST-AS3, UT-CS1	                                              |
 | Description     | The attackers will spawn with full HP of 100 health points.       |
 | Rationale       | This function is the enforcement of game rules and a core mechanic of the game's combat system. |
 | Fit Criterion   | When the system spawns the heroes, it will spawn them with full 100 HP. |
@@ -741,7 +743,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-24       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 18         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Case       | ST-AS11	                                                      |
+| Test Case       | ST-AS11, UT-C2	                                              |
 | Description     | A hero who has died must respawn again if the win condition has not yet been met. |
 | Rationale       | In order to progress the game and reset the attacker side's available actions, deceased heroes must return to the game as a healthy and controllable unit. |
 | Fit Criterion   | If the win condition has not been met as a result of a hero's death and their inactive period of time has passed, the hero will respawn on the current level of the game at a predetermined safe respawn location. |
@@ -767,7 +769,8 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-27       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: N/A         | Originator: Zihao Chen (Oct 18, 2018)                             |
+| PUC: N/A        | Originator: Zihao Chen (Oct 18, 2018)                             |
+| Test Case       | UT-CS3, UT-CS4                                                    |
 | Description     | The heroes will lose HP when injured by an obstacle.              |
 | Rationale       | This function is the enforcement of game rules and a core mechanic of the game. |
 | Fit Criterion   | When a malicious obstacle affects a hero, the hero will lose a predetermined amount of HP associated with the damage that the obstacles does. |
@@ -787,6 +790,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-29      | Type: Functional (Defender - Pre-match Setup)               |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Test Cases    | UT-C3                                                         |
 | Description   | The defending player will be given a set amount of currency at the beginning of the game. |
 | Rationale     | The player needs resources to prepare their setup for the game, therefore an initial amount is required to allow them to access important features in their gameplay. |
 | Fit Criterion | The defending player is given currency at the start of the game. |
@@ -795,6 +799,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-30      | Type: Functional (Defender - Pre-match Setup)               |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Test Cases    | UT-C1                                                         |
 | Description   | The defending player will have access to their extra currency obtained while playing the game during every pre-match setup phase. |
 | Rationale     | The player should be able to utilize their "prizes" for further development of their defenses. |
 | Fit Criterion | During the pre-match setup, a defending player is rewarded with currency they have acquired during gameplay. The defender will then be able to use this extra currency to help them achieve victory. |
@@ -802,7 +807,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### Deck Mechanics
 
-| ID: FR-26      | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-31      | Type: Functional (Defender - Deck Mechanics)                |
 | :--------------| :-----------------------------------------------------------|
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The player will be able to draft a deck of 8 cards that can be used to defend against the attackers. |
@@ -810,7 +815,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | The system will present options of cards to the defender, and the defender will be able to draft a deck of 8 cards by picking from the available cards. |
 | Priority      | High                                                         |
 
-| ID: FR-24     | Type: Functional (Defender - Deck Mechanics)                 |
+| ID: FR-32     | Type: Functional (Defender - Deck Mechanics)                 |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21       | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | The player will be able to buy different cards by spending currency. |
@@ -818,7 +823,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | A shop will be available listing all available cards in the game, with prices attached to each card. The shop will also display which cards the defender already owns, and which ones the defender does not own. The defending player will be able to purchase cards they do not own in the shop, and if their current amount of currency is sufficient, the cost will be depleted from their balance and the card will become available to them to draft to their deck. |
 | Priority      | High                                                         |
 
-| ID: FR-26     | Type: Functional (Defender - Deck Mechanics)                |
+| ID: FR-33     | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
 | Description   | Different cards will have a different currency cost. The stronger the card is, the more costly it will be. |
@@ -1017,6 +1022,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-57       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 19          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases    | UT-C4                                                         |
 | Description     | The system must display the player's current in-game currency count. |
 | Rationale       | Currency allows the player to invest in their future progression. Therefore, it must be visible to the player to aid them in their decision making. |
 | Fit Criterion   | The player's currency will always be on-screen during gameplay.   |
