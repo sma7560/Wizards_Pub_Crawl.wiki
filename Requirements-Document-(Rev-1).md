@@ -583,7 +583,8 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-5        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 6 | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 6          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-AI14                                                           |
 | Description     | The heroes shall be able to interact with other objects during the game. |
 | Rationale       | Object interaction is an essential part of the gameplay. Players must be able to interact with objects in order to complete their objective and perform actions. |
 | Fit Criterion   | Users can interact with usable objects with their controlled heroes anytime during the game play when available and when they meet the required conditions to perform the interaction. |
@@ -597,35 +598,37 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Heroes whom overcome obstacles such as disarming a trap or defeating minions will be rewarded with a set amount of currency depending on the difficulty and strength of the obstacle. The system will keep track of the currency of each hero. |
 | Priority        | High                                                              |
 
-| ID: FR-7       | Type: Functional (Attacker - In-Game Mechanics)                    |
+| ID: FR-7        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 44        | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 44         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-AI15                                                           |
 | Description     | The attacking players shall be able to open doors to access different areas. |
 | Rationale       | Accessing different areas is essential to the game's progression. Therefore, performing the necessary mechanic to access the next stage is necessary. |
 | Fit Criterion   | The state of the doors and the currently accessible rooms or floor will change depending on the player's actions. |
 | Priority        | Very High                                                         |
 
-| ID: FR-8        | Type: Functional (Attacker - In-Game Mechanics)                    |
+| ID: FR-8        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 19          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 19         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-AI16                                                           |
 | Description     | The system must be able to display the currently controlled hero's status window where players can see their items and statistics. |
 | Rationale       | The status window is an essential component of allowing players to review their statistics and items currently held. Players will have the ability to interact with their items during gameplay through this window. |
 | Fit Criterion   | When the user selects the respective menu option or hotkey setting, the status window will open. The system will keep track of items that the hero has gained or lost during gameplay, as well as current hero statistics. |
 | Priority        | High                                                              |
 
-| ID: FR-9       | Type: Functional (Attacker - In-Game Mechanics)                          |
+| ID: FR-9        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 21          | Originator: Zihao Chen (Oct 12, 2018)                            |
-| Test Case       | ST-AS2                                                            |
+| PUC: 21         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Case       | ST-AS2, ST-AS6, ST-AS7                                            |
 | Description     | The system must be able to display the objectives list for the attackers. |
 | Rationale       | The objective list is necessary to help reinforce the player's goal. |
 | Fit Criterion   | The objectives list will always be on-screen during gameplay when in effect.  |
 | Priority        | High                                                              |
 
-| ID: FR-10        | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-10       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 11         | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Test Case       | ST-AS2                                                            |
+| Test Case       | ST-AS2, ST-AS6, ST-AS8                                            |
 | Description     | The system must always display the equipped skills of the hero.   |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players need to know the equipped skills they have to be aware of their possible next actions and to aid in their decision making. |
 | Fit Criterion   | All equipped skills of the currently controlled hero will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
@@ -634,7 +637,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-11       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 11         | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Test Case       | ST-AS2                                                            |
+| Test Case       | ST-AS2, ST-AS6, ST-AS9                                            |
 | Description     | The system must be able to display the cool-down time of the hero's equipped skills. |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players must be aware of the status of their equipped skills in order to know which actions are available to them at the moment. |
 | Fit Criterion   | All equipped skills of the currently controlled hero with their cool-down status will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
@@ -643,6 +646,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-13       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 13         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Test Cases      | ST-AI17                                                           |
 | Description     | The system must be able to display the hero's skill bank.         |
 | Rationale       | The skill bank is an essential component of skill and character progression in the game. Players will need to access a display of their skill bank in order to know which skills are already unlocked by their character, and which ones have yet to be unlocked, including the cost to unlock them. This will aid in the players' decision making. |
 | Fit Criterion   | When the user selects the respective menu option or hotkey setting, the skill bank window will open displaying all skills learnable to the hero. |
@@ -692,7 +696,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-19       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 4          | Originator: Thien Trandinh (Oct 15, 2018)                         |
-| Test Case       | ST-AI6, ST-AI17, ST-AI18                                          |
+| Test Case       | ST-AI6, ST-AI17, ST-AI18, ST-AI9	                              |
 | Description     | The hero must be able to perform their equipped skill moves.      |
 | Rationale       | The players must be able to use the skills they selected for their hero. These skills are necessary to give the players a sense of character customization and individuality to each hero, as well as to use the skill's utility and power to help them achieve their objective. |
 | Fit Criterion   | Upon the attacker player pressing a hotkey set to a skill, the currently controlled hero will perform the respective skill. |
@@ -710,7 +714,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 8          | Originator: Zihao Chen (Oct 18, 2018)                             |
-| Test Case       | ST-AI9, ST-AI10, ST-AI11, ST-AI12                                 |
+| Test Case       | ST-AI10, ST-AI11, ST-AI12                                         |
 | Description     | Health of heroes can be recovered through the use of health recovery items. |
 | Rationale       | This function is a core mechanic of the combat system and serves as an additional tool the attacker gameplay. |
 | Fit Criterion   | Upon use of an item that regenerates health, the hero will gain the amount of health associated with the item, with a cap of 100 HP for the hero. |
@@ -719,7 +723,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-22       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 16         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Case       | ST-AS4, ST-AS5                                                    |
+| Test Case       | ST-AS4, ST-AS5, ST-AS10                                           |
 | Description     | A hero whose health has reached 0 must die.                       |
 | Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have run out of health should die. |
 | Fit Criterion   | When the health of a hero has reached 0 or below, the hero will assume a state of death. |
@@ -728,7 +732,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-23       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Case       | ST-AI13                                                           |
+| Test Case       | ST-AI13, ST-AI19                                                  |
 | Description     | Upon the death of a hero, they will no longer be controllable until respawned. |
 | Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have died should not be controllable for a set amount of time. |
 | Fit Criterion   | When a hero has died, they will remain inactive and uncontrollable in the game for a set period of time. |
@@ -737,14 +741,16 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-24       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 18         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Test Case       | ST-AS11	                                                      |
 | Description     | A hero who has died must respawn again if the win condition has not yet been met. |
 | Rationale       | In order to progress the game and reset the attacker side's available actions, deceased heroes must return to the game as a healthy and controllable unit. |
 | Fit Criterion   | If the win condition has not been met as a result of a hero's death and their inactive period of time has passed, the hero will respawn on the current level of the game at a predetermined safe respawn location. |
 | Priority        | Very High                                                         |
 
 | ID: FR-25       | Type: Functional (Attacker - In-Game Mechanics)                   |
-|:---------------|:------------------------------------------------------------------|
+|:----------------|:------------------------------------------------------------------|
 | PUC: 17         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Test Cases      | ST-AI18                                                           |
 | Description     | The attacker players controlling a healthy hero must be able to revive other heroes who have fallen in battle. |
 | Rationale       | In order to incite an additional layer of strategical complexity and challenge, attacker players controlling healthy heroes should be able to revive fallen heroes without penalty, but with great challenge in order to ensure fairness. |
 | Fit Criterion   | Upon a healthy hero approaching another fallen hero, the healthy hero should be presented the option to revive their fallen comrade. If this option is chosen, the healthy hero will take some amount of time to revive the fallen hero, and if the revival action is seen to completion, the attacker side will receive no penalty and both heroes will be healthy. The fallen hero will return with half health, while the reviving hero will keep their current health status. |
