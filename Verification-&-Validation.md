@@ -393,6 +393,12 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Requirement | FR-21                                                                                                 |
 | Description | Checks functionality of hero item usage for key 4, and that when 4 is pressed, equipped item is used. |
 
+| ID: ST-AI13 | Test Type: System Test (Character Movement)                              |
+|:------------|:-------------------------------------------------------------------------|
+| Test Name   | KnockedOut_NoCharacterMovement                                           |
+| Requirement | FR-23                                                                    |
+| Description | Checks that character movement is not possible when hero is knocked out. |
+
 ### Attacker State
 
 | ID: ST-AS1  | Test Type: System Test (Hero Initialization)                      |
@@ -406,3 +412,21 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Test Name   | HeroInitialization_AttackerUIInstantiated                         |
 | Requirement | FR-9, FR-10, FR-11                                                |
 | Description | Checks that the attacker UI is instantiated when hero is spawned. |
+
+| ID: ST-AS3  | Test Type: System Test (Hero Initialization)                   |
+|:------------|:---------------------------------------------------------------|
+| Test Name   | HeroInitialization_AtMaxHealth                                 |
+| Requirement | FR-20                                                          |
+| Description | Checks that the hero starts off with max health upon spawning. |
+
+| ID: ST-AS4  | Test Type: System Test (Hero Initialization)                                           |
+|:------------|:---------------------------------------------------------------------------------------|
+| Test Name   | HeroInitialization_NotKnockedOut                                                       |
+| Requirement | FR-22                                                                                  |
+| Description | Checks that the hero is not in knocked out status when they are spawned at max health. |
+
+| ID: ST-AS5  | Test Type: System Test (Hero Knocked Out)                                  |
+|:------------|:---------------------------------------------------------------------------|
+| Test Name   | HeroKnockedOut_AtZeroHealth                                                |
+| Requirement | FR-22                                                                      |
+| Description | Checks that the hero is at knocked out status when their health reaches 0. |
