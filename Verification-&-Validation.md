@@ -242,79 +242,79 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Description | Checks that the Back button on the Settings menu works, and that it returns to the Options menu. |
 
 | ID: ST-IGM10 | Test Type: System Test (Quit Menu)                                    |
-|:------------|:--------------------------------------------------------------------------|
+|:-------------|:--------------------------------------------------------------------------|
 | Test Name   | QuitMenu_NoButtonWorks                                          |
 | Requirement | FR-M10                                                                     |
 | Description | Checks that the No button on the Quit menu returns the user to Options menu. |
 
 | ID: ST-IGM11 | Test Type: System Test (Quit Menu)                                    |
-|:------------|:--------------------------------------------------------------------------|
+|:-------------|:--------------------------------------------------------------------------|
 | Test Name   | QuitMenu_YesButtonWorks                                          |
 | Requirement | FR-M9                                                                     |
 | Description | Checks that the Yes button on the Quit menu returns the user to the main menu. |
 
 | ID: ST-IGM12 | Test Type: System Test (Graphics Menu)                                    |
-|:------------|:--------------------------------------------------------------------------|
+|:-------------|:--------------------------------------------------------------------------|
 | Test Name   | GraphicsMenu_ElementsAreActive                                          |
 | Requirement | FR-M7                                                                     |
 | Description | Checks that all important elements (quality selector, resolution selector) are present and active on the in-game Graphics menu. |
 
 | ID: ST-IGM13 | Test Type: System Test (Graphics Menu)                                    |
-|:------------|:--------------------------------------------------------------------------|
+|:-------------|:--------------------------------------------------------------------------|
 | Test Name   | GraphicsMenu_BackButtonWorks                                          |
 | Requirement | FR-M10                                                                     |
 | Description | Checks that the Back button on the Graphics menu brings the user back to the Settings menu. |
 
 | ID: ST-IGM14 | Test Type: System Test (Graphics Menu)                                    |
-|:------------|:--------------------------------------------------------------------------|
+|:-------------|:--------------------------------------------------------------------------|
 | Test Name   | GraphicsMenu_QualitySelectorOptionsAreExpected                                          |
 | Requirement | FR-M7                                                                     |
 | Description | Checks that the options of the quality selector in the in-game Graphics menu are the expected values (High, Medium, Low). |
 
 | ID: ST-IGM15 | Test Type: System Test (Graphics Menu)                                    |
-|:------------|:--------------------------------------------------------------------------|
+|:-------------|:--------------------------------------------------------------------------|
 | Test Name   | GraphicsMenu_QualitySelectorWorks                                          |
 | Requirement | FR-M7                                                                     |
 | Description | Checks the functionality of the quality selector in the in-game Graphics menu. Checks that when the selection is changed, the game's quality changes. |
 
 | ID: ST-IGM16 | Test Type: System Test (Graphics Menu)                                    |
-|:------------|:--------------------------------------------------------------------------|
+|:-------------|:--------------------------------------------------------------------------|
 | Test Name   | GraphicsMenu_ResolutionSelectorOptionsAreExpected                                          |
 | Requirement | FR-M7                                                                     |
 | Description | Checks that the options of the resolution selector in the in-game Graphics menu are the expected values (1920x1080, 1280x720). |
 
 | ID: ST-IGM17 | Test Type: System Test (Graphics Menu)                                    |
-|:------------|:--------------------------------------------------------------------------|
+|:-------------|:--------------------------------------------------------------------------|
 | Test Name   | GraphicsMenu_ResolutionSelectorWorks                                          |
 | Requirement | FR-M7                                                                     |
 | Description | Checks the functionality of the resolution selector in the in-game Graphics menu. Checks that when the selection is changed, the game's resolution changes. |
 
 | ID: ST-IGM18 | Test Type: System Test (Audio Menu)                                    |
-|:------------|:--------------------------------------------------------------------------|
+|:-------------|:--------------------------------------------------------------------------|
 | Test Name   | AudioMenu_ElementsAreActive                                          |
 | Requirement | FR-M7                                                                     |
 | Description | Checks that all element(s) (volume selector) are present and active on the in-game Audio menu. |
 
 | ID: ST-IGM19 | Test Type: System Test (Audio Menu)                                    |
-|:------------|:--------------------------------------------------------------------------|
+|:-------------|:--------------------------------------------------------------------------|
 | Test Name   | AudioMenu_VolumeSliderWorks                                          |
 | Requirement | FR-M7                                                                     |
 | Description | Checks the functionality of the volume slider on the in-game Audio menu, and that the volume of the game changes as the slider is changed. |
 
 | ID: ST-IGM20 | Test Type: System Test (Audio Menu)                                    |
-|:------------|:--------------------------------------------------------------------------|
+|:-------------|:--------------------------------------------------------------------------|
 | Test Name   | AudioMenu_BackButtonWorks                                          |
 | Requirement | FR-M10                                                                     |
 | Description | Checks that the Back button on the Audio menu brings the user back to the Settings menu. |
 
 | ID: ST-IGM21 | Test Type: System Test (Network Menu)                                    |
-|:------------|:--------------------------------------------------------------------------|
+|:-------------|:--------------------------------------------------------------------------|
 | Test Name   | NetworkMenu_ElementsAreActive                                          |
 | Requirement | FR-M6                                                                     |
 | Description | Checks that the HostIp element is present and active on the in-game Network menu. |
 
 | ID: ST-IGM22 | Test Type: System Test (Network Menu)                                    |
-|:------------|:--------------------------------------------------------------------------|
+|:-------------|:--------------------------------------------------------------------------|
 | Test Name   | NetworkMenu_BackButtonWorks                                          |
 | Requirement | FR-M10                                                                     |
 | Description | Checks that the Back button on the Network menu brings the user back to the Settings menu. |
