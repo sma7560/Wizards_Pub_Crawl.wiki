@@ -700,7 +700,8 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-20       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: N/A         | Originator: Zihao Chen (Oct 18, 2018)                             |
+| PUC: N/A        | Originator: Zihao Chen (Oct 18, 2018)                             |
+| Test Case       | ST-AS3	                                                      |
 | Description     | The attackers will spawn with full HP of 100 health points.       |
 | Rationale       | This function is the enforcement of game rules and a core mechanic of the game's combat system. |
 | Fit Criterion   | When the system spawns the heroes, it will spawn them with full 100 HP. |
@@ -718,6 +719,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-22       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 16         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Test Case       | ST-AS4, ST-AS5                                                    |
 | Description     | A hero whose health has reached 0 must die.                       |
 | Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have run out of health should die. |
 | Fit Criterion   | When the health of a hero has reached 0 or below, the hero will assume a state of death. |
@@ -725,7 +727,8 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-23       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: N/A         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Test Case       | ST-AI13                                                           |
 | Description     | Upon the death of a hero, they will no longer be controllable until respawned. |
 | Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have died should not be controllable for a set amount of time. |
 | Fit Criterion   | When a hero has died, they will remain inactive and uncontrollable in the game for a set period of time. |
