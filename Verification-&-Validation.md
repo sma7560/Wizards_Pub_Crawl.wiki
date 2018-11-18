@@ -77,6 +77,65 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Requirement | FR-4                                                                           |
 | Description | Tests function GetSpeed() in CharacterMovement for expected value of 0 given a negative speed (negative case). |
 
+### Currency
+
+| ID: UT-C1   | Test Type: Unit Test (Currency)                                                          |
+|:------------|:-----------------------------------------------------------------------------------------|
+| Test Name   | Currency_GainCurrency                                                                    |
+| Requirement | FR-6, FR-30                                                                              |
+| Description | Tests the GainCurrency() function, and that heroes gain the expected amount of currency. |
+
+| ID: UT-C2   | Test Type: Unit Test (Currency)                                                          |
+|:------------|:-----------------------------------------------------------------------------------------|
+| Test Name   | Currency_UseCurrency                                                                     |
+| Requirement | FR-16, FR-24                                                                             |
+| Description | Tests the UseCurrency() function, and that heroes loses the expected amount of currency. |
+
+| ID: UT-C3   | Test Type: Unit Test (Currency)                                             |
+|:------------|:----------------------------------------------------------------------------|
+| Test Name   | StartingCurrency_ShouldReturnExpected                                       |
+| Requirement | FR-29                                                                       |
+| Description | Tests that the player starts with the expected amount of starting currency. |
+
+| ID: UT-C4   | Test Type: Unit Test (Currency)                                                    |
+|:------------|:-----------------------------------------------------------------------------------|
+| Test Name   | GetCurrency_ShouldReturnExpected                                                   |
+| Requirement | FR-57                                                                              |
+| Description | Tests the GetCurrency() function, and that it returns the expected currency value. |
+
+### Character Stats
+
+| ID: UT-CS1  | Test Type: Unit Test (Character Stats)                                             |
+|:------------|:-----------------------------------------------------------------------------------|
+| Test Name   | GetCurrentHealth_ShouldReturnExpectedPositive                                      |
+| Requirement | FR-20                                                                              |
+| Description | Tests the GetCurrentHealth() function, and that hero has the expected value of HP. |
+
+| ID: UT-CS2  | Test Type: Unit Test (Character Stats)                                             |
+|:------------|:-----------------------------------------------------------------------------------|
+| Test Name   | SetGetCurrentHealth_ShouldReturnZero                                               |
+| Requirement | N/A                                                                                |
+| Description | Tests the Set and GetCurrentHealth() function, and that setting a negative value for health will result in current health of 0. |
+
+| ID: UT-CS3  | Test Type: Unit Test (Character Stats)                                             |
+|:------------|:-----------------------------------------------------------------------------------|
+| Test Name   | TakeDamage_NoDefence_ShouldReturnExpected                                          |
+| Requirement | FR-27                                                                              |
+| Description | Tests the TakeDamage() function, and that the hero's health after taking damage is as expected. |
+
+| ID: UT-CS4  | Test Type: Unit Test (Character Stats)                                             |
+|:------------|:-----------------------------------------------------------------------------------|
+| Test Name   | TakeDamage_PositiveDefence_ShouldReturnExpected                                    |
+| Requirement | FR-27                                                                              |
+| Description | Tests the TakeDamage() function with some defence, and that the hero's health after taking damage is as expected. |
+
+### Enemy Controller
+| ID: UT-EC1  | Test Type: Unit Test (Enemy Controller)            |
+|:------------|:---------------------------------------------------|
+| Test Name   | EnemyDeathWorks                                    |
+| Requirement | N/A                                                |
+| Description | Tests the KillMe() function in EnemyController, and that the enemy object does not exist upon death. |
+
 <!------------------------------ 3. System Tests ------------------------------->
 
 ## System Test Description
@@ -493,12 +552,12 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 
 | ID: ST-AS10 | Test Type: System Test (Attacker Death)                                |
 |:------------|:-----------------------------------------------------------------------|
-| Test Name   | AttackerUI_DeathWorks                                                  |
+| Test Name   | HeroStatus_DeathWorks                                                  |
 | Requirement | FR-22                                                                  |
 | Description | Checks that the hero dies after x amount of time of being knocked out. |
 
 | ID: ST-AS11 | Test Type: System Test (Attacker Respawn)                           |
 |:------------|:--------------------------------------------------------------------|
-| Test Name   | AttackerUI_RespawnWorks                                             |
+| Test Name   | HeroStatus_RespawnWorks                                             |
 | Requirement | FR-24                                                               |
 | Description | Checks that the hero respawns after x amount of time of being dead. |
