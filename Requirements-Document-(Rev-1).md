@@ -1088,7 +1088,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-M5       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 48         | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Test Cases      | ST-M5, ST-M15                                                     |
+| Test Cases      | ST-M5, ST-M15, ST-IGM4                                            |
 | Description     | The system shall display the current system configuration setting and options when the player selects the "Settings" button. |
 | Rationale       | The player will need to view available configurations in order to customize the game's settings to their individual needs and tastes. |
 | Fit Criterion   | When the player accesses the settings options from the main menu or from the in-game menu or hotkey, the system configuration options will open. |
@@ -1097,6 +1097,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-M6        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 48         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Test Cases      | ST-IGM1, ST-IGM2, ST-IGM3, ST-IGM5, ST-IGM21                      |
 | Description     | The settings configuration must be accessible at any time.        |
 | Rationale       | The player will need to customize the game's settings to their individual needs at any point during gameplay. |
 | Fit Criterion   | The settings menu option will be accessible at all times either on-screen and/or through a hotkey setting that will display the settings configuration menu when selected by the player. |
@@ -1105,7 +1106,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-M7        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 48         | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Test Cases      | ST-M16, ST-M17                                                    |
+| Test Cases      | ST-M16, ST-M17, ST-IGM6, ST-IGM7, ST-IGM8, ST-IGM12, ST-IGM14, ST-IGM15, ST-IGM16, ST-IGM17, ST-IGM18, ST-IGM19 |
 | Description     | The system must allow users to change the configuration of the system. |
 | Rationale       | The player will need to customize the game's settings to their individual needs and tastes. |
 | Fit Criterion   | After the player has accessed and changed the configurations in the settings options, the system will apply the new changes accordingly. |
@@ -1123,7 +1124,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-M9       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 46, 47     | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Test Cases      | ST-M6                                                             |
+| Test Cases      | ST-M6, ST-IGM11                                                   |
 | Description     | The system must terminate when the player selects the "Quit" button. |
 | Rationale       | The system should allow users to exit when desired. The availability of the option will also help in protecting the integrity of the current game's status and its files. |
 | Fit Criterion   | When players select the "Quit" option from the menu, the game will safely exit. |
@@ -1132,7 +1133,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-M10      | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 46, 47     | Originator: Susan Yuen (Nov 16, 2018)                             |
-| Test Cases      | ST-M8, ST-M10, ST-M12, ST-M14                                     |
+| Test Cases      | ST-M8, ST-M10, ST-M12, ST-M14, ST-IGM9, ST-IGM10, ST-IGM13, ST-IGM20, ST-IGM22 |
 | Description     | The system must allow the user to return to the previous menu on any menu screen that is not the main menu. |
 | Rationale       | The system should allow users to go back to the previous menu when desired so that they may perform other desired actions that may not be on the current menu screen. |
 | Fit Criterion   | When players select the "Back" option from the menu, the game will return to the previous menu screen. |
