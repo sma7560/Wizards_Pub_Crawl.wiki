@@ -642,3 +642,55 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Test Name   | MonsterDies_HeroGainsCurrency                                       |
 | Requirement | FR-6                                                                |
 | Description | Checks that hero has gained currency upon defeating a monster.      |
+
+### Defender Pre-phase
+
+| ID: ST-DP1  | Test Type: System Test (Defender Pre-phase)                         |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | StartingCurrency_IsExpected                                         |
+| Requirement | FR-29                                                               |
+| Description | Checks that the defender is given the expected starting currency at the beginning of the pre-phase. |
+
+| ID: ST-DP2  | Test Type: System Test (Defender Pre-phase)                         |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | PurchaseCards_Successful                                            |
+| Requirement | FR-30, FR-32                                                        |
+| Description | Checks that the defender can purchase cards from the card shop if they have enough currency. |
+
+| ID: ST-DP3  | Test Type: System Test (Defender Pre-phase)                         |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | PurchaseCards_Failure_NotEnoughCurrency                             |
+| Requirement | FR-32                                                               |
+| Description | Checks that the defender cannot purchase cards from the card shop if they do not have enough currency. |
+
+### Defender State
+
+| ID: ST-DS1  | Test Type: System Test (Defender Initialization)                             |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | Initialization_DefenderCameraInstantiated                           |
+| Requirement | FR-41, FR-46                                                        |
+| Description | Checks that the defender camera is instantiated when defender mode starts. |
+
+| ID: ST-DS2  | Test Type: System Test (Defender Initialization)                             |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | Initialization_DefenderUIInstantiated                           |
+| Requirement | FR-43, FR-44                                                        |
+| Description | Checks that the Defender UI is instantiated when defender mode starts. |
+
+| ID: ST-DS3  | Test Type: System Test (Defender UI)                             |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | DefenderUI_ElementsAreActive                           |
+| Requirement | FR-43, FR-44                                                        |
+| Description | Checks that all elements (currency, energy, cards, minimap) are present in the Defender UI. |
+
+| ID: ST-DS4  | Test Type: System Test (Defender UI)                             |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | DefenderUI_Energy_StartingEnergyIsMax                           |
+| Requirement | FR-44                                                        |
+| Description | Checks that the starting energy is equal to the max value when first launching defender mode. |
+
+| ID: ST-DS5  | Test Type: System Test (Defender UI)                             |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | DefenderUI_Cards_8CardsPresent                           |
+| Requirement | FR-31                                                        |
+| Description | Checks that there are 8 cards present in the Defender UI. |
