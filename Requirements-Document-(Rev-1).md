@@ -569,6 +569,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-3        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Test Cases      | UT-MM3, UT-MM4                                                    |
 | Description     | The number of heroes in the game must be 3.                       |
 | Rationale       | In order to have a sense of co-operation within the attacking party and to realistically and fairly achieve the attacker's objectives, 3 heroes should be present in the game. |
 | Fit Criterion   | There will always be 3 heroes active and present in the game at all times. |
@@ -622,7 +623,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-9        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 21         | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Test Case       | ST-AS2, ST-AS6, ST-AS7                                            |
+| Test Case       | UT-HC2, ST-AS2, ST-AS6, ST-AS7                                    |
 | Description     | The system must be able to display the objectives list for the attackers. |
 | Rationale       | The objective list is necessary to help reinforce the player's goal. |
 | Fit Criterion   | The objectives list will always be on-screen during gameplay when in effect.  |
@@ -631,7 +632,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-10       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 11         | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Test Case       | ST-AS2, ST-AS6, ST-AS8                                            |
+| Test Case       | UT-HC2, ST-AS2, ST-AS6, ST-AS8                                            |
 | Description     | The system must always display the equipped skills of the hero.   |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players need to know the equipped skills they have to be aware of their possible next actions and to aid in their decision making. |
 | Fit Criterion   | All equipped skills of the currently controlled hero will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
@@ -640,7 +641,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-11       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 11         | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Test Case       | ST-AS2, ST-AS6, ST-AS9                                            |
+| Test Case       | UT-HC2, ST-AS2, ST-AS6, ST-AS9                                            |
 | Description     | The system must be able to display the cool-down time of the hero's equipped skills. |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players must be aware of the status of their equipped skills in order to know which actions are available to them at the moment. |
 | Fit Criterion   | All equipped skills of the currently controlled hero with their cool-down status will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
@@ -658,7 +659,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-14       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 12         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Cases       | ST-AI20                                            |
+| Test Cases       | UT-AM2, ST-AI20                                            |
 | Description     | The attacker player must be allowed to unlock new skills of their hero. |
 | Rationale       | New skills are an essential component of character progression in the game. |
 | Fit Criterion   | When the attacker player selects to unlock a new skill from the skill bank and the controlled hero meets the requirements to unlock the new skill, the required resources will be consumed, the wanted skill will be unlocked, and it will become equipable to the hero. |
@@ -685,7 +686,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-17       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Cases       | UT-AM1                                            |
+| Test Cases       | UT-AM1, UT-AM2, UT-AM3                                            |
 | Description     | The hero must be able to equip up to 4 available skills.          |
 | Rationale       | The hero should have an upper limit on the amount of skills they can currently equip in order to limit their skill usage in game and ensure fairness. |
 | Fit Criterion   | The attacker player can drag skills from the skill bank window to the on-screen skill display in order to equip them to the currently controlled hero. The on-screen skill display will only show 4 icons, and hold up to a maximum of 4 skills at a time. |
@@ -703,7 +704,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-19       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 4          | Originator: Thien Trandinh (Oct 15, 2018)                         |
-| Test Case       | ST-AI6, ST-AI17, ST-AI18, ST-AI9	                              |
+| Test Case       | UT-AM4, ST-AI6, ST-AI17, ST-AI18, ST-AI9	                      |
 | Description     | The hero must be able to perform their equipped skill moves.      |
 | Rationale       | The players must be able to use the skills they selected for their hero. These skills are necessary to give the players a sense of character customization and individuality to each hero, as well as to use the skill's utility and power to help them achieve their objective. |
 | Fit Criterion   | Upon the attacker player pressing a hotkey set to a skill, the currently controlled hero will perform the respective skill. |
@@ -730,7 +731,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-22       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 16         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Case       | ST-AS4, ST-AS5, ST-AS10, ST-C5                                    |
+| Test Case       | UT-HC1, ST-AS4, ST-AS5, ST-AS10, ST-C5                            |
 | Description     | A hero whose health has reached 0 must die.                       |
 | Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have run out of health should die. |
 | Fit Criterion   | When the health of a hero has reached 0 or below, the hero will assume a state of death. |
@@ -739,7 +740,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-23       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Case       | ST-AI13, ST-AI19                                                  |
+| Test Case       | UT-HC1, ST-AI13, ST-AI19                                          |
 | Description     | Upon the death of a hero, they will no longer be controllable until respawned. |
 | Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have died should not be controllable for a set amount of time. |
 | Fit Criterion   | When a hero has died, they will remain inactive and uncontrollable in the game for a set period of time. |
@@ -766,7 +767,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-26       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Case       | ST-AS1                                                            |
+| Test Case       | UT-HC2, ST-AS1                                                    |
 | Description     | The attacker players will have a limited field of vision.         |
 | Rationale       | In order to incite a sense of mystery and ensure fairness between the attacker and defender sides, the attacker players should have a limited view of the map surrounding their hero's location. |
 | Fit Criterion   | The field of the view for the attacker player will consist of a cone directly in front of the controlled hero. |
@@ -775,7 +776,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-27       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Zihao Chen (Oct 18, 2018)                             |
-| Test Case       | UT-CS3, UT-CS4, ST-C1, ST-C8                                      |
+| Test Case       | UT-CS3, UT-CS4, UT-CC1, ST-C1, ST-C8                              |
 | Description     | The heroes will lose HP when injured by an obstacle.              |
 | Rationale       | This function is the enforcement of game rules and a core mechanic of the game. |
 | Fit Criterion   | When a malicious obstacle affects a hero, the hero will lose a predetermined amount of HP associated with the damage that the obstacles does. |
@@ -785,7 +786,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-28       | Type: Functional (Defender - Mechanics)                        |
 |:----------------|:---------------------------------------------------------------|
 | PUC: N/A        | Originator: Zihao Chen (Oct 18, 2018)                          |
-| Test Cases      | ST-C7                                                          |
+| Test Cases      | ST-C7, UT-CC1                                                  |
 | Description     | The defender boss will lose health from the heroes' attacks during the final boss phase. |
 | Rationale       | This function is an enforcement of game rules and a core mechanic of the combat system. |
 | Fit Criterion   | Upon heroes' hits on the defender boss, the defender will lose HP relative to the damage done by the heroes' attacks. |
@@ -869,7 +870,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-37      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 29        | Originator: Thien Trandinh (Oct 15, 2018)                    |
-| Test Cases    | ST-DI2, ST-DI3                                 |
+| Test Cases    | UT-DC1, ST-DI2, ST-DI3                                 |
 | Description   | A defender's minion card will spawn an enemy/enemies.        |
 | Rationale     | The purpose of a minion card is to spawn an enemy that defends to the dungeon and attacks the attackers. |
 | Fit Criterion | Upon use of a minion card, the system will spawn the corresponding entity/entities in the game world with their proper programming and AI to follow and/or attack the attackers. |
@@ -878,7 +879,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-38      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 30    | Originator: Thien Trandinh (Oct 15, 2018)                    |
-| Test Cases    | ST-DI4                                 |
+| Test Cases    | UT-DC2, ST-DI4                                 |
 | Description   | A trap card will spawn some kind of trap to hinder the attackers. |
 | Rationale     | The purpose of a trap card is to spawn a trap that hinders the attackers, therefore it should act as expected. |
 | Fit Criterion | Upon use of a trap card, the system will spawn the corresponding trap in the game world with its proper programming that hinders the attackers. |
@@ -1006,7 +1007,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-52       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 29         | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Test Cases      | ST-DI2                                                            |
+| Test Cases      | UT-DC1, ST-DI2                                                            |
 | Description     | The system shall be able to spawn minions.                        |
 | Rationale       | Minions are a necessary component of the combat mechanics of the game, and an essential strategical tool for the defender. |
 | Fit Criterion   | The system will spawn minions as directed by the defender according to previously scripted quantity and attributes. |
@@ -1034,7 +1035,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-55       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 3, 4, 5, 20   | Originator: Susan Yuen (Oct 15, 2018)                          |
-| Test Cases      | UT-CS3, UT-CS4, ST-C3, ST-C7, ST-C8                               |
+| Test Cases      | UT-CS3, UT-CS4, UT-CC1, ST-C3, ST-C7, ST-C8                       |
 | Description     | The system shall correctly apply damage to affected characters upon an attack. |
 | Rationale       | Damage is an essential component of combat mechanics, and will need to be properly applied to affected characters in order to assume fairness. |
 | Fit Criterion   | The system will analyze attacks performed in the game and apply the correct damage done by depleting the health of affected characters in accordance. |
