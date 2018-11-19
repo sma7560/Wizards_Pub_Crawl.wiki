@@ -409,7 +409,7 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Requirement | FR-2                                                                 |
 | Description | Checks that attackers can select their appearance from a list of presets during the pre-phase. |
 
-### Attacker Character Input
+### Attacker Input
 
 | ID: ST-AI1  | Test Type: System Test (Character Movement)                                                    |
 |:------------|:-----------------------------------------------------------------------------------------------|
@@ -651,17 +651,67 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Requirement | FR-29                                                               |
 | Description | Checks that the defender is given the expected starting currency at the beginning of the pre-phase. |
 
-| ID: ST-DP2  | Test Type: System Test (Defender Pre-phase)                         |
+| ID: ST-DP2  | Test Type: System Test (Purchase Cards)                             |
 |:------------|:--------------------------------------------------------------------|
 | Test Name   | PurchaseCards_Successful                                            |
 | Requirement | FR-30, FR-32                                                        |
 | Description | Checks that the defender can purchase cards from the card shop if they have enough currency. |
 
-| ID: ST-DP3  | Test Type: System Test (Defender Pre-phase)                         |
+| ID: ST-DP3  | Test Type: System Test (Purchase Cards)                             |
 |:------------|:--------------------------------------------------------------------|
 | Test Name   | PurchaseCards_Failure_NotEnoughCurrency                             |
 | Requirement | FR-32                                                               |
 | Description | Checks that the defender cannot purchase cards from the card shop if they do not have enough currency. |
+
+| ID: ST-DP4  | Test Type: System Test (Purchase Cards)                             |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | PurchaseBossEffectCard_EffectIsApplied                              |
+| Requirement | FR-36, FR-40                                                        |
+| Description | Checks that the upon purchase of a boss effect card, the card's effect takes place on the boss character. |
+
+### Defender Input
+
+| ID: ST-DI1  | Test Type: System Test (Cards)                             |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | Cards_DraftDeckWorks                              |
+| Requirement | FR-31                                                        |
+| Description | Checks the functionality of selecting cards to draft a deck, and that the cards selected stay in the deck. |
+
+| ID: ST-DI2  | Test Type: System Test (Minion Cards)                             |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | MinionCard_SpawnsMinonsOnUse                              |
+| Requirement | FR-36, FR-37                                                        |
+| Description | Checks the functionality of using a minion card, and that minions spawn upon use. |
+
+| ID: ST-DI3  | Test Type: System Test (Minion Cards)                             |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | MinionCard_SpawnedMinionsAreAtFullHp                              |
+| Requirement | FR-37                                                        |
+| Description | Checks that minions are at full health upon spawn. |
+
+| ID: ST-DI4  | Test Type: System Test (Trap Cards)                             |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | TrapCard_SpawnsTrapsOnUse                              |
+| Requirement | FR-36, FR-38                                                        |
+| Description | Checks the functionality of using a trap card, and that traps spawn upon use. |
+
+| ID: ST-DI5  | Test Type: System Test (Curse Cards)                             |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | CurseCard_ActivatesCurseOnUse                              |
+| Requirement | FR-36, FR-39                                                        |
+| Description | Checks the functionality of using a curse card, and that the curse activates upon use. |
+
+| ID: ST-DI6  | Test Type: System Test (Cards)                             |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | CardUse_Failure_NoEnergy                              |
+| Requirement | FR-45                                                        |
+| Description | Checks that card use is not possible if the defender does not have enough energy to use the card. |
+
+| ID: ST-DI7  | Test Type: System Test (Defender Camera)                             |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | DefenderCamera_MovesUponInput                              |
+| Requirement | FR-42                                                        |
+| Description | Checks the functionality of the defender camera, and that is moveable with player input. |
 
 ### Defender State
 
