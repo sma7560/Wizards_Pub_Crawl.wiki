@@ -32,6 +32,8 @@ The system tests are written to test user scenarios, as well as to test function
 4. Select "Edit Mode" from the Test Runner and select "Run All" to run all the unit tests.
 5. Select "Play Mode" from the Test Runner and select "Run All" to run all the system tests.
 
+Note that if Unity freezes (especially on Defender tests), it is likely because the scene hasn't had enough time to load yet. At the top of the problematic unit test scripts, timeToWait may need to be increased, or the problematic test will need to be run individually (select the problematic test and press "Run Selected").
+
 ### Test Location
 Automated test scripts are located under "Assets > Tests". The tests are further broken down into two folders, where unit tests are located in the "Editor" folder and system tests are located in the "PlayModeTests" folder. Unit tests must be placed in the "Editor" folder in order for Unity to recognize them as Edit Mode tests.
 
