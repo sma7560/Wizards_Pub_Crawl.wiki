@@ -658,7 +658,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-14       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 12         | Originator: Susan Yuen (Oct 15, 2018)                             |
- Test Cases       | ST-AI20                                            |
+| Test Cases       | ST-AI20                                            |
 | Description     | The attacker player must be allowed to unlock new skills of their hero. |
 | Rationale       | New skills are an essential component of character progression in the game. |
 | Fit Criterion   | When the attacker player selects to unlock a new skill from the skill bank and the controlled hero meets the requirements to unlock the new skill, the required resources will be consumed, the wanted skill will be unlocked, and it will become equipable to the hero. |
@@ -667,6 +667,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-15       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A      | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Test Cases       | UT-SK1                                            |
 | Description     | Each skill must have an associated tier number describing its strength. |
 | Rationale       | Tiered skills help incite a better sense of progression, as higher tiered skills result in more powerful skills. As the game progresses, heroes feel that they become stronger by unlocking higher tiered skills. |
 | Fit Criterion   | Each skill will have a predetermined associated tier number attached to it relating to its associated strength. This tier information will be visible in the skill bank. |
@@ -684,6 +685,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-17       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Test Cases       | UT-AM1                                            |
 | Description     | The hero must be able to equip up to 4 available skills.          |
 | Rationale       | The hero should have an upper limit on the amount of skills they can currently equip in order to limit their skill usage in game and ensure fairness. |
 | Fit Criterion   | The attacker player can drag skills from the skill bank window to the on-screen skill display in order to equip them to the currently controlled hero. The on-screen skill display will only show 4 icons, and hold up to a maximum of 4 skills at a time. |
