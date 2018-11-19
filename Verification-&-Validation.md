@@ -153,6 +153,26 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Requirement | FR-17                                        |
 | Description | Checks that there are a max of 4 skills equipped. |
 
+### Cards
+
+| ID: UT-CA1  | Test Type: Unit Test (Cards)                           |
+|:------------|:-------------------------------------------------------|
+| Test Name   | CardMustHaveCost                                       |
+| Requirement | FR-33                                                  |
+| Description | Check that all cards have an associated currency cost. |
+
+| ID: UT-CA2  | Test Type: Unit Test (Cards)                           |
+|:------------|:-------------------------------------------------------|
+| Test Name   | CardMustHaveTier                                       |
+| Requirement | FR-34                                                  |
+| Description | Check that all cards have an associated tier indicating its strength. |
+
+| ID: UT-CA3  | Test Type: Unit Test (Cards)                           |
+|:------------|:-------------------------------------------------------|
+| Test Name   | CardMustBeOfTypesAvailable                             |
+| Requirement | FR-35                                                  |
+| Description | Check that all cards pertain to the types minion, trap, curse, or boss effect. |
+
 <!------------------------------ 3. System Tests ------------------------------->
 
 ## System Test Description
