@@ -141,7 +141,7 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 
 | ID: UT-SK1  | Test Type: Unit Test (Skills)                |
 |:------------|:---------------------------------------------|
-| Test Name   | SkillsShouldHaveTiers                        |
+| Test Name   | Skills_SkillsMustHaveTier                    |
 | Requirement | FR-15                                        |
 | Description | Checks that all skills have associated tier. |
 
