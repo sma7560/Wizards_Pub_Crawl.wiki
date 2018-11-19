@@ -815,7 +815,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-31      | Type: Functional (Defender - Deck Mechanics)                |
 | :--------------| :-----------------------------------------------------------|
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                   |
-| Test Cases     | ST-DS5                                                      |
+| Test Cases     | ST-DI1, ST-DS5                                              |
 | Description    | The player will be able to draft a deck of 8 cards that can be used to defend against the attackers. |
 | Rationale      | The means of defense against attackers is a deck of cards, which needs to be made available to the defender. This is a core mechanic to the defender gameplay. |
 | Fit Criterion  | The system will present options of cards to the defender, and the defender will be able to draft a deck of 8 cards by picking from the available cards. |
@@ -856,6 +856,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-36      | Type: Functional (Defender - Deck Mechanics)  |
 | :------------ | :--------------------------------------------- |
 | PUC: 24, 26   | Originator: Thien Trandinh (Oct 15, 2018)      |
+| Test Cases    | ST-DP4, ST-DI2, ST-DI4, ST-DI5                 |
 | Description   | Each defender's card must have some effect.    |
 | Rationale     | In order to give the defender a well-rounded experience, every card they use should have some visible effect so that they do not feel cheated when using a resource. |
 | Fit Criterion | Every card in the game will produce a visible or audible effect upon use and will affect the game world in some way, either through altering or adding to the game world, or changing a statistic in the game. |
@@ -864,6 +865,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-37      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 29        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Test Cases    | ST-DI2, ST-DI3                                 |
 | Description   | A defender's minion card will spawn an enemy/enemies.        |
 | Rationale     | The purpose of a minion card is to spawn an enemy that defends to the dungeon and attacks the attackers. |
 | Fit Criterion | Upon use of a minion card, the system will spawn the corresponding entity/entities in the game world with their proper programming and AI to follow and/or attack the attackers. |
@@ -872,6 +874,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-38      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 30    | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Test Cases    | ST-DI4                                 |
 | Description   | A trap card will spawn some kind of trap to hinder the attackers. |
 | Rationale     | The purpose of a trap card is to spawn a trap that hinders the attackers, therefore it should act as expected. |
 | Fit Criterion | Upon use of a trap card, the system will spawn the corresponding trap in the game world with its proper programming that hinders the attackers. |
@@ -880,6 +883,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-39      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 33, 34  | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Test Cases    | ST-DI5                                 |
 | Description   | A curse will cause an on-going debilitating effect that hinders the attackers for a set duration. |
 | Rationale     | The purpose of a curse card is guarantee a negative effect on the attackers, thus it should act as expected. |
 | Fit Criterion | Upon use of a curse card, the system will update the game statistics in order to reflect the effects of the curse card, and will show a visible or audible effect showing that the card's actions have taken place. |
@@ -888,6 +892,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-40      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 4        | Originator: Zihao Chen (Oct 18, 2018)                    |
+| Test Cases    | ST-DP4                                         |
 | Description   | A boss effect card will have some effect on the final boss character of the defender for the final boss phase.  |
 | Rationale     | In order to personalize defender gameplay and their final boss phase, this requirement is necessary. |
 | Fit Criterion | When the defender owns a boss effect card, their final boss character will gain the effect associated with the card, which can be either buffs to the boss or a new skill. |
@@ -907,6 +912,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-42      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 27        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Test Cases    | ST-DI7                                 |
 | Description   | The defender must be able to move camera view around the game map. |
 | Rationale     | The defender should be allowed to check the current status of the game map at all times, as it is important information to the defender. |
 | Fit Criterion | When the defender moves their cursor to the edge of their screen, the camera will move at a constant speed towards the direction the cursor is at. When the defender moves the cursor away from the edge of the screen, the camera will stop moving. |
@@ -933,6 +939,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-45     | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 22        | Originator: Zihao Chen (Oct 12, 2018)                        |
+| Test Cases    | ST-DI6                                 |
 | Description   | The system must only allow a defender's card to be used when the necessary energy is available. |
 | Rationale     | To ensure fair gameplay, the use of defender cards must be limited to a reasonable interval. |
 | Fit Criterion | When the defender attempts to use a card and the amount of available energy is sufficient for the card's cost, the system will consume the necessary amount of energy and perform the card's effects in the game. |
