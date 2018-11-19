@@ -643,6 +643,18 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Requirement | FR-6                                                                |
 | Description | Checks that hero has gained currency upon defeating a monster.      |
 
+| ID: ST-C7   | Test Type: System Test (Boss Combat)                                |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | BossTakesDamageFromHero                                             |
+| Requirement | FR-28                                                               |
+| Description | Checks that boss HP has decreased when attacked by the hero.        |
+
+| ID: ST-C8   | Test Type: System Test (Trap)                          |
+|:------------|:-------------------------------------------------------|
+| Test Name   | HeroTakesDamageFromTrap                                |
+| Requirement | FR-27                                                  |
+| Description | Checks that hero HP decreases when stepping on a trap. |
+
 ### Defender Pre-phase
 
 | ID: ST-DP1  | Test Type: System Test (Defender Pre-phase)                         |
@@ -669,7 +681,7 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Requirement | FR-36, FR-40                                                        |
 | Description | Checks that the upon purchase of a boss effect card, the card's effect takes place on the boss character. |
 
-### Defender Input
+### Defender Dungeon Input
 
 | ID: ST-DI1  | Test Type: System Test (Cards)                             |
 |:------------|:--------------------------------------------------------------------|
@@ -713,7 +725,7 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Requirement | FR-42                                                        |
 | Description | Checks the functionality of the defender camera, and that is moveable with player input. |
 
-### Defender State
+### Defender Dungeon State
 
 | ID: ST-DS1  | Test Type: System Test (Defender Initialization)                             |
 |:------------|:--------------------------------------------------------------------|
@@ -744,3 +756,47 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Test Name   | DefenderUI_Cards_8CardsPresent                           |
 | Requirement | FR-31                                                        |
 | Description | Checks that there are 8 cards present in the Defender UI. |
+
+### Defender Boss Input
+
+| ID: ST-DB1  | Test Type: System Test (Defender Boss)                               |
+|:------------|:---------------------------------------------------------------------|
+| Test Name   | MovesAlongXAxis_Right                                                |
+| Requirement | FR-47                                                                |
+| Description | Checks functionality of character movement along the x-axis (right). |
+
+| ID: ST-DB2  | Test Type: System Test (Defender Boss)                               |
+|:------------|:---------------------------------------------------------------------|
+| Test Name   | MovesAlongXAxis_Left                                                 |
+| Requirement | FR-47                                                                |
+| Description | Checks functionality of character movement along the x-axis (left).  |
+
+| ID: ST-DB3  | Test Type: System Test (Defender Boss)                             |
+|:------------|:-------------------------------------------------------------------|
+| Test Name   | MovesAlongZAxis_Up                                                 |
+| Requirement | FR-47                                                              |
+| Description | Checks functionality of character movement along the z-axis (up).  |
+
+| ID: ST-DB4  | Test Type: System Test (Defender Boss)                               |
+|:------------|:---------------------------------------------------------------------|
+| Test Name   | MovesAlongZAxis_Down                                                 |
+| Requirement | FR-47                                                                |
+| Description | Checks functionality of character movement along the z-axis (down).  |
+
+| ID: ST-DB5  | Test Type: System Test (Defender Boss)                               |
+|:------------|:---------------------------------------------------------------------|
+| Test Name   | PerformBasicAttack                                                   |
+| Requirement | FR-48                                                                |
+| Description | Checks functionality of boss basic attack, and that a basic attack is performed when space is pressed. |
+
+| ID: ST-DB6  | Test Type: System Test (Defender Boss)                           |
+|:------------|:-----------------------------------------------------------------|
+| Test Name   | PerformSkill_1                                                   |
+| Requirement | FR-49                                                            |
+| Description | Checks functionality of boss skill casting for key 1, and when 1 is pressed, equipped skill is performed. |
+
+| ID: ST-DB7  | Test Type: System Test (Defender Boss)                           |
+|:------------|:-----------------------------------------------------------------|
+| Test Name   | PerformSkill_2                                                   |
+| Requirement | FR-49                                                            |
+| Description | Checks functionality of boss skill casting for key 2, and when 2 is pressed, equipped skill is performed. |
