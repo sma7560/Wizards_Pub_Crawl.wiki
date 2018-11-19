@@ -153,6 +153,24 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Requirement | FR-17                                        |
 | Description | Checks that there are a max of 4 skills equipped. |
 
+| ID: UT-AM2  | Test Type: Unit Test (Ability Manager)       |
+|:------------|:---------------------------------------------|
+| Test Name   | SwapSkills_EquippedSkillsChangeAsExpected          |
+| Requirement | FR-14, FR-17                                        |
+| Description | Checks the functionality of the SwapSkills() function, and that the equipped skills change to the swapped skill. Checks for each skill equip slot. |
+
+| ID: UT-AM3  | Test Type: Unit Test (Ability Manager)       |
+|:------------|:---------------------------------------------|
+| Test Name   | EquipSkill_EquippedSkillsChangeAsExpected          |
+| Requirement | FR-17                                        |
+| Description | Checks the functionality of the EquipSkill() function, and that the equipped skills change accordingly. Checks for each skill equip slot. |
+
+| ID: UT-AM4  | Test Type: Unit Test (Ability Manager)       |
+|:------------|:---------------------------------------------|
+| Test Name   | CastSkill_EquippedSkillsAreCast          |
+| Requirement | FR-19                                        |
+| Description | Checks the functionality of the CastSkill() function, and that the specified skill is cast. |
+
 ### Cards
 
 | ID: UT-CA1  | Test Type: Unit Test (Cards)                           |
@@ -172,6 +190,68 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Test Name   | CardMustBeOfTypesAvailable                             |
 | Requirement | FR-35                                                  |
 | Description | Check that all cards pertain to the types minion, trap, curse, or boss effect. |
+
+### Character Combat
+
+| ID: UT-CC1  | Test Type: Unit Test (Character Combat)                 |
+|:------------|:-------------------------------------------------------|
+| Test Name   | Attack_AttacksTarget_TargetTakesDamage                 |
+| Requirement | FR-27, FR-28, FR-55                                    |
+| Description | Checks the functionality of the Attack(target) method, and that the targeted object takes damage. |
+
+### Hero Controller
+
+| ID: UT-HC1  | Test Type: Unit Test (Hero Controller)                  |
+|:------------|:-------------------------------------------------------|
+| Test Name   | KillMe_HeroObjectIsDestroyed                 |
+| Requirement | FR-22, FR-23                                    |
+| Description | Checks the functionality of the KillMe() method, and that the hero GameObject is destroyed. |
+
+| ID: UT-HC2  | Test Type: Unit Test (Hero Controller)                  |
+|:------------|:-------------------------------------------------------|
+| Test Name   | Start_PropertiesCorrectlyInitialized                 |
+| Requirement | FR-26, FR-9, FR-10, FR-11, FR-22                                    |
+| Description | Checks that all properties are correctly initialized when HeroController is started. Properties include Rigidbody, CharacterStats, CharacterCombat, Transform, Hero Camera, Attacker UI, and setting KnockedOut status to false. |
+
+### Defender Controller
+
+| ID: UT-DC1  | Test Type: Unit Test (Defender Controller)                  |
+|:------------|:-------------------------------------------------------|
+| Test Name   | SpawnMonster_SpawnsMonsterObject                 |
+| Requirement | FR-37, FR-52                                    |
+| Description | Checks the functionality of the SpawnMonster() method, and that a monster object is spawned. |
+
+| ID: UT-DC2  | Test Type: Unit Test (Defender Controller)                  |
+|:------------|:-------------------------------------------------------|
+| Test Name   | SpawnTrap_SpawnsTrapObject                 |
+| Requirement | FR-38                                    |
+| Description | Checks the functionality of the SpawnTrap() method, and that a trap object is spawned. |
+
+### Match Manager
+
+| ID: UT-MM1  | Test Type: Unit Test (Match Manager)                  |
+|:------------|:-------------------------------------------------------|
+| Test Name   | AddDefender_ShouldReturnTrue                 |
+| Requirement | N/A                                    |
+| Description | Tests the AddDefender() function in MatchManager, and that it returns the expected value. |
+
+| ID: UT-MM2  | Test Type: Unit Test (Match Manager)                  |
+|:------------|:-------------------------------------------------------|
+| Test Name   | AddDefender_ShouldReturnFalse                 |
+| Requirement | N/A                                    |
+| Description | Tests the AddDefender() function in MatchManager, and that it returns the expected value. |
+
+| ID: UT-MM3  | Test Type: Unit Test (Match Manager)                  |
+|:------------|:-------------------------------------------------------|
+| Test Name   | AddAttacker_ShouldReturnTrue                 |
+| Requirement | FR-3                                    |
+| Description | Tests the AddAttacker() function in MatchManager, and that attackers can be added if there are currently less than 3. |
+
+| ID: UT-MM4  | Test Type: Unit Test (Match Manager)                  |
+|:------------|:-------------------------------------------------------|
+| Test Name   | AddAttacker_ShouldReturnFalse                 |
+| Requirement | FR-3                                    |
+| Description | Tests the AddAttacker() function in MatchManager, and that additional attackers cannot be added if there are already 3. |
 
 <!------------------------------ 3. System Tests ------------------------------->
 
