@@ -120,13 +120,13 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | ID: UT-CS3  | Test Type: Unit Test (Character Stats)                                             |
 |:------------|:-----------------------------------------------------------------------------------|
 | Test Name   | TakeDamage_NoDefence_ShouldReturnExpected                                          |
-| Requirement | FR-27                                                                              |
+| Requirement | FR-27, FR-54, FR-55                                                                |
 | Description | Tests the TakeDamage() function, and that the hero's health after taking damage is as expected. |
 
 | ID: UT-CS4  | Test Type: Unit Test (Character Stats)                                             |
 |:------------|:-----------------------------------------------------------------------------------|
 | Test Name   | TakeDamage_PositiveDefence_ShouldReturnExpected                                    |
-| Requirement | FR-27                                                                              |
+| Requirement | FR-27, FR-54, FR-55                                                                |
 | Description | Tests the TakeDamage() function with some defence, and that the hero's health after taking damage is as expected. |
 
 ### Enemy Controller
@@ -488,19 +488,19 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | ID: ST-AI10 | Test Type: System Test (Character Items)                                                              |
 |:------------|:------------------------------------------------------------------------------------------------------|
 | Test Name   | UseItem_Q                                                                                             |
-| Requirement | FR-21                                                                                                 |
+| Requirement | FR-21, FR-56                                                                                          |
 | Description | Checks functionality of hero item usage for key Q, and that when Q is pressed, equipped item is used. |
 
 | ID: ST-AI11 | Test Type: System Test (Character Items)                                                              |
 |:------------|:------------------------------------------------------------------------------------------------------|
 | Test Name   | UseItem_E                                                                                             |
-| Requirement | FR-21                                                                                                 |
+| Requirement | FR-21, FR-56                                                                                          |
 | Description | Checks functionality of hero item usage for key E, and that when E is pressed, equipped item is used. |
 
 | ID: ST-AI12 | Test Type: System Test (Character Items)                                                              |
 |:------------|:------------------------------------------------------------------------------------------------------|
 | Test Name   | UseItem_R                                                                                             |
-| Requirement | FR-21                                                                                                 |
+| Requirement | FR-21, FR-56                                                                                          |
 | Description | Checks functionality of hero item usage for key R, and that when R is pressed, equipped item is used. |
 
 | ID: ST-AI13 | Test Type: System Test (Character Movement)                              |
@@ -593,7 +593,7 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 |:------------|:---------------------------------------------------------------------------|
 | Test Name   | AttackerUI_ElementsAreActive                                               |
 | Requirement | FR-9, FR-10, FR-11                                                         |
-| Description | Checks that all elements are present on the Attacker UI (skills, HP, items, game status, objectives list). |
+| Description | Checks that all elements are present on the Attacker UI (skills, HP, items, game status, objectives list, current currency). |
 
 | ID: ST-AS7  | Test Type: System Test (Attacker UI - Objectives)                          |
 |:------------|:---------------------------------------------------------------------------|
@@ -642,7 +642,7 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | ID: ST-C3   | Test Type: System Test (Combat)                                     |
 |:------------|:--------------------------------------------------------------------|
 | Test Name   | MonsterTakesDamageFromHero                                          |
-| Requirement | N/A                                                                 |
+| Requirement | FR-55                                                               |
 | Description | Checks that enemy HP has decreased when attacked by the hero. |
 
 | ID: ST-C4   | Test Type: System Test (Combat)                                     |
@@ -666,14 +666,20 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | ID: ST-C7   | Test Type: System Test (Boss Combat)                                |
 |:------------|:--------------------------------------------------------------------|
 | Test Name   | BossTakesDamageFromHero                                             |
-| Requirement | FR-28                                                               |
+| Requirement | FR-28, FR-55                                                        |
 | Description | Checks that boss HP has decreased when attacked by the hero.        |
 
 | ID: ST-C8   | Test Type: System Test (Trap)                          |
 |:------------|:-------------------------------------------------------|
 | Test Name   | HeroTakesDamageFromTrap                                |
-| Requirement | FR-27                                                  |
+| Requirement | FR-27, FR-55                                           |
 | Description | Checks that hero HP decreases when stepping on a trap. |
+
+| ID: ST-C9   | Test Type: System Test (Enemy Follow)                  |
+|:------------|:-------------------------------------------------------|
+| Test Name   | MonsterFollowsHero_HeroNoMovement                      |
+| Requirement | FR-53                                                  |
+| Description | Checks that the monster follows the hero by checking that the distance between monster and hero gets smaller when hero does not move. |
 
 ### Defender Pre-phase
 
@@ -710,9 +716,9 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Description | Checks the functionality of selecting cards to draft a deck, and that the cards selected stay in the deck. |
 
 | ID: ST-DI2  | Test Type: System Test (Minion Cards)                             |
-|:------------|:--------------------------------------------------------------------|
-| Test Name   | MinionCard_SpawnsMinonsOnUse                              |
-| Requirement | FR-36, FR-37                                                        |
+|:------------|:------------------------------------------------------------------|
+| Test Name   | MinionCard_SpawnsMinonsOnUse                                      |
+| Requirement | FR-36, FR-37, FR-52                                               |
 | Description | Checks the functionality of using a minion card, and that minions spawn upon use. |
 
 | ID: ST-DI3  | Test Type: System Test (Minion Cards)                             |
@@ -762,7 +768,7 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | ID: ST-DS3  | Test Type: System Test (Defender UI)                             |
 |:------------|:--------------------------------------------------------------------|
 | Test Name   | DefenderUI_ElementsAreActive                           |
-| Requirement | FR-43, FR-44                                                        |
+| Requirement | FR-43, FR-44, FR-57                                                 |
 | Description | Checks that all elements (currency, energy, cards, minimap) are present in the Defender UI. |
 
 | ID: ST-DS4  | Test Type: System Test (Defender UI)                             |
