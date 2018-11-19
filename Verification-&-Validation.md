@@ -378,6 +378,20 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Requirement | FR-M10                                                                     |
 | Description | Checks that the Back button on the Network menu brings the user back to the Settings menu. |
 
+### Attacker Pre-phase
+
+| ID: ST-AP1  | Test Type: System Test (Attacker Pre-phase)                          |
+|:------------|:---------------------------------------------------------------------|
+| Test Name   | SelectSkills                                                         |
+| Requirement | FR-1                                                                 |
+| Description | Checks that attackers can select their skills from available skills during the pre-phase. |
+
+| ID: ST-AP2  | Test Type: System Test (Attacker Pre-phase)                          |
+|:------------|:---------------------------------------------------------------------|
+| Test Name   | SelectHeroAppearance                                                 |
+| Requirement | FR-2                                                                 |
+| Description | Checks that attackers can select their appearance from a list of presets during the pre-phase. |
+
 ### Attacker Character Input
 
 | ID: ST-AI1  | Test Type: System Test (Character Movement)                                                    |
@@ -494,6 +508,18 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Requirement | FR-23                                                                   |
 | Description | Checks that all interactions are not possible when hero is knocked out. |
 
+| ID: ST-AI20 | Test Type: System Test (Skills)                                         |
+|:------------|:------------------------------------------------------------------------|
+| Test Name   | UnlockNewSkill                                                          |
+| Requirement | FR-14, FR-16                                                            |
+| Description | Checks that the player is able to unlock new skills if they possess the necessary resources to do so. |
+
+| ID: ST-AI21 | Test Type: System Test (Skills)                                         |
+|:------------|:------------------------------------------------------------------------|
+| Test Name   | CannotUnlockNewSkill_NoResources                                        |
+| Requirement | FR-16                                                                   |
+| Description | Checks that the player is unable to unlock new skills upon attempting to do so if they do not possess the necessary resources. |
+
 ### Attacker State
 
 | ID: ST-AS1  | Test Type: System Test (Hero Initialization)                      |
@@ -561,3 +587,41 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Test Name   | HeroStatus_RespawnWorks                                             |
 | Requirement | FR-24                                                               |
 | Description | Checks that the hero respawns after x amount of time of being dead. |
+
+### Combat
+
+| ID: ST-C1   | Test Type: System Test (Combat)                                     |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | HeroTakesDamageFromMonster                                          |
+| Requirement | FR-27                                                               |
+| Description | Checks that hero HP decreases when attacked by an enemy. |
+
+| ID: ST-C2   | Test Type: System Test (Combat)                                     |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | MonsterDoesNotTakeDamage                                            |
+| Requirement | N/A                                                                 |
+| Description | Checks that enemy HP does not change when not attacked by the hero. |
+
+| ID: ST-C3   | Test Type: System Test (Combat)                                     |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | MonsterTakesDamageFromHero                                          |
+| Requirement | N/A                                                                 |
+| Description | Checks that enemy HP has decreased when attacked by the hero. |
+
+| ID: ST-C4   | Test Type: System Test (Combat)                                     |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | MonsterDies                                          |
+| Requirement | NFR-20                                                                 |
+| Description | Checks that enemy has died when hero has killed the enemy and its HP has reached 0. |
+
+| ID: ST-C5   | Test Type: System Test (Combat)                                     |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | HeroKnockedOut                                          |
+| Requirement | FR-22                                                                 |
+| Description | Checks that hero is knocked out when hero is killed by monster and reaches 0 hp. |
+
+| ID: ST-C6   | Test Type: System Test (Combat, Currency)                           |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | MonsterDies_HeroGainsCurrency                                       |
+| Requirement | FR-6                                                                |
+| Description | Checks that hero has gained currency upon defeating a monster.      |
