@@ -548,7 +548,8 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-1        | Type: Functional (Attacker - Pre-match Setup)                     |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 14     | Originator: Thien Trandinh (Oct 15, 2018)                         |
+| PUC: 14         | Originator: Thien Trandinh (Oct 15, 2018)                         |
+| Test Cases      | ST-AP1                                                            |
 | Description     | The attacking players must be able to customize their hero by selecting 3 skills from a list. |
 | Rationale       | The player should be allowed to customize their hero to fit their play style. |
 | Fit Criterion   | Upon the start of a new game, the system will present a list of available starter skills that the player can choose from. The player will select 3 different skills from the list based on their preferred play style, and their hero will adopt the 3 chosen skills. |
@@ -557,6 +558,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-2        | Type: Functional (Attacker - Pre-match Setup)                     |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 15         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Test Cases      | ST-AP2                                                            |
 | Description     | The attacking players must be able to choose the appearance of the heroes. |
 | Rationale       | The player should be allowed to customize their hero's appearance to suit their taste. |
 | Fit Criterion   | Upon the start of a new game, the system will present a random appearance for each hero. The player will be able to cycle through all preset appearances to select their desired look before the start of the game. |
@@ -593,7 +595,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-6        | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Cases      | UT-C1                                                             |
+| Test Cases      | UT-C1, ST-C6                                                      |
 | Description     | The heroes must gain currency upon overcoming an obstacle.        |
 | Rationale       | The currency system is essential to unlocking tools that help with character progression. Therefore, a means of gaining currency is necessary. |
 | Fit Criterion   | Heroes whom overcome obstacles such as disarming a trap or defeating minions will be rewarded with a set amount of currency depending on the difficulty and strength of the obstacle. The system will keep track of the currency of each hero. |
@@ -656,6 +658,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-14       | Type: Functional (Attacker - In-Game Mechanics)                    |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 12         | Originator: Susan Yuen (Oct 15, 2018)                             |
+ Test Cases       | ST-AI20                                            |
 | Description     | The attacker player must be allowed to unlock new skills of their hero. |
 | Rationale       | New skills are an essential component of character progression in the game. |
 | Fit Criterion   | When the attacker player selects to unlock a new skill from the skill bank and the controlled hero meets the requirements to unlock the new skill, the required resources will be consumed, the wanted skill will be unlocked, and it will become equipable to the hero. |
@@ -670,9 +673,9 @@ The budget constraint for the development of the game is $200 for possible purch
 | Priority        | Medium                                                            |
 
 | ID: FR-16       | Type: Functional (Attacker - In-Game Mechanics)                    |
-|:----------------|:------------------------------------------------------------------|
+|:----------------|:-------------------------------------------------------------------|
 | PUC: N/A         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Cases      | UT-C2                                                         |
+| Test Cases      | UT-C2, ST-AI20, ST-AI21                                            |
 | Description     | Locked skills must require necessary resources and qualifications to be achieved before being unlocked. |
 | Rationale       | New skills should not be unlocked unless earned by the hero. This instills a sense of accomplishment in the player's progression thus far, and prevents unlocking strong skills too early on in the game to ensure fairness. |
 | Fit Criterion   | Locked skills will require a predetermined amount of currency and current level of the dungeon in order to be unlocked, depending on the tier of the skill. For example, the higher tiered a skill is, the more costly the skill will be. Additionally, higher tiered skills cannot be unlocked until higher levels of the dungeon. Once the hero fulfills these requirements, the skill will be available for unlocking. |
@@ -725,7 +728,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-22       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 16         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Case       | ST-AS4, ST-AS5, ST-AS10                                           |
+| Test Case       | ST-AS4, ST-AS5, ST-AS10, ST-C5                                    |
 | Description     | A hero whose health has reached 0 must die.                       |
 | Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have run out of health should die. |
 | Fit Criterion   | When the health of a hero has reached 0 or below, the hero will assume a state of death. |
@@ -770,7 +773,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-27       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Zihao Chen (Oct 18, 2018)                             |
-| Test Case       | UT-CS3, UT-CS4                                                    |
+| Test Case       | UT-CS3, UT-CS4, ST-C1                                             |
 | Description     | The heroes will lose HP when injured by an obstacle.              |
 | Rationale       | This function is the enforcement of game rules and a core mechanic of the game. |
 | Fit Criterion   | When a malicious obstacle affects a hero, the hero will lose a predetermined amount of HP associated with the damage that the obstacles does. |
@@ -1341,7 +1344,8 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-20    | Type: Non-Functional (Performance - Speed and Latency)                                   |
 |:--------------|:-----------------------------------------------------------------------------------------|
-| PUC: N/A       | Originator: Thien Trandinh (Oct 12, 2018)                                                |
+| PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                               |
+| Test Cases    | ST-C4                                            |
 | Description   | Defeated enemies and consumed resources on the map will be removed after 10 seconds.     |
 | Rationale     | The game should clear out unnecessary assets to avoid clutter on the players' screen, as well as free in-game resources. |
 | Fit Criterion | If a monster is defeated or an item is consumed, it is removed from the playing field.   |
