@@ -1003,18 +1003,20 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Following all other phases, the system will finally initialize the final boss phase. |
 | Priority        | Very High                                                         |
 
-| ID: FR-52        | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-52       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 29         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-DI2                                                            |
 | Description     | The system shall be able to spawn minions.                        |
 | Rationale       | Minions are a necessary component of the combat mechanics of the game, and an essential strategical tool for the defender. |
 | Fit Criterion   | The system will spawn minions as directed by the defender according to previously scripted quantity and attributes. |
 | Priority        | High                                                              |
 
 
-| ID: FR-53        | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-53       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 29         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-C9                                                             |
 | Description     | The minions spawned by the defender must be able to automatically follow and attack opposing players. |
 | Rationale       | Minions are a necessary component of the game. Their actions are a constituent factor in their existence and impact on gameplay. |
 | Fit Criterion   | The system shall know the heroes' real-time location and the AI will control minions to automatically follow and attack them. |
@@ -1022,7 +1024,8 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-54       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 3, 4, 22       | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 3, 4, 22   | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | UT-CS3, UT-CS4                                                    |
 | Description     | The system shall correctly calculate damage of characters during a fight. |
 | Rationale       | Damage is an essential component of combat mechanics, and will need to be properly calculated fairly as the game progresses in order to give the player a sense of accomplishment and fairness. |
 | Fit Criterion   | The system will analyze character attributes and a combination of other factors to calculate the resulting damage using predetermined rules set in the game. |
@@ -1030,7 +1033,8 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-55       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 3, 4, 5, 20   | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 3, 4, 5, 20   | Originator: Susan Yuen (Oct 15, 2018)                          |
+| Test Cases      | UT-CS3, UT-CS4, ST-C3, ST-C7, ST-C8                               |
 | Description     | The system shall correctly apply damage to affected characters upon an attack. |
 | Rationale       | Damage is an essential component of combat mechanics, and will need to be properly applied to affected characters in order to assume fairness. |
 | Fit Criterion   | The system will analyze attacks performed in the game and apply the correct damage done by depleting the health of affected characters in accordance. |
@@ -1039,6 +1043,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-56       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 8          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-AI10, ST-AI11, ST-AI12                                         |
 | Description     | The effect of items shall take place as soon as players use it.   |
 | Rationale       | The player will require feedback once they use a resource to gain a sense of value for the item's usage. |
 | Fit Criterion   | When an item is selected from the inventory in the hero status window, its predetermined effect occurs immediately. |
@@ -1047,7 +1052,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-57       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 19          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Test Cases    | UT-C4                                                         |
+| Test Cases      | UT-C4, ST-DS3                                                         |
 | Description     | The system must display the player's current in-game currency count. |
 | Rationale       | Currency allows the player to invest in their future progression. Therefore, it must be visible to the player to aid them in their decision making. |
 | Fit Criterion   | The player's currency will always be on-screen during gameplay.   |
@@ -1055,7 +1060,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-58       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 19      | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 19         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Description     | The system must be able to display the health of all characters.  |
 | Rationale       | Health is an important part of the win condition, and must be visible to the players at all times to help them assess the current situation and aid them in decision making. The health status of other characters are also integral for assessing the situation. |
 | Fit Criterion   | Health status will be visible on-screen at all times during gameplay with combat components, shown above the head of all characters possessing health. |
