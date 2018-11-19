@@ -1061,6 +1061,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-58       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 19         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-AS6, ST-AS12, ST-DS6                                           |
 | Description     | The system must be able to display the health of all characters.  |
 | Rationale       | Health is an important part of the win condition, and must be visible to the players at all times to help them assess the current situation and aid them in decision making. The health status of other characters are also integral for assessing the situation. |
 | Fit Criterion   | Health status will be visible on-screen at all times during gameplay with combat components, shown above the head of all characters possessing health. |
@@ -1069,6 +1070,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-59    | Type: Functional (Primary Gameplay Mode)                          |
 |:--------------|:------------------------------------------------------------------|
 | PUC: 16, 45        | Originator: Zihao Chen (Oct 12, 2018)                            |
+| Test Cases      | ST-W1                                                             |
 | Description   | The game shall end with the defender's victory when attackers lose all six lives from their shared life pool. |
 | Rationale     | The win condition must be enforced at the end of the game. In this case, the win condition for the defender side is when the attacker side loses a total of six lives from the heroes' shared life pool. |
 | Fit Criterion | The attackers will begin with a shared life pool of six lives. The attackers lose a life when one of the hero's health reaches 0, which is subtracted by one from the shared life pool. The game ends and the defender wins when the attackers' shared life pool reaches 0. |
@@ -1077,14 +1079,16 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-60      | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 45         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-W2                                                             |
 | Description     | The system shall end with the defender's victory if the attackers do not clear the current dungeon floor within the set time limit. |
 | Rationale       | The win condition must be enforced at the end of the game. In this case, the win condition for the defender side is when the attacker side cannot complete the main objective and clear the current dungeon floor within the set time limit. |
 | Fit Criterion   | The start of a dungeon stage will begin with a set time limit of 5 minutes, which will decrement based on real-world time. If the attackers cannot clear the final objective of reaching the door to the next floor within the set time limit, the game will end with the defender's victory. |
 | Priority        | Very High                                                         |
 
-| ID: FR-61      | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-61       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 45         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| Test Cases      | ST-W3                                                             |
 | Description     | The system shall end with the attacker's victory if the attackers successfully clear all stages. |
 | Rationale       | The win condition must be enforced at the end of the game. In this case, the win condition for the attacker side is when the attackers successfully clear the main objectives for each stage. |
 | Fit Criterion   | When the attackers complete each stage including successfully defeating the final boss at the last stage, the game ends in the attacker's victory. |
