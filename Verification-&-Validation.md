@@ -592,7 +592,7 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | ID: ST-AS6  | Test Type: System Test (Attacker UI)                                       |
 |:------------|:---------------------------------------------------------------------------|
 | Test Name   | AttackerUI_ElementsAreActive                                               |
-| Requirement | FR-9, FR-10, FR-11                                                         |
+| Requirement | FR-9, FR-10, FR-11, FR-58                                                  |
 | Description | Checks that all elements are present on the Attacker UI (skills, HP, items, game status, objectives list, current currency). |
 
 | ID: ST-AS7  | Test Type: System Test (Attacker UI - Objectives)                          |
@@ -624,6 +624,12 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Test Name   | HeroStatus_RespawnWorks                                             |
 | Requirement | FR-24                                                               |
 | Description | Checks that the hero respawns after x amount of time of being dead. |
+
+| ID: ST-AS12 | Test Type: System Test (Health)                                     |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | HealthPresentOnAllEnemies                                           |
+| Requirement | FR-58                                                               |
+| Description | Checks that the health bar element is present for all enemy characters. |
 
 ### Combat
 
@@ -783,6 +789,12 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Requirement | FR-31                                                        |
 | Description | Checks that there are 8 cards present in the Defender UI. |
 
+| ID: ST-DS6  | Test Type: System Test (Health)                             |
+|:------------|:--------------------------------------------------------------------|
+| Test Name   | HealthPresentOnAllCharacters                           |
+| Requirement | FR-58                                                        |
+| Description | Checks that health is present on all characters (enemies, heroes). |
+
 ### Defender Boss Input
 
 | ID: ST-DB1  | Test Type: System Test (Defender Boss)                               |
@@ -826,3 +838,23 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Test Name   | PerformSkill_2                                                   |
 | Requirement | FR-49                                                            |
 | Description | Checks functionality of boss skill casting for key 2, and when 2 is pressed, equipped skill is performed. |
+
+### Win Condition
+
+| ID: ST-W1   | Test Type: System Test (Win Condition)                           |
+|:------------|:-----------------------------------------------------------------|
+| Test Name   | DefenderWin_AttackersLostAllLives                                |
+| Requirement | FR-59                                                            |
+| Description | Checks that the game ends with defender's victory when attackers lose all their lives. |
+
+| ID: ST-W2   | Test Type: System Test (Win Condition)                           |
+|:------------|:-----------------------------------------------------------------|
+| Test Name   | DefenderWin_AttackersRunOutOfTime                                |
+| Requirement | FR-60                                                            |
+| Description | Checks that the game ends with defender's victory when attackers do not reach the floor objective within the time limit. |
+
+| ID: ST-W3   | Test Type: System Test (Win Condition)                           |
+|:------------|:-----------------------------------------------------------------|
+| Test Name   | AttackersWin_AttackersDefeatBoss                                 |
+| Requirement | FR-61                                                            |
+| Description | Checks that the game ends with attacker's victory when attackers clear all stages. |
