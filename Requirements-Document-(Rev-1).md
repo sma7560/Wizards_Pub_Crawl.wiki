@@ -775,16 +775,17 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-27       | Type: Functional (Attacker - In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Zihao Chen (Oct 18, 2018)                             |
-| Test Case       | UT-CS3, UT-CS4, ST-C1                                             |
+| Test Case       | UT-CS3, UT-CS4, ST-C1, ST-C8                                      |
 | Description     | The heroes will lose HP when injured by an obstacle.              |
 | Rationale       | This function is the enforcement of game rules and a core mechanic of the game. |
 | Fit Criterion   | When a malicious obstacle affects a hero, the hero will lose a predetermined amount of HP associated with the damage that the obstacles does. |
 | Priority        | High                                                              |
                                                           
 #### Defender Mechanics
-| ID: FR-28       | Type: Functional (Defender - Mechanics)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: N/A     | Originator: Zihao Chen (Oct 18, 2018)                              |
+| ID: FR-28       | Type: Functional (Defender - Mechanics)                        |
+|:----------------|:---------------------------------------------------------------|
+| PUC: N/A        | Originator: Zihao Chen (Oct 18, 2018)                          |
+| Test Cases      | ST-C7                                                          |
 | Description     | The defender boss will lose health from the heroes' attacks during the final boss phase. |
 | Rationale       | This function is an enforcement of game rules and a core mechanic of the combat system. |
 | Fit Criterion   | Upon heroes' hits on the defender boss, the defender will lose HP relative to the damage done by the heroes' attacks. |
@@ -957,6 +958,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-47        | Type: Functional (Defender - In-Game Mechanics)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 34         | Originator: Thien Trandinh (Oct 15, 2018)                             |
+| Test Cases      | ST-DB1, ST-DB2, ST-DB3, ST-DB4                                          |
 | Description     | The defender must be able to move the final boss during the boss phase. |
 | Rationale       | The player should be able to move their character during the boss phase as it is a core mechanic of defender gameplay as the final boss. |
 | Fit Criterion   | Upon input of directional keys from the defender, the final boss character will move accordingly in a 2D manner corresponding to up, down, left, and right. |
@@ -965,6 +967,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-48        | Type: Functional (Defender - In-Game Mechanics)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 34         | Originator: Thien Trandinh (Oct 15, 2018)                             |
+| Test Cases      | ST-DB5                                                            |
 | Description     | The defender must be able to attack as the final boss during the boss phase. |
 | Rationale       | The player should be able to attack with their character during the boss phase, as it is a core combat mechanic of the defender gameplay during the boss phase. |
 | Fit Criterion   | Upon input of a key from the defender corresponding to attack, the boss character will immediately perform an attack move. |
@@ -973,6 +976,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-49        | Type: Functional (Defender - In-Game Mechanics)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 34         | Originator: Thien Trandinh (Oct 15, 2018)                             |
+| Test Cases      | ST-DB6, ST-DB7                                                    |
 | Description     | The defender must be able to use skills as the final boss during the boss phase. |
 | Rationale       | The player should be able to cast their acquired skills as it helps give them a sense of a personalized boss character with skills suited to their play-style. |
 | Fit Criterion   | Upon input of a key from the defender corresponding to a skill, the boss character will immediately perform the corresponding skill. |
