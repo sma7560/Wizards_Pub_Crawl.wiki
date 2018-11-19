@@ -792,19 +792,19 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ##### Pre-match Setup
 
-| ID: FR-29      | Type: Functional (Defender - Pre-match Setup)               |
+| ID: FR-29     | Type: Functional (Defender - Pre-match Setup)                |
 | :------------ | :----------------------------------------------------------- |
-| PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
-| Test Cases    | UT-C3                                                         |
+| PUC: 21       | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Test Cases    | UT-C3, ST-DP1                                                |
 | Description   | The defending player will be given a set amount of currency at the beginning of the game. |
 | Rationale     | The player needs resources to prepare their setup for the game, therefore an initial amount is required to allow them to access important features in their gameplay. |
 | Fit Criterion | The defending player is given currency at the start of the game. |
 | Priority      | High                                                         |
 
-| ID: FR-30      | Type: Functional (Defender - Pre-match Setup)               |
+| ID: FR-30     | Type: Functional (Defender - Pre-match Setup)                |
 | :------------ | :----------------------------------------------------------- |
-| PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
-| Test Cases    | UT-C1                                                         |
+| PUC: 21       | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Test Cases    | UT-C1, ST-DP2	                                               |
 | Description   | The defending player will have access to their extra currency obtained while playing the game during every pre-match setup phase. |
 | Rationale     | The player should be able to utilize their "prizes" for further development of their defenses. |
 | Fit Criterion | During the pre-match setup, a defending player is rewarded with currency they have acquired during gameplay. The defender will then be able to use this extra currency to help them achieve victory. |
@@ -814,15 +814,17 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-31      | Type: Functional (Defender - Deck Mechanics)                |
 | :--------------| :-----------------------------------------------------------|
-| PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
-| Description   | The player will be able to draft a deck of 8 cards that can be used to defend against the attackers. |
-| Rationale     | The means of defense against attackers is a deck of cards, which needs to be made available to the defender. This is a core mechanic to the defender gameplay. |
-| Fit Criterion | The system will present options of cards to the defender, and the defender will be able to draft a deck of 8 cards by picking from the available cards. |
-| Priority      | High                                                         |
+| PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                   |
+| Test Cases     | ST-DS5                                                      |
+| Description    | The player will be able to draft a deck of 8 cards that can be used to defend against the attackers. |
+| Rationale      | The means of defense against attackers is a deck of cards, which needs to be made available to the defender. This is a core mechanic to the defender gameplay. |
+| Fit Criterion  | The system will present options of cards to the defender, and the defender will be able to draft a deck of 8 cards by picking from the available cards. |
+| Priority       | High                                                        |
 
 | ID: FR-32     | Type: Functional (Defender - Deck Mechanics)                 |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21       | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Test Cases    | ST-DP2, ST-DP3                                               |
 | Description   | The player will be able to buy different cards by spending currency. |
 | Rationale     | In order to create secondary objectives for defender gameplay and give the player a sense of progression in their strength, some means of gaining newer and stronger cards must exist. |
 | Fit Criterion | A shop will be available listing all available cards in the game, with prices attached to each card. The shop will also display which cards the defender already owns, and which ones the defender does not own. The defending player will be able to purchase cards they do not own in the shop, and if their current amount of currency is sufficient, the cost will be depleted from their balance and the card will become available to them to draft to their deck. |
@@ -896,6 +898,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-41      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 27        | Originator: Zihao Chen (Oct 12, 2018)                       |
+| Test Cases    | ST-DS1                                               |
 | Description   | The game shall display a bird's eye view of the game map for the defender. |
 | Rationale     | Knowledge of the map is an essential component of the strategical aspect of the defender's game play. |
 | Fit Criterion | The defender will see a bird eye's view of the game map during the game. |
@@ -912,6 +915,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-43     | Type: Functional (Defender - In-Game Mechanics)              |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 22        | Originator: Zihao Chen (Oct 12, 2018)                        |
+| Test Cases    | ST-DS2, ST-DS3                                               |
 | Description   | The system must always display the cards available to the defender player. |
 | Rationale     | The defender player needs to know the cards they own and their availability in order to be aware of their possible next actions and to aid in their decision making. |
 | Fit Criterion | The cards including their availability will always be displayed on-screen during defending gameplay. |
@@ -920,6 +924,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-44     | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 22        | Originator: Zihao Chen (Oct 12, 2018)                        |
+| Test Cases    | ST-DS2, ST-DS3, ST-DS4                                       |
 | Description   | The system must display the energy bar of the defender.      |
 | Rationale     | Energy is a core mechanic of the defender's strategical gameplay. The defender player will need to access its status in order to help with their decision making of their future actions. |
 | Fit Criterion | The energy bar and its status will be displayed on-screen at all times to the defender during defending gameplay. |
@@ -936,6 +941,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-46      | Type: Functional (Defender - In-Game Mechanics)             |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 28        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Test Cases    | ST-DS1                                               |
 | Description   | The defender must be able to see the heroes at all times during gameplay. |
 | Rationale     | The defender should be given knowledge of what the heroes are doing in order to strategize against them. |
 | Fit Criterion | The system will display the all heroes' avatars and their actions on the game map that is visible to the defender. |
