@@ -834,6 +834,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-33     | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 21        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Test Cases    | UT-CA1                                               |
 | Description   | Different cards will have a different currency cost. The stronger the card is, the more costly it will be. |
 | Rationale     | Varying costs in cards with varying strength will add an additional layer to the strategical aspect of defender gameplay, as the defender will need to properly manage their resources. |
 | Fit Criterion | The card shop will have predetermined prices attached to each card, depending on how strong the card is. |
@@ -842,6 +843,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-34      | Type: Functional (Defender - Deck Mechanics)                |
 | :------------ | :----------------------------------------------------------- |
 | PUC: 24, 26 | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Test Cases    | UT-CA2                                               |
 | Description   | Cards must have different tiers, ranging from 1 (weakest) to 3 (strongest). Higher tiered cards will only be purchasable through the card shop, and only at higher floors. |
 | Rationale     | In order to incite a sense of progression, higher tiered cards should not be available until later on in the game, at higher levels of the dungeon.  |
 | Fit Criterion | Cards will have a predetermined tier attached to them. Tier 1 cards will be available prior to the first level of the dungeon, Tier 2 cards will be available for purchase prior to the second level of the dungeon, and Tier 3 cards will be available for purchase prior to the final boss stage. |
@@ -850,6 +852,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-35      | Type: Functional (Defender - Deck Mechanics)                |
 | :--------------|:----------------------------------------------------------- |
 | PUC: 24, 26        | Originator: Thien Trandinh (Oct 15, 2018)                    |
+| Test Cases    | UT-CA3                                               |
 | Description   | A defender's card must either be a minion, curse, trap, or boss effect card. |
 | Rationale     | Cards should be divided into 4 diverse types to simplify the gameplay. |
 | Fit Criterion | The abilities of cards will be related to one of the four categories of minion, curse, trap, or boss effect, and the category of the card will correspond to their type. The system will present the cards in a stylized manner according to their type. |
