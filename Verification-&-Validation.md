@@ -81,13 +81,13 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 
 | ID: UT-C1   | Test Type: Unit Test (Currency)                                                          |
 |:------------|:-----------------------------------------------------------------------------------------|
-| Test Name   | Currency_GainCurrency                                                                    |
+| Test Name   | GainCurrency                                                                             |
 | Requirement | FR-6, FR-30                                                                              |
 | Description | Tests the GainCurrency() function, and that heroes gain the expected amount of currency. |
 
 | ID: UT-C2   | Test Type: Unit Test (Currency)                                                          |
 |:------------|:-----------------------------------------------------------------------------------------|
-| Test Name   | Currency_UseCurrency                                                                     |
+| Test Name   | UseCurrency                                                                              |
 | Requirement | FR-16, FR-24                                                                             |
 | Description | Tests the UseCurrency() function, and that heroes loses the expected amount of currency. |
 
@@ -130,11 +130,28 @@ Automated test scripts are located under "Assets > Tests". The tests are further
 | Description | Tests the TakeDamage() function with some defence, and that the hero's health after taking damage is as expected. |
 
 ### Enemy Controller
+
 | ID: UT-EC1  | Test Type: Unit Test (Enemy Controller)            |
 |:------------|:---------------------------------------------------|
-| Test Name   | EnemyDeathWorks                                    |
+| Test Name   | KillMe_ShouldDestroyEnemy                          |
 | Requirement | N/A                                                |
 | Description | Tests the KillMe() function in EnemyController, and that the enemy object does not exist upon death. |
+
+### Skills
+
+| ID: UT-SK1  | Test Type: Unit Test (Skills)                |
+|:------------|:---------------------------------------------|
+| Test Name   | SkillsShouldHaveTiers                        |
+| Requirement | FR-15                                        |
+| Description | Checks that all skills have associated tier. |
+
+### Ability Manager
+
+| ID: UT-AM1  | Test Type: Unit Test (Ability Manager)       |
+|:------------|:---------------------------------------------|
+| Test Name   | EquippedSkills_ExpectedMax4Equipped          |
+| Requirement | FR-17                                        |
+| Description | Checks that there are a max of 4 skills equipped. |
 
 <!------------------------------ 3. System Tests ------------------------------->
 
