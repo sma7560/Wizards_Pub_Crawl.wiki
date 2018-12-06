@@ -72,8 +72,7 @@ The budget constraint for the development of the game is $200 for possible purch
 * **OS**: Operating system. Software that supports basic functionality of a computer, such as scheduling tasks, executing applications, and controlling hardware.
 * **UI**: User interface. The communication layer that allows the player to interact with the game and its mechanics using input devices.
 * **PUC**: Product use case. Lists an action or event between the player and the game, and describes the event by defining its trigger, preconditions, procedure, and outcome.
-* **RTS**: Real-time strategy. A sub-genre of strategy gaming in which the gameplay runs in real-time. This genre typically involves the player controlling units and other strategical pieces on a map in order to achieve an objective.
-* **Attacker**: The side playing the dungeon-crawling aspect of the game whom is exploring the dungeon and attempting to achieve objectives laid out for them by the game.
+* **Attacker**: A player whom is exploring the dungeon and attempting to achieve objectives laid out for them by the game.
 * **Hero**: An attacker character in the game that is controllable and customizable through appearance and skills by players on the attacking, dungeon-crawling side.
 * **NPC**: Non-playable character. A character present in the game that cannot be controlled by a player, and its actions and interactions with the players are set in the game's mechanics.
 * **AI**: Artificial intelligence. Refers to computer controlled actions of entities in the game, programmed by the developers.
@@ -161,8 +160,6 @@ The budget constraint for the development of the game is $200 for possible purch
 |  31 | Change Game Settings         | All Players | Key Input (In)|
 |  32 | View Help        | All Players | Key Input (In) |
 |  33 | View Current Game State        | All Players |  |
-
-
 
 ### Individual Product Use Cases
 
@@ -398,8 +395,6 @@ The budget constraint for the development of the game is $200 for possible purch
 | Procedure     | Look at the designated slots tracking time and current game state on UI.                 |
 | Outcome       | Player becomes educated on the game state.                  |
 
-
-
 <!-- ------------------------------------------------------------------------------------------------------------- -->
 <!-- 3. FUNCTIONAL REQUIREMENTS -->
 
@@ -407,49 +402,47 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ### Core Mechanics
 
-#### Attacker Mechanics
+#### Pre-match Setup
 
-##### Pre-match Setup
-
-| ID: FR-1        | Type: Functional (Attacker - Pre-match Setup)                     |
+| ID: FR-1        | Type: Functional (Pre-match Setup)                     |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 14         | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Test Cases      | ST-AP1                                                            |
-| Description     | The attacking players must be able to customize their hero by selecting 3 skills from a list. |
+| Description     | The players must be able to customize their hero by selecting 4 skills from a list. |
 | Rationale       | The player should be allowed to customize their hero to fit their play style. |
-| Fit Criterion   | Upon the start of a new game, the system will present a list of available starter skills that the player can choose from. The player will select 3 different skills from the list based on their preferred play style, and their hero will adopt the 3 chosen skills. |
+| Fit Criterion   | Upon the start of a new game, the system will present a list of all the available skills that the player can choose from. The player will select 4 different skills from the list based on their preferred play style, and their hero will adopt the 4 chosen skills. |
 | Priority        | High                                                              |
 
-| ID: FR-2        | Type: Functional (Attacker - Pre-match Setup)                     |
+| ID: FR-2        | Type: Functional (Pre-match Setup)                     |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 15         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Cases      | ST-AP2                                                            |
-| Description     | The attacking players must be able to choose the appearance of the heroes. |
+| Description     | The players must be able to choose the appearance of the heroes. |
 | Rationale       | The player should be allowed to customize their hero's appearance to suit their taste. |
 | Fit Criterion   | Upon the start of a new game, the system will present a random appearance for each hero. The player will be able to cycle through all preset appearances to select their desired look before the start of the game. |
 | Priority        | Low                                                              |
 
-##### In-Game Mechanics
+#### In-Game Mechanics
 
-| ID: FR-3        | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-3        | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Cases      | UT-MM3, UT-MM4                                                    |
-| Description     | The number of heroes in the game must be 3.                       |
-| Rationale       | In order to have a sense of co-operation within the attacking party and to realistically and fairly achieve the attacker's objectives, 3 heroes should be present in the game. |
-| Fit Criterion   | There will always be 3 heroes active and present in the game at all times. |
+| Description     | The number of heroes in the game must between 2 to 4.                       |
+| Rationale       | In order to allow the players to experience all elements the game has to offer, there must be more than one player in the game at all times. Additionally, a maximum of 4 must be set to prevent overwhelming the players. |
+| Fit Criterion   | There will always be 2 to 4 heroes active and present in the game at all times. |
 | Priority        | High                                                              |
 
-| ID: FR-4        | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-4        | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 2          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | UT-CM1, UT-CM2, UT-CM3, UT-CM4, UT-CM5, UT-CM6, ST-AI1, ST-AI2, ST-AI3, ST-AI4 |
 | Description     | The playable characters shall perform 2D movement including: up, down, left, right. |
 | Rationale       | Character movement is an essential part of gameplay, and is necessary to give the players a sense of control and their presence in the game world. |
-| Fit Criterion   | The attacker players can request character movement anytime during the main phase of game. |
+| Fit Criterion   | The players can request character movement anytime during the main phase of game using the WASD keys. |
 | Priority        | Very High                                                              |
 
-| ID: FR-5        | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-5        | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 6          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-AI14                                                           |
@@ -458,16 +451,25 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Users can interact with usable objects with their controlled heroes anytime during the game play when available and when they meet the required conditions to perform the interaction. |
 | Priority        | Very High                                                               |
 
-| ID: FR-6        | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-6        | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Cases      | UT-C1, ST-C6                                                      |
-| Description     | The heroes must gain currency upon overcoming an obstacle.        |
-| Rationale       | The currency system is essential to unlocking tools that help with character progression. Therefore, a means of gaining currency is necessary. |
-| Fit Criterion   | Heroes whom overcome obstacles such as disarming a trap or defeating minions will be rewarded with a set amount of currency depending on the difficulty and strength of the obstacle. The system will keep track of the currency of each hero. |
+| Description     | The heroes must gain score upon overcoming an obstacle. |
+| Rationale       | The score system is essential to the win condition. Therefore, a means of gaining score is necessary. |
+| Fit Criterion   | Heroes whom overcome obstacles such as disarming a trap or defeating minions will be rewarded with a set amount of score depending on the difficulty and strength of the obstacle. The system will keep track of the score of each hero. |
 | Priority        | High                                                              |
 
-| ID: FR-7        | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-7        | Type: Functional (In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: N/A        | Originator: Susan Yuen (Dec 6, 2018)                             |
+| Test Cases      | N/A                                                      |
+| Description     | The heroes must gain score upon collecting an artifact. |
+| Rationale       | The score system is essential to the win condition. Therefore, a means of gaining score is necessary, especially for collecting artifacts. |
+| Fit Criterion   | Heroes who collect an artifact will be rewarded with a set amount of score depending on price of that artifact. The system will keep track of the score of each hero. |
+| Priority        | High                                                              |
+
+| ID: FR-8        | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 44         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-AI15                                                           |
@@ -476,7 +478,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The state of the doors and the currently accessible rooms or floor will change depending on the player's actions. |
 | Priority        | Very High                                                         |
 
-| ID: FR-8        | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-9        | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 19         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-AI16                                                           |
@@ -485,7 +487,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When the user selects the respective menu option or hotkey setting, the status window will open. The system will keep track of items that the hero has gained or lost during gameplay, as well as current hero statistics. |
 | Priority        | High                                                              |
 
-| ID: FR-9        | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-10        | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 21         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Case       | UT-HC2, ST-AS2, ST-AS6, ST-AS7                                    |
@@ -494,7 +496,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The objectives list will always be on-screen during gameplay when in effect.  |
 | Priority        | High                                                              |
 
-| ID: FR-10       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-11       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 11         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Case       | UT-HC2, ST-AS2, ST-AS6, ST-AS8                                            |
@@ -503,7 +505,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | All equipped skills of the currently controlled hero will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
-| ID: FR-11       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-12       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 11         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Case       | UT-HC2, ST-AS2, ST-AS6, ST-AS9                                            |
@@ -512,79 +514,43 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | All equipped skills of the currently controlled hero with their cool-down status will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
-| ID: FR-13       | Type: Functional (Attacker - In-Game Mechanics)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 13         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Cases      | ST-AI17                                                           |
-| Description     | The system must be able to display the hero's skill bank.         |
-| Rationale       | The skill bank is an essential component of skill and character progression in the game. Players will need to access a display of their skill bank in order to know which skills are already unlocked by their character, and which ones have yet to be unlocked, including the cost to unlock them. This will aid in the players' decision making. |
-| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the skill bank window will open displaying all skills learnable to the hero. |
-| Priority        | Medium                                                            |
-
-| ID: FR-14       | Type: Functional (Attacker - In-Game Mechanics)                    |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 12         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Cases       | UT-AM2, ST-AI20                                            |
-| Description     | The attacker player must be allowed to unlock new skills of their hero. |
-| Rationale       | New skills are an essential component of character progression in the game. |
-| Fit Criterion   | When the attacker player selects to unlock a new skill from the skill bank and the controlled hero meets the requirements to unlock the new skill, the required resources will be consumed, the wanted skill will be unlocked, and it will become equipable to the hero. |
-| Priority        | Medium                                                            |
-
-| ID: FR-15       | Type: Functional (Attacker - In-Game Mechanics)                    |
-|:----------------|:------------------------------------------------------------------|
-| PUC: N/A      | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Cases       | UT-SK1                                            |
-| Description     | Each skill must have an associated tier number describing its strength. |
-| Rationale       | Tiered skills help incite a better sense of progression, as higher tiered skills result in more powerful skills. As the game progresses, heroes feel that they become stronger by unlocking higher tiered skills. |
-| Fit Criterion   | Each skill will have a predetermined associated tier number attached to it relating to its associated strength. This tier information will be visible in the skill bank. |
-| Priority        | Medium                                                            |
-
-| ID: FR-16       | Type: Functional (Attacker - In-Game Mechanics)                    |
-|:----------------|:-------------------------------------------------------------------|
-| PUC: N/A         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Cases      | UT-C2, ST-AI20, ST-AI21                                            |
-| Description     | Locked skills must require necessary resources and qualifications to be achieved before being unlocked. |
-| Rationale       | New skills should not be unlocked unless earned by the hero. This instills a sense of accomplishment in the player's progression thus far, and prevents unlocking strong skills too early on in the game to ensure fairness. |
-| Fit Criterion   | Locked skills will require a predetermined amount of currency and current level of the dungeon in order to be unlocked, depending on the tier of the skill. For example, the higher tiered a skill is, the more costly the skill will be. Additionally, higher tiered skills cannot be unlocked until higher levels of the dungeon. Once the hero fulfills these requirements, the skill will be available for unlocking. |
-| Priority        | Medium                                                            |
-
-| ID: FR-17       | Type: Functional (Attacker - In-Game Mechanics)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: N/A         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Cases       | UT-AM1, UT-AM2, UT-AM3                                            |
-| Description     | The hero must be able to equip up to 4 available skills.          |
-| Rationale       | The hero should have an upper limit on the amount of skills they can currently equip in order to limit their skill usage in game and ensure fairness. |
-| Fit Criterion   | The attacker player can drag skills from the skill bank window to the on-screen skill display in order to equip them to the currently controlled hero. The on-screen skill display will only show 4 icons, and hold up to a maximum of 4 skills at a time. |
-| Priority        | High                                                              |
-
-| ID: FR-18       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-13       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 3          | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Test Cases      | ST-AI5                                                            |
 | Description     | The hero must be able to perform a basic attack.                  |
 | Rationale       | The player must have a basic way of damaging enemies to kill them or break obstacles in order to achieve their objectives. |
-| Fit Criterion   | Upon the attacker player pressing a hotkey set to attack, the currently controlled hero will perform their basic attack.  |
+| Fit Criterion   | Upon the player pressing a hotkey set to attack, the currently controlled hero will perform their basic attack.  |
 | Priority        | High                                                              |
 
-| ID: FR-19       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-14       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 4          | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Test Case       | UT-AM4, ST-AI6, ST-AI17, ST-AI18, ST-AI9	                      |
 | Description     | The hero must be able to perform their equipped skill moves.      |
 | Rationale       | The players must be able to use the skills they selected for their hero. These skills are necessary to give the players a sense of character customization and individuality to each hero, as well as to use the skill's utility and power to help them achieve their objective. |
-| Fit Criterion   | Upon the attacker player pressing a hotkey set to a skill, the currently controlled hero will perform the respective skill. |
+| Fit Criterion   | Upon the player pressing a hotkey set to a skill, the currently controlled hero will perform the respective skill. |
 | Priority        | High                                                              |
 
-| ID: FR-20       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-15       | Type: Functional (In-Game Mechanics)                   |
+|:----------------|:------------------------------------------------------------------|
+| PUC: N/A        | Originator: Susan Yuen (Dec 6, 2018)                             |
+| Test Case       | N/A	                                              |
+| Description     | Each hero will spawn at a different pre-determined location on the map. |
+| Rationale       | The different spawn locations will ensure fairness between the players for both collecting artifacts and controlling battle interaction between players. |
+| Fit Criterion   | When the system spawns the hero, they will spawn at their pre-determined location on the map. |
+| Priority        | High                                                              |
+
+| ID: FR-16       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Zihao Chen (Oct 18, 2018)                             |
 | Test Case       | ST-AS3, UT-CS1	                                              |
-| Description     | The attackers will spawn with full HP of 100 health points.       |
+| Description     | The heroes will spawn with full HP of 100 health points.       |
 | Rationale       | This function is the enforcement of game rules and a core mechanic of the game's combat system. |
 | Fit Criterion   | When the system spawns the heroes, it will spawn them with full 100 HP. |
 | Priority        | High                                                              |
 
-| ID: FR-21       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-17       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 8          | Originator: Zihao Chen (Oct 18, 2018)                             |
 | Test Case       | ST-AI10, ST-AI11, ST-AI12                                         |
@@ -593,7 +559,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Upon use of an item that regenerates health, the hero will gain the amount of health associated with the item, with a cap of 100 HP for the hero. |
 | Priority        | High                                                              |
 
-| ID: FR-22       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-18       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 16         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Case       | UT-HC1, ST-AS4, ST-AS5, ST-AS10, ST-C5                            |
@@ -602,16 +568,16 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When the health of a hero has reached 0 or below, the hero will assume a state of death. |
 | Priority        | Very High                                                         |
 
-| ID: FR-23       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-19       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Case       | UT-HC1, ST-AI13, ST-AI19                                          |
-| Description     | Upon the death of a hero, they will no longer be controllable until respawned. |
+| Description     | Upon the death of a hero, the character will no longer be controllable until respawned. |
 | Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have died should not be controllable for a set amount of time. |
 | Fit Criterion   | When a hero has died, they will remain inactive and uncontrollable in the game for a set period of time. |
 | Priority        | High                                                              |
 
-| ID: FR-24       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-20       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 18         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Case       | ST-AS11, UT-C2	                                              |
@@ -620,25 +586,25 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | If the win condition has not been met as a result of a hero's death and their inactive period of time has passed, the hero will respawn on the current level of the game at a predetermined safe respawn location. |
 | Priority        | Very High                                                         |
 
-| ID: FR-25       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-21       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 17         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Test Cases      | ST-AI18                                                           |
-| Description     | The attacker players controlling a healthy hero must be able to revive other heroes who have fallen in battle. |
-| Rationale       | In order to incite an additional layer of strategical complexity and challenge, attacker players controlling healthy heroes should be able to revive fallen heroes without penalty, but with great challenge in order to ensure fairness. |
-| Fit Criterion   | Upon a healthy hero approaching another fallen hero, the healthy hero should be presented the option to revive their fallen comrade. If this option is chosen, the healthy hero will take some amount of time to revive the fallen hero, and if the revival action is seen to completion, the attacker side will receive no penalty and both heroes will be healthy. The fallen hero will return with half health, while the reviving hero will keep their current health status. |
-| Priority        | Medium                                                            |
+| PUC: 18         | Originator: Susan Yuen (Dec 6, 2018)                             |
+| Test Case       | N/A	                                              |
+| Description     | A hero who has respawned must always respawn at the same pre-determined location. |
+| Rationale       | In order to keep fairness, respawned heroes must always respawn at the same location. |
+| Fit Criterion   | Upon a hero death and respawn, the hero will spawn at the same location every time. |
+| Priority        | Very High                                                         |
 
-| ID: FR-26       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-22       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Case       | UT-HC2, ST-AS1                                                    |
-| Description     | The attacker players will have a limited field of vision.         |
+| Description     | The players will have a limited field of vision.         |
 | Rationale       | In order to incite a sense of mystery and ensure fairness between the attackers, the players should have a limited view of the map surrounding their hero's location. |
-| Fit Criterion   | The field of the view for the attacker player will consist of a cone directly in front of the controlled hero. |
+| Fit Criterion   | The field of the view for the player will be a set radius centered around the controlled character. |
 | Priority        | Medium                                                            |
 
-| ID: FR-27       | Type: Functional (Attacker - In-Game Mechanics)                   |
+| ID: FR-23       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Zihao Chen (Oct 18, 2018)                             |
 | Test Case       | UT-CS3, UT-CS4, UT-CC1, ST-C1, ST-C8                              |
@@ -649,23 +615,15 @@ The budget constraint for the development of the game is $200 for possible purch
 
 #### Primary Gameplay Mode
 
-| ID: FR-50        | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-24        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 40         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | The first phase following the pre-match setup phase must be the dungeon-crawling phase for two iterations. |
-| Rationale       | The game's storyline progresses in a way that heroes initially start off invading the dungeon, thus translating to the dungeon-crawling phase. |
-| Fit Criterion   | Following an initial and necessary pre-match setup phase, the system will start the dungeon-crawling phase. The dungeon-crawling phase will occur twice (once for each level), with a pre-match setup phase in-between. |
+| Description     | The pre-match setup phase must occur before the dungeon-crawling phase. |
+| Rationale       | In order to allow players to set up their characters before gameplay begins, the pre-match setup phase must occur first. |
+| Fit Criterion   | Following an initial and necessary pre-match setup phase, the system will start the dungeon-crawling phase. |
 | Priority        | Very High                                                         |
 
-| ID: FR-51       | Type: Functional (Primary Gameplay Mode)                          |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 40, 44         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | The final phase must be the final boss phase.                     |
-| Rationale       | The game's storyline progresses in a way that heroes end up fighting the final boss of the dungeon in order to achieve their final objective. |
-| Fit Criterion   | Following all other phases, the system will finally initialize the final boss phase. |
-| Priority        | Very High                                                         |
-
-| ID: FR-52       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-25       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 29         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | UT-DC1, ST-DI2                                                            |
@@ -674,8 +632,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The system will spawn minions in predesignated locations according to previously scripted quantity and attributes. |
 | Priority        | High                                                              |
 
-
-| ID: FR-53       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-26       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 29         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-C9                                                             |
@@ -684,7 +641,25 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The system shall know the heroes' real-time location and the AI will control minions to automatically follow and attack them. |
 | Priority        | High                                                              |
 
-| ID: FR-54       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-27       | Type: Functional (Primary Gameplay Mode)                          |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 29         | Originator: Susan Yuen (Dec 6, 2018)                             |
+| Test Cases      | N/A                                                            |
+| Description     | The system shall be able to spawn artifacts.                        |
+| Rationale       | Artifacts are a necessary component of the currency and win condition mechanics of the game. They are also a major objective of the players. |
+| Fit Criterion   | The system will spawn artifacts in random locations according to previously scripted characteristics. |
+| Priority        | High                                                              |
+
+| ID: FR-28       | Type: Functional (Primary Gameplay Mode)                          |
+|:----------------|:------------------------------------------------------------------|
+| PUC: 29         | Originator: Susan Yuen (Dec 6, 2018)                             |
+| Test Cases      | N/A                                                            |
+| Description     | Each artifact shall have a pre-determined price attached to it. |
+| Rationale       | Artifacts are a necessary component of the currency and win condition mechanics of the game. They are also a major objective of the players. In order to incite priority of objectives, a price must be attached to the artifacts to entice players to go after it, or to re-prioritize their current goals. |
+| Fit Criterion   | The system will have a set price for each spawned artifact in the game. |
+| Priority        | High                                                              |
+
+| ID: FR-29       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 3, 4, 22   | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | UT-CS3, UT-CS4                                                    |
@@ -693,7 +668,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The system will analyze character attributes and a combination of other factors to calculate the resulting damage using predetermined rules set in the game. |
 | Priority        | High                                                              |
 
-| ID: FR-55       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-30       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 3, 4, 5, 20   | Originator: Susan Yuen (Oct 15, 2018)                          |
 | Test Cases      | UT-CS3, UT-CS4, UT-CC1, ST-C3, ST-C7, ST-C8                       |
@@ -702,7 +677,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The system will analyze attacks performed in the game and apply the correct damage done by depleting the health of affected characters in accordance. |
 | Priority        | Very High                                                         |
 
-| ID: FR-56       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-31       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 8          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-AI10, ST-AI11, ST-AI12                                         |
@@ -711,7 +686,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When an item is selected from the inventory in the hero status window, its predetermined effect occurs immediately. |
 | Priority        | Medium                                                            |
 
-| ID: FR-58       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-32       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 19         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-AS6, ST-AS12, ST-DS6                                           |
@@ -720,24 +695,24 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Health status will be visible on-screen at all times during gameplay with combat components, shown above the head of all characters possessing health. |
 | Priority        | High                                                              |
 
-| ID: FR-61       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-33       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 45         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 45         | Originator: Susan Yuen (Dec 6, 2018)                             |
 | Test Cases      | ST-W3                                                             |
-| Description     | The system shall end with the attacker's victory if the attackers successfully clear all stages. |
-| Rationale       | The win condition must be enforced at the end of the game. In this case, the win condition for the attacker side is when the attackers successfully clear the main objectives for each stage. |
-| Fit Criterion   | When the attackers complete each stage including successfully defeating the final boss at the last stage, the game ends in the attacker's victory. |
+| Description     | The system shall end with one of the players' victory when the time limit is reached. |
+| Rationale       | The win condition must be enforced at the end of the game. In this case, the win condition is that the game will end once the time limit is reached with the victory of the player possessing the most points. |
+| Fit Criterion   | When the time limit of 15 minutes is reached, the player possessing the highest score wins. |
 | Priority        | Very High                                                         |
 
-| ID: FR-62      | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-34      | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: N/A         | Originator: Simon Ma (Oct 18, 2018)                             |
-| Description     | The map shall always contain more than 1 path from the entrance |
-| Rationale       | This allows Attackers more options regarding the route they can take to reach their goal. |
-| Fit Criterion   | When creating maps, the map will be checked to ensure that 2 or more paths exist between the start to finish. |
+| PUC: N/A         | Originator: Susan Yuen (Dec 6, 2018)                             |
+| Description     | The map shall accommodate for symmetry for each player in the game. |
+| Rationale       | Symmetry allows for fairness in reaching for objectives and battle interaction between different players. |
+| Fit Criterion   | The map will not favor one player more than the others in terms of spawn location of the players and the objectives. None of the players will be at an advantage or disadvantage. |
 | Priority        | Medium                                                         |
 
-| ID: FR-63      | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-35      | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 33        | Originator: Simon Ma (Oct 18, 2018)                             |
 | Description     | The UI will always tell the player the current status of the game. |
@@ -778,7 +753,7 @@ The budget constraint for the development of the game is $200 for possible purch
 |:----------------|:------------------------------------------------------------------|
 | PUC: 41, 43     | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-M11                                                            |
-| Description     | The system must allow the players to join the match via LAN network when the players select the "Join Match" Button. |
+| Description     | The system must allow the players to join a match via LAN network when the players select the "Join Match" Button. |
 | Rationale       | The system should allow users to join a match when desired. This is necessary to allow players to connect to each other to play the game.  |
 | Fit Criterion   | When players select the "Join Match" option from the “Start Game” menu, the system will allow them to connect to an existing match with those they are connected to through LAN. |
 | Priority        | High                                                              |
@@ -930,9 +905,9 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: NFR-10    | Type: Non-Functional (Usability and Humanity - Personalization)                                   |
 |:--------------|:--------------------------------------------------------------------------------------------------|
 | PUC: 12, 14    | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
-| Description   | Attackers will be able to customize their character to suit their style of play.               |
-| Rationale     | The attackers should be made to feel like they them-self are the ones exploring, therefore created character should represent a persona of them-self. |
-| Fit Criterion | Attacking characters will be able to choose different skills before the game starts, as well as customize it further as the game progresses. |
+| Description   | Players will be able to customize their character to suit their style of play.               |
+| Rationale     | The players should be made to feel like they themselves are the ones exploring, therefore their created character should represent a persona of themselves. |
+| Fit Criterion | Players will be able to choose different skills before the game starts, as well as customize it further as the game progresses. |
 | Priority      | High                                                                                              |
 
 | ID: NFR-12    | Type: Non-Functional (Usability and Humanity - Personalization)            |
@@ -1040,9 +1015,9 @@ The game does not have any robustness or fault tolerance requirements.
 | ID: NFR-22    | Type: Non-Functional (Performance - Capacity)                                                       |
 |:--------------|:----------------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                           |
-| Description   | The system should be able to handle 3 attacker characters, the current floor, and a total number of 30 enemies and traps. |
+| Description   | The system should be able to handle up to 4 players, the current map, and a total number of 40 enemies and items. |
 | Rationale     | The system should be expected to handle the greatest possible number of character, NPC, or item spawns.  |
-| Fit Criterion | The game renders 3 characters and 30 different objects in the current map without showing noticeable signs of game latency or performance issues. |
+| Fit Criterion | The game renders 4 characters and 40 different objects in the current map without showing noticeable signs of game latency or performance issues. |
 | Priority      | High                                                                                                |
 
 ### Scalability and Extensibility Requirements
@@ -1060,9 +1035,9 @@ The game does not have any robustness or fault tolerance requirements.
 | ID: NFR-24    | Type: Non-Functional (Performance - Longevity)                                    |
 |:--------------|:----------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                         |
-| Description   | A match of the game must have a play-time of at least fifteen minutes.            |
+| Description   | A match of the game must have a play-time of at exactly fifteen minutes.          |
 | Rationale     | The final product must be playable for fifteen minutes for the graded demo.       |
-| Fit Criterion | The player will be able to set up their characters or deck, potentially play through 3 floors, and potentially the final boss (assuming attackers don't die and lose prematurely). |
+| Fit Criterion | The player will be able to set up their characters and play the match for a duration of fifteen minutes before the win condition is met. |
 | Priority      | Very High                                                                         |
 
 ## Operational and Environmental Requirements
@@ -1073,7 +1048,7 @@ The game does not have any robustness or fault tolerance requirements.
 |:--------------|:----------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                         |
 | Description   | The game will run on Windows 7 and up, or Linux desktops with a graphic card of GTX 550 (or equivalent) or higher. |
-| Rationale     | This will support the platform of most PC gamers.                                                                                 |
+| Rationale     | This will support the platform of most PC gamers.  |
 | Fit Criterion | A person boots this game on a windows 8 desktop with a GTX 550 graphics card.                                                                                 |
 | Priority      | High                                                                              |
 
@@ -1133,7 +1108,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                         |
 | Description   | The product will not purposefully be offensive to any religious or ethnic group.  |
 | Rationale     | Being offensive to any racial or religious groups will potentially limit the player base, as well as cause issues with publishing. |
-| Fit Criterion | ?                                                                                 |
+| Fit Criterion | The content of the game will not include any questionable material that may be offensive to some groups. |
 | Priority      | Very High                                                                         |
 
 ## Legal Requirements
@@ -1211,7 +1186,7 @@ No training is required because common computer hardware is being used.
 Due to the time constraints, the following features are placed in the waiting room:
 * Dynamic/random map generation for replayability
 * Single player support
-* dynamic player allocations, 4 player matches
+* Dynamic player allocations with up to 4 player matches
 
 ## Ideas for Solutions
 There are no ideas for solutions offered at this time.
