@@ -43,13 +43,13 @@ File Descriptions By Folder Names
 ----
 *Note that all scripts are written in C# and have the .cs extention* 
 
-| Animation ||
+| Animation | Purpose of Script|
 |:---:|----------|
 | Acontroller | Test script for manually testing the animation transitions. |
 | RangedSpell | Used only for testing. This script does a basic projectile launch to compliment the animations. |
 
 
-| Attacker  | |
+| Attacker  | Purpose of Script|
 |:---:|----------|
 | AbilityManager| Used to control which skills are equiped to a hero/character. |
 | CharacterMovement| Used for calucation of player velocity. |
@@ -58,25 +58,25 @@ File Descriptions By Folder Names
 | HeroSetup | For setting up the character when spawned on the network. |
 | Score| For tracking score for the player. |
 
-| Attacker/Abilities  | |
+| Attacker/Abilities  | Purpose of Script|
 |:---:|----------|
 | AbilityCaster| Script used tooi cast a skill for the player. |
 | Skill | Used to describe skills. Utilizes Scriptable object to make skill creation simpler when complete. |
 
-| Attacker/Abilities/enums  | |
+| Attacker/Abilities/enums  |Purpose of Script |
 |:---:|----------|
 | CastType| Different casting definitions for skills. |
 | DamageTime | Time in which damage is applied. (ie. instant, damage over time, etc.) |
 | MovementType | Movement incured from the skill. can be used to set things like recoil or damaging teleport skills. |
 | Stats | Stats for the player.|
 
-| Attacker/Heroes  | |
+| Attacker/Heroes  | Purpose of Script|
 |:---:|----------|
 | Hero| Scriptable Object code that allows for the quick definition of additional heroes. Allows for easy addition of content later on. Doubles as a base character sheet contain stats. |
 | HeroType | Enum Defining the types of heroes available. |
 | NetworkHeroManager | Used to communicate character information to the server. |
 
-| Combat  | |
+| Combat  | Purpose of Script|
 |:---:|----------|
 | CharacterCombat | Handles basic combat abilities for characters. Currently that is just the basic attack. |
 | CharacterStats | Current way of tracking player statistics, this will be moved and overhauled and most likeley will be deleted. |
@@ -84,11 +84,11 @@ File Descriptions By Folder Names
 | EnemyStats | Will be deprecated. Original intention was to store enemy stats and behaviour types. Will be implemented in the future as a scriptable object. |
 | Stat | For storing character values in a isolated and modular way.|
 
-| Combat  | |
+| Combat  | Purpose of Script|
 |:---:|----------|
 | CharacterCombat | Handles basic combat abilities for characters. Currently that is just the basic attack. |
 
-| Game-Management  | |
+| Game-Management  | Purpose of Script|
 |:---:|----------|
 | DamageType | The differentdamage type used in game stored as an enum for use in other scripts. |
 | DungeonController | Used to control the dungeon status during play.|
@@ -97,7 +97,7 @@ File Descriptions By Folder Names
 | Interactable | Base script to inherit from for other object to use. |
 |objectiveController | This script is for controlling delegation of relics. |
 
-| Network  | |
+| Network  |Purpose of Script |
 |:---:|----------|
 | DisconnectListenerSetup | This script adds a listener to the UI for disconnecting from the server. |
 | HostListenerSetUp| Adds listener for creating a host in game.|
@@ -105,15 +105,15 @@ File Descriptions By Folder Names
 | NetworkGameController | Intended to keep track of game state on the server. |
 | NetworkManagerExtension | An extension of the Unity provided NetworkManager with some custom functions to set up UI. |
 
-|Player-General||
+|Player-General|Purpose of Script|
 |:---:|----------|
 | ArtifactController | With the redo of scope, this pertains to the new objective to collect artifacts.|
 
-| Services ||
+| Services |Purpose of Script|
 |:---:|----------|
 |IUnityServices|  Interface for accessing Unity services. Needed for performing tests with Unity.|
 
-|UI||
+|UI|Purpose of Script|
 |:---:|----------|
 |InGameMenuController| Controlling listeners in the Menu. |
 | MainMenu| Used for implementing some menu functionality through code rather than through the unity editor interface.|
