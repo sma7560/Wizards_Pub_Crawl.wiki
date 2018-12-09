@@ -42,6 +42,7 @@ Folder Descriptions
 File Descriptions By Folder Names
 ----
 *Note that all scripts are written in C# and have the .cs extention* 
+
 | Animation ||
 |:---:|----------|
 | Acontroller | Test script for manually testing the animation transitions. |
