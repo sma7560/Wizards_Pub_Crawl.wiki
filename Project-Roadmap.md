@@ -19,6 +19,11 @@ Folder Hierarchy : From  *Assets\Scripts* as Root
 ├── Player-General
 ├── Services
 └── UI
+
+No Longer in Use (From Old Scope)
+├── Defender
+└├── Cards
+
 ```
 
 Folder Descriptions
