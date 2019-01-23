@@ -6,6 +6,8 @@
 
 **Course**: Software Engineering 4GP6
 
+## Strategy for Issue Resolution
+
 ## Issue Breakdown
 
 | Description                           | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
