@@ -8,6 +8,17 @@
 
 <!------------------------------ 1. Issue Breakdown ------------------------------->
 
+## Legend
+### Priority
+Priority is organized into 4 categories:
+1. **P0 - urgent priority**; allocated to issues that are game breaking and must be fixed ASAP.
+2. **P1 - high priority**; allocated to issues which have been deemed important and need work.
+3. **P2 - medium priority**
+4. **P3 - low priority**; allocated to issues which will be worked on once all important issues are set aside.
+
+
+<!------------------------------ 2. Issue Breakdown ------------------------------->
+
 ## Issue Breakdown
 
 ### Menu & UI
