@@ -31,6 +31,9 @@ Priority is organized into 4 categories:
 | Add more content to the main menu. | 182 | User thinks that the main menu looks too simplistic, and that adding graphics would look better. This has already been planned, and we are looking to add footage of the dungeon to replace the current colour background. | P2 | March 30, 2019 |
 | Join match button looks like a title. | 183 | Due to the placement of the "Join Match" button, user thought that it was a title. Moving the button below the IP address field can make it seem more like a button rather than a title. | P3 | March 30, 2019 |
 | Some UI elements are hard to see. | 175 | Particularly, Q and E elements on player UI is hard to see on a black background. A change in the colouring (such as an outline on the text) would fix this issue. | P3 | March 30, 2019 |
+| Game Options not persisting | 105 | Volume option does not persist after loading screens. | P3 | March 30, 2019 |
+| Correct Spelling in menus | 127, Misc | line on the text) would fix this issue. | P3 | March 30, 2019 |
+
 
 ### Map
 
