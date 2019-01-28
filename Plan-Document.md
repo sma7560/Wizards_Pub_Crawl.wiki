@@ -40,7 +40,7 @@ Priority is organized into 4 categories:
 | When a new game starts, some texts on the left side are blocked. | 147 | Submitter did not attach any images, so it is unclear at what stage this occurs and with what text. Commented asking for images. | ? | March 30, 2019 |
 | Network settings menu option doesn't do anything. | 151, 158 | This menu will be removed. | P3 | March 30, 2019 |
 | There is an in-game graphics menu that doesn't do anything as it only offers one resolution and one preset (High). | 157 | We will likely remove the in-game graphics menu. | P3 | March 30, 2019 |
-| UI says player is Joining "Forsaken" when it should say "Seekers" | 159 | We will alter the text to correctly display "Seekers" | P2 | February 28, 2019 |
+| UI has incorrect spelling/labelling | 127, 159 | We will alter the text to correctly display, fixing spelling errors and displayed text. | P2 | February 28, 2019 |
 | Display the maximum number of players allowed during a match. | 160 | We will add that to the UI. | P2 | February 28, 2019 |
 
 ### Map
@@ -54,6 +54,7 @@ Priority is organized into 4 categories:
 | Attacks go through walls | 66 | Attacks from characters go through walls. Adding rigid body to these projectiles should solve problem. | P1 | February 28, 2019 |
 | Artifact does not properly interact with map. | 72, 53, 98 | The artifact when dropped is embedded into the ground. Sometimes, it falls through completely. Potential fix is to have the artifact spawn a bit above ground, and have it "fall" down using gravity. | P1 | February 28th, 2019 |
 | Part of the map cannot be walked on.| 84, 92, 97|Some texture of the walls are off, so there is actually a wall so it can't be walked on.  Will rework the wall's texture.| P2 | February 29, 2019 |
+| Change map's visual textures to make for a more unique environment.| 110, 119, 120 | One of the few issues for the map that won't be focused on as it has no real impact on gameplay and is more of a nice to have. | P3 | March 29, 2019 |
 
 ### Networking
 
@@ -63,12 +64,15 @@ Priority is organized into 4 categories:
 | Display for number of characters connected incorrect for player 1 | 60 | The display for number of characters connected is never updated after initiliazed. Add an update function for UI whenever new player joins | P2 | March 30, 2019 |
 | Scoreboard is shown way too late after the match ended | 82, 100|We will set a new timer for the scoreboard.| P3 | February 29, 2019 |
 | The menu function after game ended doesn't work on guest's game. | 87|This is a network bug, further investigation is necessary| P2 | February 29, 2019 |
+| Error handling on occupied IP | 107 | When running the game twice on the same computer, using the same IP for LAN causes the game to break as there is no proper error handling. | P0 | February 29, 2019 |
+| LAN Lobby Listing | 118 | Suggestion that might be implemented if there is time but it allows for easier connection/networking use for the player. | P3 | March 29, 2019 |
 
 ### Game Objectives
 
 | Description                | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
 |----------------------------|-----------------|-----------------------------------------------------------------------------------------------|----------------|---------------|
 | Objectives status not updated | 67, 135 | Objectives status does not update. This will be implemented soon. | P1 | February 28, 2019 |
+| Provide players information on in game events such as the objective being claimed, etc. | 114 | Gives players more information to make decisions in game. | P1 | February 28, 2019 |
 
 ### Skills
 
@@ -94,7 +98,8 @@ Priority is organized into 4 categories:
 | Add click-and-drag to rearrange skills | 140 | Skills can already be rearranged by unequipping and reequipping as necessary. While this would streamline the process, it is a low priority. | P3 | March 30, 2019 |
 | Character model does not face the direction of movement. | 148 | Can be fixed by coding the model to rotate in sync with its movement direction, or by switching to a third-person perspective. | P3 | March 30, 2019 |
 | E button in corner does not do anything. | 155 | E was originally reserved for a currently unimplemented item system. We are deciding whether to keep or drop the system. | P2 | February 28, 2019 |
-
+| Mouse Controls Locking up | 125 | In seperate instances when the actions to try and recreate this issue were performed the issue did not present itself. This control locking is currently under investigation. | P2 | February 28, 2019 |
+| Diagonal movement is faster than simple vertical/horizontal movement | 126 | This is caused by some internal logic for movement that needs to be altered. | P2 | February 28, 2019 |
 
 ### Stats
 
@@ -103,6 +108,7 @@ Priority is organized into 4 categories:
 | Stat allocation for Player 2 is initially all 0. | 133, 176 | Initially, the stats for Player 2 is set to all 0, which is incorrect. This code logic needs to be resolved. | P1 | February 28, 2019 |
 | Performing stat allocation on Player 2 does not behave as expected. | 133, 185 | There is currently a glitch with stat allocation on Player 2 (ie. incrementing/decrementing stats does not correspond to the correct stat being manipulated). This glitch will be looked into and resolved. | P1 | February 28, 2019 |
 | Players can't score through killing minions | 80|Minion script need to be reorked to fix the issue.| P2 | February 29, 2019 |
+| Explain each stat more | 111 | Player stats need more explanation on how they effect the player. This will be altered when moving on with the reconfiguration of stat system for the player side. | P3 | March 29, 2019 |
 
 ### Spawning and Death
 
