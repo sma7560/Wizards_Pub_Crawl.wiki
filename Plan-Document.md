@@ -33,6 +33,7 @@ Priority is organized into 4 categories:
 | Some UI elements are hard to see. | 175 | Particularly, Q and E elements on player UI is hard to see on a black background. A change in the colouring (such as an outline on the text) would fix this issue. | P3 | March 30, 2019 |
 | Game Options not persisting | 105 | Volume option does not persist after loading screens. | P3 | March 30, 2019 |
 | Correct Spelling in menus | 127, Misc | line on the text) would fix this issue. | P3 | March 30, 2019 |
+| Volume slider cannot be dragged fully. | 55 | User is unable to drag volume slider all the way to the right or left. This can be fixed with scaling UI. | P3 | March 30, 2019 |
 
 
 ### Map
@@ -42,18 +43,22 @@ Priority is organized into 4 categories:
 | The dungeon map has holes. | 106, 164 | A revamp of the map and prefabs used in the map could resolve issues with empty spaces between tiles. | P2 | February 28, 2019 |
 | Monsters can move through walls. | 171 | Need to look into how the map is baked (for navmesh agent of how monsters navigate) and fix issues with walls. A revamp of the map will resolve this issue. | P1 | February 28, 2019 |
 | Able to walk through some walls. | 181 | Some of the walls do not have a collider, which will need to be fixed during map revamp. | P1 | February 28, 2019 |
+| Walls can be clipped through. | 49 | Players can sometimes clip through walls, and become unable to return to the actual map. Adding double face walls, or switching to 3D models would solve this. | P1 | Deadline |
+| Attacks go through walls | 66 | Attacks from characters go through walls. Adding rigid body to these projectiles should solve problem. | P1 | February 28, 2019 |
+| Artifact does not properly interact with map. | 72, 53 | The artifact when dropped is embedded into the ground. Sometimes, it falls through completely. Potential fix is to have the artifact spawn a bit above ground, and have it "fall" down using gravity. | P1 | February 28th, 2019 |
 
 ### Networking
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |------------------------------------------------------------------|:---------------:|-------------------------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
-| Rotation of player not shown correctly on other player's screen. | 180 | The rotation of other players is not shown correctly due to networking issues, which need to be resolved as soon as possible. | P0 | February 28, 2019 |
+| Rotation of player not shown correctly on other player's screen. | 180, 61 | The rotation of other players is not shown correctly due to networking issues, which need to be resolved as soon as possible. | P0 | February 28, 2019 |
+| Display for number of characters connected incorrect for player 1 | 60 | The display for number of characters connected is never updated after initiliazed. Add an update function for UI whenever new player joins | P2 | March 30, 2019 |
 
 ### Game Objectives
 
 | Description                | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
 |----------------------------|-----------------|-----------------------------------------------------------------------------------------------|----------------|---------------|
-| Description of the problem | Links to issues | Determine (and document) why that feedback was given and what is the real "problem" behind it | P0, P1, P2, P3 | Deadline date |
+| Objectives status not updated | 67 | Objectives status does not update. This will be implemented soon. | P1 | February 28, 2019 |
 
 ### Skills
 
@@ -62,6 +67,7 @@ Priority is organized into 4 categories:
 | Can shoot skills through walls. | 174 | Revamp of a map could solve issues with colliders that may have resulted in skills shooting through walls. | P1 | February 28, 2019 |
 | Add more skills. | 177 | This is already planned. | P1 | February 28, 2019 |
 | Bouncing bolt path inconsistent. | 187 | The path of bouncing bolt is not predictable to users, which need to be resolved. | P3 | March 30, 2019 |
+| Skill shot does not follow direction of mouse when moving. | 64 | Users find it more intuitive for skills to aim in direction of mouse. Skill shot aiming via mouse will be added. | P3 | March 30, 2019 |
 
 ### Player Controls
 
@@ -81,12 +87,16 @@ Priority is organized into 4 categories:
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |--------------------------------------|:---------------:|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
 | Can enter walk animation while dead. | 144, 170 | Currently, the game simply rotates the model 90 degrees upon death and stops the model from moving. However, animation of walking is still possible. This needs to be resolved by using state machine in animations. | P2 | February 28, 2019 |
+| Character cannot respawn due to spawn being stuck | 47 | Monsters can follow character to spawn, and stand over the location where characters respawn, preventing them from respawning. This will be fixed by making spawn points a "safe zone" | P1 | February 28, 2019 |
+| Enemies do not change aggro after killing a player | 48 | Enemies do not find a different target for aggro after succesfully killing a player. This can be fixed, by telling the monster algorithm to look for a new object with tag "player" after it's current object with tag "player" is changed to "dead". | P1 | February 28, 2019 |
+| Player health can go under 0 | 62 | Player's health can continue going down after hitting 0. Add function to check if HP is above 0 before decrementing. | P2 | March 30, 2019 | 
+| Game continues after game over | 69 | User noticed that they could still move and attack, and enemies would still do the same after game over. A function to "pause" the game on game over will be added. | P2 | March 30, 2019 |
 
 ### Combat
 
 | Description                | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
 |----------------------------|-----------------|-----------------------------------------------------------------------------------------------|----------------|---------------|
-| Description of the problem | Links to issues | Determine (and document) why that feedback was given and what is the real "problem" behind it | P0, P1, P2, P3 | Deadline date |
+| Attribute allocation doesn't work. | 46, 58, 59 | Users complained that stat allocation did not work. Stats will be implemented into game soon. | P1 | February 28, 2019 |
 
 ### Balancing
 
@@ -95,6 +105,9 @@ Priority is organized into 4 categories:
 | Pre-phase too short for Player 2. | 162 | User feels that Player 2 does not have enough time during pre-phase. Extending pre-phase and not allowing Player 1 to enter pre-phase before Player 2 could make the game more fair. | P3 | March 30, 2019 |
 | Balance skill cooldowns. | 177 | User feels that the cooldowns are not balanced. Balancing of combat will be done after all combat issues are resolved. | P2 | March 30, 2019 |
 | Hitboxes too large. | 186 | Balancing related to combat (such as hit boxes) will be done after combat is completed. Currently, the cube monsters in place are only placeholders and not the final monsters that will be implemented. Creation of the final monsters will take balancing of hit boxes into more consideration. | P3 | March 30, 2019 |
+| Melee attacks are too weak. | 45 | User finds that melee attacks are too weak compared to monster's melee attacks. | P2 | March 30, 2019 |
+| Deathball too slow. | 51 | User says the deathball skill is too slow, and makes navigating your character after casting it troublesome | p3 | March 30, 2019 |
+| Different classes do not have different attributes. | 54 | Users say picking different classes has no difference in stat. This will be implemented soon. | P2 | February 28, 2019 |
 
 ### Invalid Issues
 
@@ -108,6 +121,13 @@ Priority is organized into 4 categories:
 | Add controller support. | 179 | Controller support is not in the requirements of the game. Support could be possible in the far future. | None | N/A |
 | Can destroy other skills with skills. | 156, 172 | This was intentional to add another layer of depth to combat. | None | N/A |
 | Character clipping during movement. | 184 | User finds that King character clips during movement. More information is needed (ie. screenshot) to understand what the user means. | None | N/A |
+| Charaacter dies when colliding with wall. | 50 | User claims to have died when walking into a wall. Was not able to replicate. More information needed. | None | N/A |
+| Characters not able/ able to walk past/not able to walk past terrain. | 65, 71 | User is unable to walk over quarter circle floor tile between perpendicular walls, and able to walk through thrones. These map design and corresponding obstacles are intentional. | None | N/A |
+| Assign ability to different keys | 70 | User suggested we change key bindings. We're content with our key bindings. | None | N/A |
+| Player 2 was able to join player 1's game, but not vice versa. | 73 | User says player 1 cannot join player 1's game. This is intended, as player 1 is host, and player 2 client. |
+| Graphics settings not included in menu settings. | 57 | User says there is no graphics settings in menu, but there is one in-game. All graphics settings option will be removed completely. | None | N/A |
+| If player has an artifact, it is not visible to other player. | 68 | User  expected to know when other player has artifact. We don't believe it is necessary to tell other player that information. | None | N/A |
+
 
 <!------------------------------ 3. Strategy for Issue Resolution ------------------------------->
 
