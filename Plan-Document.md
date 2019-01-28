@@ -190,7 +190,7 @@ As Networking is a key part of the game it is of the highest priority to finish 
 The changes here can all be done in engine and should be relatively simple to edit within unity as well as adding decorations to populate the map as well as add any aditional features to the map with respect to the in game mechanics. This is important as it contains most of the aesthetic of the game from the player perspective. 
 
 ### Character Stats
-Simplification of the stat system is needed to further 
+Simplification of the stat system is needed to further make it usable by the players in a easy to understand method. 
 
 ### Game Objectives
 Adding in the addition game objective features as promised in the requirements. This is important as it builds off of the core functionality of the game but also gives the matches content on top of the capture the flag aspect.
@@ -199,4 +199,10 @@ Adding in the addition game objective features as promised in the requirements. 
 This includes everything from additional mechanics for combat such as healing item drops, player spawning and animations synchorinization. This is important for maintaing game flow for the player.
 
 ### Skill Creation
-Skill creation is required to further enhance the different possible play styles for the different players.  Lower in the priority list 
+Skill creation is required to further enhance the different possible play styles for the different players.  Lower in the priority list as the amount of skills needed to prove game functionality isn't too high but the higher the amount the more polish the end product will be.
+
+### Menu + UI
+Most changes here will be superficial and quick to make. Not as important as it does not relate to the main game loop. Is however related to the polish of the game.
+
+### Balance
+Balancing the game will require lots of play testing as well as incremental tweaks. Will be last to be addressed as it assumes the rest of the game is working and functional. 
