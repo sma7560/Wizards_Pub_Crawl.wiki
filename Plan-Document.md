@@ -35,8 +35,13 @@ Priority is organized into 4 categories:
 | Incorrect spelling; vague descriptions. | 101, 111, 102, 127 | Text changes are quick fixes as it requires simply changing the existing text. | P3 | March 30, 2019 |
 | Volume slider cannot be dragged fully. | 55 | User is unable to drag volume slider all the way to the right or left. This was caused because the knob on the slider was hidden. This can be fixed by adding back the knob. | P3 | March 30, 2019 |
 | Network settings menu option doesn't do anything. | 151, 158 | This menu will be removed. | P3 | March 30, 2019 |
+<<<<<<< HEAD
+| There is an in-game graphics menu that doesn't do anything as it only offers one resolution and one preset (High). | 157 | We will likely remove the in-game graphics menu. | P3 | March 30, 2019 |
+| UI has incorrect spelling/labelling | 127, 159 | We will alter the text to correctly display, fixing spelling errors and displayed text. | P2 | February 28, 2019 |
+=======
 | There is an in-game graphics menu that doesn't do anything as it only offers one resolution and one preset (High). | 57, 157 | We will likely remove the in-game graphics menu. | P3 | March 30, 2019 |
 | UI says player is joining "Forsaken" when it should say "Seekers". | 159 | We will alter the text to correctly display "Seekers". | P2 | February 28, 2019 |
+>>>>>>> 722dc81a3af557bcf821e3d443a1e7747bf05ca9
 | Display the maximum number of players allowed during a match. | 160 | We will add that to the UI. | P2 | February 28, 2019 |
 
 ### Map
@@ -49,6 +54,7 @@ Priority is organized into 4 categories:
 | Artifact does not properly interact with map. | 53, 72, 98 | The artifact when dropped is embedded into the ground. Sometimes, it falls through completely. Potential fix is to have the artifact spawn a bit above ground, and have it "fall" down using gravity. | P1 | February 28, 2019 |
 | Part of the map cannot be walked on.| 65, 84, 97|Some texture of the walls are off, making the wall invisible which results in displaying parts of the floor underneath. The player believes that they should be able to walk on that part of the floor when actually there is a wall preventing them doing so.  A rework of the walls will be needed.| P2 | February 28, 2019 |
 | Perspective change to see more elements of map. | 110 | Players feels that map is too zoomed in, missing details which can be memorable in large rooms. We are currently considering switching to third-person perspective to fix map angle issues. | P1 | February 28, 2019 |
+| Change map's visual textures to make for a more unique environment.| 110, 119, 120 | One of the few issues for the map that won't be focused on as it has no real impact on gameplay and is more of a nice to have. | P3 | March 29, 2019 |
 
 ### Networking
 
@@ -58,6 +64,8 @@ Priority is organized into 4 categories:
 | Scoreboard shown when more than 1 player is trying to create a dungeon, soft locking the game for the second player. | 87, 100, 107 | This networking and scoreboard issue needs to be fixed in the code. | P0 | February 28, 2019 |
 | Incorrect character was spawned. | 78 | This is a rare bug, further investigation is necessary. Very likely to be networking related. | P2 | February 28, 2019 |
 | Number of characters shows maximum of 2. | 77, 79 | Right now, the game is designed for a maximum of 2 players. We will need to add a limitation to the number of players that can connect to the game to prevent these issues. | P1 | February 28, 2019 |
+| Error handling on occupied IP | 107 | When running the game twice on the same computer, using the same IP for LAN causes the game to break as there is no proper error handling. | P0 | February 29, 2019 |
+| LAN Lobby Listing | 118 | Suggestion that might be implemented if there is time but it allows for easier connection/networking use for the player. | P3 | March 29, 2019 |
 
 ### Game Objectives
 
@@ -65,6 +73,7 @@ Priority is organized into 4 categories:
 |------------------------------------------------------------------|:---------------:|-------------------------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
 | Objectives status not updated. | 67, 135 | Objectives are not yet implemented, but is planned for implementation soon. | P1 | March 30, 2019 |
 | If player has an artifact, it is not visible to other player. | 68 | Players should be able to see if the other player is currently holding an artifact or not to incentivise them to attack that player. This issue will need to be looked into. | P1 | February 28, 2019 |
+| Provide players information on in game events such as the objective being claimed, etc. | 114 | Gives players more information to make decisions in game. | P1 | February 28, 2019 |
 
 ### Skills & Combat
 
@@ -90,6 +99,8 @@ Priority is organized into 4 categories:
 | Add click-and-drag to rearrange skills. | 140 | Skills can already be rearranged by unequipping and reequipping as necessary. While this would streamline the process, it is a low priority. | P3 | March 30, 2019 |
 | Character model does not face the direction of movement. | 148 | Can be fixed by coding the model to rotate in sync with its movement direction, or by switching to a third-person perspective. | P3 | March 30, 2019 |
 | E button in corner does not do anything. | 155 | E was originally reserved for a currently unimplemented item system. We are deciding whether to keep or drop the system. | P2 | February 28, 2019 |
+| Mouse Controls Locking up | 125 | In seperate instances when the actions to try and recreate this issue were performed the issue did not present itself. This control locking is currently under investigation. | P2 | February 28, 2019 |
+| Diagonal movement is faster than simple vertical/horizontal movement | 126 | This is caused by some internal logic for movement that needs to be altered. | P2 | February 28, 2019 |
 | Characters should each have different appearances. | 153 | This is low priority as it does not affect game functionality. Additionally, some different character models already exist. | P3 | April 1, 2019 |
 | Players can perform actions during pre-phase. | 74 | The current code logic does not lock player actions during pre-phase. This state needs to be added. | P1 | March 30, 2019 |
 
@@ -101,6 +112,7 @@ Priority is organized into 4 categories:
 | Stat allocation for Player 2 is initially all 0. | 58, 93, 133, 176 | Initially, the stats for Player 2 is set to all 0, which is incorrect. This code logic needs to be resolved. | P1 | February 28, 2019 |
 | Performing stat allocation on Player 2 does not behave as expected. | 59, 133, 185 | There is currently a glitch with stat allocation on Player 2 (ie. incrementing/decrementing stats does not correspond to the correct stat being manipulated). This glitch will be looked into and resolved. | P1 | February 28, 2019 |
 | Attribute allocation does not affect gameplay. | 46, 52 | Character stats are not yet implemented and therefore currently do nothing. A stat rework will be done to address this. | P1 | February 28, 2019 |
+| Explain each stat more | 111 | Player stats need more explanation on how they effect the player. This will be altered when moving on with the reconfiguration of stat system for the player side. | P3 | March 29, 2019 |
 
 ### Spawning and Death
 
@@ -120,7 +132,7 @@ Priority is organized into 4 categories:
 | Pre-phase too short for Player 2. | 85, 86, 162 | User feels that Player 2 does not have enough time during pre-phase. Extending pre-phase and not allowing Player 1 to enter pre-phase before Player 2 could make the game more fair. | P3 | March 30, 2019 |
 | Balance skill cooldowns. | 177 | User feels that the cooldowns are not balanced. Balancing of combat will be done after all combat issues are resolved. | P2 | March 30, 2019 |
 | Hitboxes too large. | 186 | Balancing related to combat (such as hit boxes) will be done after combat is completed. Currently, the cube monsters in place are only placeholders and not the final monsters that will be implemented. Creation of the final monsters will take balancing of hit boxes into more consideration. | P3 | March 30, 2019 |
-| Melee attacks are too weak. | 45 | User finds that melee attacks are too weak compared to monster's melee attacks. | P2 | March 30, 2019 |
+| Melee attacks are too weak. | 45, 128 | User finds that melee attacks are too weak compared to monster's melee attacks. | P2 | March 30, 2019 |
 | Deathball too slow. | 51 | User says the deathball skill is too slow, and makes navigating your character after casting it troublesome. A rework on deathball for balancing issues will be needed. | P3 | March 30, 2019 |
 | Different classes do not have different attributes. | 54 | Users say picking different classes has no difference in stats. This will be implemented soon. | P2 | February 28, 2019 |
 | Deathball kills its caster too easily. | 134 | Potential fixes include immobilizing the player while casting, or removing self damage altogether. A rework on deathball will be considered. | P2 | February 28, 2019 |
@@ -158,7 +170,10 @@ Priority is organized into 4 categories:
 | All players disconnect from match when one player disconnects. | 81 | This is intentional, as the match cannot go on without all players. |
 | Shrink map size. | 99 | We believe that the current map size fits our purposes. The user may have felt that it was too big due to the lack of activities and objectives, but these will be added to populate the map more. |
 | Provide a mini-map. | 112 | We are not intending to provide a mini-map as this will add another layer of difficulty to the game. |
-
+| Controller Support | 108 | In its current stage controller support is not going to be implemented and the game was never designed to have controller support in mind.|
+| Edit Player Name in game | 129 | This suggestion is outside of scope and irrelevant to core gameplay. |
+| Stat Distribution Changes | 130 | The stat system for the prephase of the game is going to be changed such that there are no longer micro inputs to character stats. This suggestion then becomes irrelevant. |
+| Moving Skills Around | 131 | The game already has a method to move skills around the skill bar. Needlessly polishing it will be a poor allocation of time. |
 <!------------------------------ 3. Strategy for Issue Resolution ------------------------------->
 
 ## Strategy for Issue Resolution
