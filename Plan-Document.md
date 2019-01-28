@@ -35,13 +35,8 @@ Priority is organized into 4 categories:
 | Incorrect spelling; vague descriptions. | 101, 111, 102, 127 | Text changes are quick fixes as it requires simply changing the existing text. | P3 | March 30, 2019 |
 | Volume slider cannot be dragged fully. | 55 | User is unable to drag volume slider all the way to the right or left. This was caused because the knob on the slider was hidden. This can be fixed by adding back the knob. | P3 | March 30, 2019 |
 | Network settings menu option doesn't do anything. | 151, 158 | This menu will be removed. | P3 | March 30, 2019 |
-<<<<<<< HEAD
-| There is an in-game graphics menu that doesn't do anything as it only offers one resolution and one preset (High). | 157 | We will likely remove the in-game graphics menu. | P3 | March 30, 2019 |
-| UI has incorrect spelling/labelling | 127, 159 | We will alter the text to correctly display, fixing spelling errors and displayed text. | P2 | February 28, 2019 |
-=======
 | There is an in-game graphics menu that doesn't do anything as it only offers one resolution and one preset (High). | 57, 157 | We will likely remove the in-game graphics menu. | P3 | March 30, 2019 |
 | UI says player is joining "Forsaken" when it should say "Seekers". | 159 | We will alter the text to correctly display "Seekers". | P2 | February 28, 2019 |
->>>>>>> 722dc81a3af557bcf821e3d443a1e7747bf05ca9
 | Display the maximum number of players allowed during a match. | 160 | We will add that to the UI. | P2 | February 28, 2019 |
 
 ### Map
