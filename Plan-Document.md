@@ -36,6 +36,7 @@ Priority is organized into 4 categories:
 | Volume slider cannot be dragged fully. | 55 | User is unable to drag volume slider all the way to the right or left. This can be fixed with scaling UI. | P3 | March 30, 2019 |
 | Player's action is enabled in pre-phase | 74 | Creating new state for the characterts in pre-phase would fix this issue. | P3 | March 30, 2019 |
 |The remaining attributes point can't be revealed unless starting to assign attribute | 93|We will rework the pre-phase to solve the issues| P | February 29, 2019 |
+| No instruction in “How to play”| 95|We will implemt text instruction in vext version| P2 | February 29, 2019 |
 
 
 
@@ -48,16 +49,16 @@ Priority is organized into 4 categories:
 | Able to walk through some walls. | 181 | Some of the walls do not have a collider, which will need to be fixed during map revamp. | P1 | February 28, 2019 |
 | Walls can be clipped through. | 49 | Players can sometimes clip through walls, and become unable to return to the actual map. Adding double face walls, or switching to 3D models would solve this. | P1 | Deadline |
 | Attacks go through walls | 66 | Attacks from characters go through walls. Adding rigid body to these projectiles should solve problem. | P1 | February 28, 2019 |
-| Artifact does not properly interact with map. | 72, 53 | The artifact when dropped is embedded into the ground. Sometimes, it falls through completely. Potential fix is to have the artifact spawn a bit above ground, and have it "fall" down using gravity. | P1 | February 28th, 2019 |
-| Part of the map cannot be walked on.| 84, 92|Some texture of the walls are off, so there is actually a wall so it can't be walked on.  Will rework the wall's texture.| P2 | February 29, 2019 |
+| Artifact does not properly interact with map. | 72, 53, 98 | The artifact when dropped is embedded into the ground. Sometimes, it falls through completely. Potential fix is to have the artifact spawn a bit above ground, and have it "fall" down using gravity. | P1 | February 28th, 2019 |
+| Part of the map cannot be walked on.| 84, 92, 97|Some texture of the walls are off, so there is actually a wall so it can't be walked on.  Will rework the wall's texture.| P2 | February 29, 2019 |
 ### Networking
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |------------------------------------------------------------------|:---------------:|-------------------------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
 | Rotation of player not shown correctly on other player's screen. | 180, 61 | The rotation of other players is not shown correctly due to networking issues, which need to be resolved as soon as possible. | P0 | February 28, 2019 |
 | Display for number of characters connected incorrect for player 1 | 60 | The display for number of characters connected is never updated after initiliazed. Add an update function for UI whenever new player joins | P2 | March 30, 2019 |
-|Scoreboard is shown way too late after the match ended | 82|We will set a new timer for the scoreboard.| P3 | February 29, 2019 |
-|The menu function after game ended doesn't work on guest's game | 87|This is a network bug, further investigation is necessary| P2 | February 29, 2019 |
+|Scoreboard is shown way too late after the match ended | 82, 100|We will set a new timer for the scoreboard.| P3 | February 29, 2019 |
+|The menu function after game ended doesn't work on guest's game. | 87|This is a network bug, further investigation is necessary| P2 | February 29, 2019 |
 
 
 ### Game Objectives
@@ -80,7 +81,7 @@ Priority is organized into 4 categories:
 | Description                | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
 |----------------------------|-----------------|-----------------------------------------------------------------------------------------------|----------------|---------------|
 | Description of the problem | Links to issues | Determine (and document) why that feedback was given and what is the real "problem" behind it | P0, P1, P2, P3 | Deadline date |
-| Inconsistent moving speed | 75 | Need to rework animation and movement script to fix this issue. | P2 | February 29, 2019 |
+| Inconsistent moving speed | 75, 96 | Need to rework animation and movement script to fix this issue. | P2 | February 29, 2019 |
 
 ### Stats
 
@@ -107,6 +108,7 @@ Priority is organized into 4 categories:
 | Attribute allocation doesn't work. | 46, 58, 59 | Users complained that stat allocation did not work. Stats will be implemented into game soon. | P1 | February 28, 2019 |
 |Player's health sometimes not affected by minions | 74|Minion's script need to be reorked so it moved on to next target| P1 | February 28, 2019 |
 |Spell direction is not correct at the first time | 83|we will rework the animation to fix the issue| P2 | February 29, 2019 |
+| Minions will decrease player’s health even he/she’s dead| 94|Will rework minion script so it go after a new target| P3 | February 29, 2019 |
 
 
 
@@ -141,6 +143,7 @@ Priority is organized into 4 categories:
 | If player has an artifact, it is not visible to other player. | 68 | User  expected to know when other player has artifact. We don't believe it is necessary to tell other player that information. | None | N/A |
 |Number of character shows maximum of 2 | 77, 79|Right now the game is desinged for maximum 2 players.| None | N/A |
 |If the cast is spell right when the player’s health hits 0, the spell still comes out. | 91|Described issues was intended in the game design.| None |N/A |
+
 
 
 
