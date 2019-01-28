@@ -25,14 +25,14 @@ Priority is organized into 4 categories:
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |---------------------------------------|:---------------:|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|----------------|
-| Add error messages. | 113, 161 | Currently, if users perform invalid actions (such as joining a game without entering a valid IP address), there is no feedback at all from the game. This can leave users in confusion on what the current state of the game is and why their action resulted in no feedback. Therefore, adding error messages would remove this confusion. | P2 | March 30, 2019 |
-| Add instructions or a tutorial. | 95, 154, 163 | Currently, a lot of game mechanics and controls have no description, leading to a lot of confusion on how the game operates and how to play. Therefore, adding a tutorial or instruction section could remedy a lot of the confusion regarding how to play the game and how the game works. | P2 | March 30, 2019 |
+| Add error messages. | 81, 113, 161 | Currently, if users perform invalid actions (such as joining a game without entering a valid IP address), there is no feedback at all from the game. This can leave users in confusion on what the current state of the game is and why their action resulted in no feedback. Therefore, adding error messages would remove this confusion. | P2 | March 30, 2019 |
+| Add instructions or a tutorial. | 95, 111, 154, 163 | Currently, a lot of game mechanics and controls have no description, leading to a lot of confusion on how the game operates and how to play. Therefore, adding a tutorial or instruction section could remedy a lot of the confusion regarding how to play the game and how the game works. | P2 | March 30, 2019 |
 | Add more options to the options menu. | 169 | User thinks that the options menu looks barren with only the volume option. More options such as master volume, volume for sfx, volume of music, and etc. were planned for future implementation, which would make the options menu seem less barren. | P3 | March 30, 2019 |
 | Add more content to the main menu. | 182 | User thinks that the main menu looks too simplistic, and that adding graphics would look better. This has already been planned, and we are looking to add footage of the dungeon to replace the current colour background. | P2 | March 30, 2019 |
 | Join match button looks like a title. | 183 | Due to the placement of the "Join Match" button, user thought that it was a title. Moving the button below the IP address field can make it seem more like a button rather than a title. | P3 | March 30, 2019 |
 | Some UI elements are hard to see. | 175 | Particularly, Q and E elements on player UI is hard to see on a black background. A change in the colouring (such as an outline on the text) would fix this issue. | P3 | March 30, 2019 |
 | Game options not persisting. | 105 | The volume option does not persist after finishing the game. This is a coding error, as the volume setting is not carried over from game scene to menu scene, and is reset back to the default of 100 (max volume). | P3 | March 30, 2019 |
-| Incorrect spelling in menu. | 127 | Spelling issues in the menu are quick fixes as it requires simply changing the text. | P3 | March 30, 2019 |
+| Incorrect spelling; vague descriptions. | 101, 111, 102, 127 | Text changes are quick fixes as it requires simply changing the existing text. | P3 | March 30, 2019 |
 | Volume slider cannot be dragged fully. | 55 | User is unable to drag volume slider all the way to the right or left. This was caused because the knob on the slider was hidden. This can be fixed by adding back the knob. | P3 | March 30, 2019 |
 | Players can perform actions during pre-phase. | 74 | The current code logic does not lock player actions during pre-phase. This state needs to be added. | P3 | March 30, 2019 |
 | Network settings menu option doesn't do anything. | 151, 158 | This menu will be removed. | P3 | March 30, 2019 |
@@ -44,19 +44,20 @@ Priority is organized into 4 categories:
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |----------------------------------|:---------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
-| The dungeon map has holes. | 106, 164 | A revamp of the map and prefabs used in the map could resolve issues with empty spaces between tiles. | P2 | February 28, 2019 |
+| The dungeon map has holes. | 106, 109, 164 | A revamp of the map and prefabs used in the map could resolve issues with empty spaces between tiles. | P2 | February 28, 2019 |
 | Monsters can move through walls. | 171 | Need to look into how the map is baked (for navmesh agent of how monsters navigate) and fix issues with walls. A revamp of the map will resolve this issue. | P1 | February 28, 2019 |
 | Able to walk through some walls. | 181 | Some of the walls do not have a collider, which will need to be fixed during map revamp. | P1 | February 28, 2019 |
 | Walls can be clipped through. | 49 | Players can sometimes clip through walls and become unable to return to the actual map. Adding double face walls or switching to 3D models would solve this. | P1 | February 28, 2019 |
 | Artifact does not properly interact with map. | 72, 53, 98 | The artifact when dropped is embedded into the ground. Sometimes, it falls through completely. Potential fix is to have the artifact spawn a bit above ground, and have it "fall" down using gravity. | P1 | February 28, 2019 |
 | Part of the map cannot be walked on.| 65, 84, 92, 97|Some texture of the walls are off, making the wall invisible which results in displaying parts of the floor underneath. The player believes that they should be able to walk on that part of the floor when actually there is a wall preventing them doing so.  A rework of the walls will be needed.| P2 | February 28, 2019 |
+| Perspective change to see more elements of map. | 110 | Players feels that map is too zoomed in, missing details which can be memorable in large rooms. We are currently considering switching to third-person perspective to fix map angle issues. | P1 | February 28, 2019 |
 
 ### Networking
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |------------------------------------------------------------------|:---------------:|-------------------------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
 | Rotation of player not shown correctly on other player's screen. | 61, 180 | The rotation of other players is not shown correctly due to networking issues, which need to be resolved as soon as possible. | P0 | February 28, 2019 |
-| Scoreboard shown when more than 1 player is trying to create a dungeon, soft locking the game for the second player. | 87, 100 | This networking and scoreboard issue needs to be fixed in the code. | P0 | February 28, 2019 |
+| Scoreboard shown when more than 1 player is trying to create a dungeon, soft locking the game for the second player. | 87, 100, 107 | This networking and scoreboard issue needs to be fixed in the code. | P0 | February 28, 2019 |
 | Incorrect character was spawned. | 78 | This is a rare bug, further investigation is necessary. Very likely to be networking related. | P2 | February 28, 2019 |
 | Number of characters shows maximum of 2. | 77, 79 | Right now, the game is designed for a maximum of 2 players. We will need to add a limitation to the number of players that can connect to the game to prevent these issues. | P1 | February 28, 2019 |
 
@@ -73,16 +74,17 @@ Priority is organized into 4 categories:
 |---------------------------------|:---------------:|------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
 | Can shoot attacks and skills through walls. | 66, 174 | Adding rigid body to these projectiles should solve problem. | P1 | February 28, 2019 |
 | Add more skills. | 177 | This is already planned. | P1 | February 28, 2019 |
-| Skill shot does not follow direction of mouse when moving. | 64, 83 | Users find it more intuitive for skills to aim in direction of mouse. Skill shot aiming via mouse will be added. | P3 | March 30, 2019 |
+| Skill shot does not follow direction of mouse when moving. | 63, 83 | Users find it more intuitive for skills to aim in direction of mouse. Skill shot aiming via mouse will be added. | P3 | March 30, 2019 |
 | Bouncing bolt appears to bounce before hitting a wall. | 145, 187 | We will look into this, it could be related to the camera angle and/or the colliders. | P2 | February 28, 2019 |
 | Players can move, attack, and cast all at the same time. | 143 | We plan to rework it so that players cannot attack and cast simultaneously. | P2 | February 28, 2019 |
+| Players sometimes do not take damage when attacked by minions. | 76 | This issue will need to be looked into. | P1 | February 28, 2019 |
 
 ### Player Controls
 
 | Description                | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
 |---------------------------------|:---------------:|------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
 | Inconsistent moving speed. | 75, 126 | We will need to rework character movement to calculate the same movement speed for all directions. | P2 | March 30, 2019 |
-| Slow attack animation. | 96, 137 | Animation will need to be reworked. | P2 | February 28, 2019 |
+| Slow attack animation. | 88, 89, 90, 96, 137 | Animation will need to be reworked. | P2 | February 28, 2019 |
 | Press Enter key to join game. | 132 | Menus with integrated keyboard controls are currently a low priority. | P3 | March 30, 2019 |
 | Add key remapping for spellcasting. | 70, 138 | Key remapping support is low priority for us at the moment. | P3 | March 30, 2019 |
 | Add mouse-click to attack as an option. | 137 | We could offer different control schemes with or without the mouse, but this is low priority. | P3 | March 30, 2019 |
@@ -99,7 +101,7 @@ Priority is organized into 4 categories:
 |--------------------------------------------------|:---------------:|--------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
 | Stat allocation for Player 2 is initially all 0. | 58, 93, 133, 176 | Initially, the stats for Player 2 is set to all 0, which is incorrect. This code logic needs to be resolved. | P1 | February 28, 2019 |
 | Performing stat allocation on Player 2 does not behave as expected. | 59, 133, 185 | There is currently a glitch with stat allocation on Player 2 (ie. incrementing/decrementing stats does not correspond to the correct stat being manipulated). This glitch will be looked into and resolved. | P1 | February 28, 2019 |
-| Attribute allocation does not affect gameplay. | 46 | Character stats are not yet implemented. A stat rework will be done to address this. | P1 | February 28, 2019 |
+| Attribute allocation does not affect gameplay. | 46, 52 | Character stats are not yet implemented and therefore currently do nothing. A stat rework will be done to address this. | P1 | February 28, 2019 |
 
 ### Spawning and Death
 
@@ -108,7 +110,7 @@ Priority is organized into 4 categories:
 | Can enter walk animation while dead. | 144, 170 | Currently, the game simply rotates the model 90 degrees upon death and stops the model from moving. However, animation of walking is still possible. This needs to be resolved by using state machine in animations. | P2 | February 28, 2019 |
 | Character cannot respawn due to spawn being stuck | 47 | Monsters can follow character to spawn, and stand over the location where characters respawn, preventing them from respawning. This will be fixed by making spawn points a "safe zone". | P1 | February 28, 2019 |
 | Enemies do not change aggro after killing a player. | 48, 94 | Enemies do not find a different target for aggro after successfully killing a player. This can be fixed by telling the monster algorithm to look for a new object with tag "Player" after it's current object with tag "Player" is changed to "Dead". | P1 | February 28, 2019 |
-| Player health can go under 0. | 62, 94 | Player's health can continue going down after hitting 0. Adding logic to prevent this will solve the issue. | P2 | March 30, 2019 |
+| Player health can go under 0. | 62, 94, 104 | Player's health can continue going down after hitting 0. Adding logic to prevent this will solve the issue. | P2 | March 30, 2019 |
 | Game continues after game over. | 69 | User noticed that they could still move and attack, and enemies would still do the same after game over. A function to "pause" the game on game over will be added. | P2 | March 30, 2019 |
 | Animations carry over after death. | 91| User states that if the player casts a spell then dies immediately after, the spell animation still plays while player is dead. This needs to be fixed in the animation revamp. | P3 | March 30, 2019 |
 
@@ -116,7 +118,7 @@ Priority is organized into 4 categories:
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |-----------------------------------|:---------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|----------------|
-| Pre-phase too short for Player 2. | 162 | User feels that Player 2 does not have enough time during pre-phase. Extending pre-phase and not allowing Player 1 to enter pre-phase before Player 2 could make the game more fair. | P3 | March 30, 2019 |
+| Pre-phase too short for Player 2. | 85, 86, 162 | User feels that Player 2 does not have enough time during pre-phase. Extending pre-phase and not allowing Player 1 to enter pre-phase before Player 2 could make the game more fair. | P3 | March 30, 2019 |
 | Balance skill cooldowns. | 177 | User feels that the cooldowns are not balanced. Balancing of combat will be done after all combat issues are resolved. | P2 | March 30, 2019 |
 | Hitboxes too large. | 186 | Balancing related to combat (such as hit boxes) will be done after combat is completed. Currently, the cube monsters in place are only placeholders and not the final monsters that will be implemented. Creation of the final monsters will take balancing of hit boxes into more consideration. | P3 | March 30, 2019 |
 | Melee attacks are too weak. | 45 | User finds that melee attacks are too weak compared to monster's melee attacks. | P2 | March 30, 2019 |
@@ -133,7 +135,7 @@ Priority is organized into 4 categories:
 | No Mac build. | 168 | User could not run the game due to them owning a Mac. The game was not planned to support Mac in the requirements as none of the developers own a Mac to test the game on. The possibility of Mac support could be possible in the far future. |
 | Add friendly fire among players. | 173 | This is intentional as this is a competitive game where players fight each other. Adding instructions or a tutorial describing the game objectives and mechanics would solve this confusion. A tutorial is already planned. |
 | Artifact disappears after dying. | 178 | There is not much description in this issue. Not sure if the issuer meant when the player is holding the artifact and dies, or dies without picking up the artifact. If the issuer meant that the artifact disappears after player dies when the player is holding it, this is intentional. The player is supposed to pick up the artifact and return to their spawn point without dying. Adding instructions or a tutorial would resolve this confusion. |
-| Add controller support. | 179 | Controller support is not in the requirements of the game. Support could be possible in the far future. |
+| Add controller support. | 108, 179 | Controller support is not in the requirements of the game. Support could be possible in the far future. |
 | Can destroy other skills with skills. | 156, 172 | This was intentional to add another layer of depth to combat. |
 | Character clipping during movement. | 184 | User finds that King character clips during movement. More information is needed (ie. screenshot) to understand what the user means. |
 | Character dies when colliding with wall. | 50 | User claims to have died when walking into a wall. More information is needed as we could not reproduce this issue. |
@@ -147,7 +149,12 @@ Priority is organized into 4 categories:
 | Player takes damage when game is paused. | 152 | This is a multiplayer game with no pause functionality present, this is working as intended. |
 | When a new game starts, some text on the left side is blocked. | 147 | Could not be reproduced. |
 | Display for number of characters connected is incorrect for Player 1. | 60 | Could not be reproduced. |
-| Players can't gain score from killing minions. | 80 | This is intentional. The only way to gain score is to collect artifacts. |
+| Players can't gain score from killing minions. | 80 | This is intentional. The only way to gain score is to collect artifacts and complete objectives. |
+| Can reuse same IP address. | 56 | This is intentional and relates to our networking setup. |
+| Bouncing bolt disappears when it touches the other player. | 64 | This is intentional. Skills can be used to attack other players. |
+| All players disconnect from match when one player disconnects. | 81 | This is intentional, as the match cannot go on without all players. |
+| Shrink map size. | 99 | We believe that the current map size fits our purposes. The user may have felt that it was too big due to the lack of activities and objectives, but these will be added to populate the map more. |
+| Provide a mini-map. | 112 | We are not intending to provide a mini-map as this will add another layer of difficulty to the game. |
 
 <!------------------------------ 3. Strategy for Issue Resolution ------------------------------->
 
