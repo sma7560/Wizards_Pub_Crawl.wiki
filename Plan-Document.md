@@ -150,3 +150,35 @@ Priority is organized into 4 categories:
 <!------------------------------ 3. Strategy for Issue Resolution ------------------------------->
 
 ## Strategy for Issue Resolution
+
+### Priority Break down by Problem Groups
+Current Priorities After filtering through issues are as follows (ie. What will be worked on first):
+1. Networking
+2. Map Rework/Edits
+3. Remapping/changing player character controler
+4. Character Stats Rework/Simplification for in game use
+5. Game Objectives
+6. Spawning and Combat
+	a. Heal Drops here
+	b. Animation Synchronization 
+7. Skill Creation
+8. Menu + UI
+9. Balancing
+
+### Networking
+As Networking is a key part of the game it is of the highest priority to finish synchronizing all key variables to ensure the game's mechanics are synchronized on all clients. The purpose for this being at the top of the list is because this is the key element that requires the most time to polish and is vital for the game to work. 
+
+### Map Rework
+The changes here can all be done in engine and should be relatively simple to edit within unity as well as adding decorations to populate the map as well as add any aditional features to the map with respect to the in game mechanics. This is important as it contains most of the aesthetic of the game from the player perspective. 
+
+### Character Stats
+Simplification of the stat system is needed to further 
+
+### Game Objectives
+Adding in the addition game objective features as promised in the requirements. This is important as it builds off of the core functionality of the game but also gives the matches content on top of the capture the flag aspect.
+
+### Spawning and Combat
+This includes everything from additional mechanics for combat such as healing item drops, player spawning and animations synchorinization. This is important for maintaing game flow for the player.
+
+### Skill Creation
+Skill creation is required to further enhance the different possible play styles for the different players.  Lower in the priority list 
