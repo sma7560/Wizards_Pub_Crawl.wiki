@@ -34,7 +34,6 @@ Priority is organized into 4 categories:
 | Game options not persisting. | 105 | The volume option does not persist after finishing the game. This is a coding error, as the volume setting is not carried over from game scene to menu scene, and is reset back to the default of 100 (max volume). | P3 | March 30, 2019 |
 | Incorrect spelling; vague descriptions. | 101, 111, 102, 127 | Text changes are quick fixes as it requires simply changing the existing text. | P3 | March 30, 2019 |
 | Volume slider cannot be dragged fully. | 55 | User is unable to drag volume slider all the way to the right or left. This was caused because the knob on the slider was hidden. This can be fixed by adding back the knob. | P3 | March 30, 2019 |
-| Players can perform actions during pre-phase. | 74 | The current code logic does not lock player actions during pre-phase. This state needs to be added. | P3 | March 30, 2019 |
 | Network settings menu option doesn't do anything. | 151, 158 | This menu will be removed. | P3 | March 30, 2019 |
 | There is an in-game graphics menu that doesn't do anything as it only offers one resolution and one preset (High). | 57, 157 | We will likely remove the in-game graphics menu. | P3 | March 30, 2019 |
 | UI says player is joining "Forsaken" when it should say "Seekers". | 159 | We will alter the text to correctly display "Seekers". | P2 | February 28, 2019 |
@@ -45,11 +44,10 @@ Priority is organized into 4 categories:
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |----------------------------------|:---------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
 | The dungeon map has holes. | 106, 109, 164 | A revamp of the map and prefabs used in the map could resolve issues with empty spaces between tiles. | P2 | February 28, 2019 |
-| Monsters can move through walls. | 171 | Need to look into how the map is baked (for navmesh agent of how monsters navigate) and fix issues with walls. A revamp of the map will resolve this issue. | P1 | February 28, 2019 |
-| Able to walk through some walls. | 181 | Some of the walls do not have a collider, which will need to be fixed during map revamp. | P1 | February 28, 2019 |
-| Walls can be clipped through. | 49 | Players can sometimes clip through walls and become unable to return to the actual map. Adding double face walls or switching to 3D models would solve this. | P1 | February 28, 2019 |
-| Artifact does not properly interact with map. | 72, 53, 98 | The artifact when dropped is embedded into the ground. Sometimes, it falls through completely. Potential fix is to have the artifact spawn a bit above ground, and have it "fall" down using gravity. | P1 | February 28, 2019 |
-| Part of the map cannot be walked on.| 65, 84, 92, 97|Some texture of the walls are off, making the wall invisible which results in displaying parts of the floor underneath. The player believes that they should be able to walk on that part of the floor when actually there is a wall preventing them doing so.  A rework of the walls will be needed.| P2 | February 28, 2019 |
+| Monsters can move through walls. | 92, 97, 171 | Need to look into how the map is baked (for navmesh agent of how monsters navigate) and fix issues with walls. A revamp of the map will resolve this issue. | P1 | February 28, 2019 |
+| Able to walk through some walls. | 49, 181 | Some of the walls do not have a collider, which will need to be fixed during map revamp. | P1 | February 28, 2019 |
+| Artifact does not properly interact with map. | 53, 72, 98 | The artifact when dropped is embedded into the ground. Sometimes, it falls through completely. Potential fix is to have the artifact spawn a bit above ground, and have it "fall" down using gravity. | P1 | February 28, 2019 |
+| Part of the map cannot be walked on.| 65, 84, 97|Some texture of the walls are off, making the wall invisible which results in displaying parts of the floor underneath. The player believes that they should be able to walk on that part of the floor when actually there is a wall preventing them doing so.  A rework of the walls will be needed.| P2 | February 28, 2019 |
 | Perspective change to see more elements of map. | 110 | Players feels that map is too zoomed in, missing details which can be memorable in large rooms. We are currently considering switching to third-person perspective to fix map angle issues. | P1 | February 28, 2019 |
 
 ### Networking
@@ -74,7 +72,7 @@ Priority is organized into 4 categories:
 |---------------------------------|:---------------:|------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
 | Can shoot attacks and skills through walls. | 66, 174 | Adding rigid body to these projectiles should solve problem. | P1 | February 28, 2019 |
 | Add more skills. | 177 | This is already planned. | P1 | February 28, 2019 |
-| Skill shot does not follow direction of mouse when moving. | 63, 83 | Users find it more intuitive for skills to aim in direction of mouse. Skill shot aiming via mouse will be added. | P3 | March 30, 2019 |
+| Skill shot does not follow direction of mouse when moving. | 63, 83 | Users find it more intuitive for skills to aim in direction of mouse. Skill shot aiming via mouse will be added. | P2 | March 30, 2019 |
 | Bouncing bolt appears to bounce before hitting a wall. | 145, 187 | We will look into this, it could be related to the camera angle and/or the colliders. | P2 | February 28, 2019 |
 | Players can move, attack, and cast all at the same time. | 143 | We plan to rework it so that players cannot attack and cast simultaneously. | P2 | February 28, 2019 |
 | Players sometimes do not take damage when attacked by minions. | 76 | This issue will need to be looked into. | P1 | February 28, 2019 |
@@ -93,6 +91,7 @@ Priority is organized into 4 categories:
 | Character model does not face the direction of movement. | 148 | Can be fixed by coding the model to rotate in sync with its movement direction, or by switching to a third-person perspective. | P3 | March 30, 2019 |
 | E button in corner does not do anything. | 155 | E was originally reserved for a currently unimplemented item system. We are deciding whether to keep or drop the system. | P2 | February 28, 2019 |
 | Characters should each have different appearances. | 153 | This is low priority as it does not affect game functionality. Additionally, some different character models already exist. | P3 | April 1, 2019 |
+| Players can perform actions during pre-phase. | 74 | The current code logic does not lock player actions during pre-phase. This state needs to be added. | P1 | March 30, 2019 |
 
 
 ### Stats
@@ -108,10 +107,10 @@ Priority is organized into 4 categories:
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |--------------------------------------|:---------------:|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
 | Can enter walk animation while dead. | 144, 170 | Currently, the game simply rotates the model 90 degrees upon death and stops the model from moving. However, animation of walking is still possible. This needs to be resolved by using state machine in animations. | P2 | February 28, 2019 |
-| Character cannot respawn due to spawn being stuck | 47 | Monsters can follow character to spawn, and stand over the location where characters respawn, preventing them from respawning. This will be fixed by making spawn points a "safe zone". | P1 | February 28, 2019 |
+| Character cannot respawn due to spawn being stuck | 47 | Monsters can follow character to spawn, and stand over the location where characters respawn, preventing them from respawning. This will be fixed by making spawn points a "safe zone". | P0 | February 28, 2019 |
 | Enemies do not change aggro after killing a player. | 48, 94 | Enemies do not find a different target for aggro after successfully killing a player. This can be fixed by telling the monster algorithm to look for a new object with tag "Player" after it's current object with tag "Player" is changed to "Dead". | P1 | February 28, 2019 |
-| Player health can go under 0. | 62, 94, 104 | Player's health can continue going down after hitting 0. Adding logic to prevent this will solve the issue. | P2 | March 30, 2019 |
-| Game continues after game over. | 69 | User noticed that they could still move and attack, and enemies would still do the same after game over. A function to "pause" the game on game over will be added. | P2 | March 30, 2019 |
+| Player health can go under 0. | 62, 94, 104 | Player's health can continue going down after hitting 0. Adding logic to prevent this will solve the issue. | P1 | March 30, 2019 |
+| Game continues after game over. | 69 | User noticed that they could still move and attack, and enemies would still do the same after game over. A function to "pause" the game on game over will be added. | P1 | March 30, 2019 |
 | Animations carry over after death. | 91| User states that if the player casts a spell then dies immediately after, the spell animation still plays while player is dead. This needs to be fixed in the animation revamp. | P3 | March 30, 2019 |
 
 ### Balancing
@@ -144,7 +143,7 @@ Priority is organized into 4 categories:
 | Character clipping during movement. | 184 | User finds that King character clips during movement. More information is needed (ie. screenshot) to understand what the user means. |
 | Character dies when colliding with wall. | 50 | User claims to have died when walking into a wall. More information is needed as we could not reproduce this issue. |
 | Characters able to walk through objects. | 71 | This is intentional. |
-| Player 2 was able to join Player 1's game, but not vice versa. | 73 | This is intended, as Player 1 is the host and Player 2 is the client. Therefore, players can only join the game of the host. |
+| Player 2 was able to join Player 1's game, but not vice versa. | 73 | This issue could not be reproduced. |
 | Give each character type different weapons. | 136 | We have no plans to give the models different weapons as it is not in our scope. |
 | Pressing opposing directional movement keys result in no movement. | 82, 141 | This is working as intended. |
 | Highlight position of other teammates. | 146 | This is currently a 1v1 competitive game. Submitter likely misinterpreted the game's objectives, but we will have a comprehensive How to Play section that should clear up confusion. |
