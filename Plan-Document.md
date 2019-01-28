@@ -126,13 +126,17 @@ Priority is organized into 4 categories:
 | Different classes do not have different attributes. | 54 | Users say picking different classes has no difference in stats. This will be implemented soon. | P2 | February 28, 2019 |
 | Deathball kills its caster too easily. | 134 | Potential fixes include immobilizing the player while casting, or removing self damage altogether. A rework on deathball will be considered. | P2 | February 28, 2019 |
 
+### Other
+| Description | Issue Number(s) | Feedback | Priority | Deadline |
+|-----------------------------------|:---------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|----------------|
+| No Mac build. | 168 | User could not run the game due to them owning a Mac. A Mac build will be added to the game. | P3 | March 30, 2019 |
+
 ### Invalid Issues
 
 | Description | Issue Number(s) | Feedback |
 |----------------------------------------|:---------------:|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Blurry character model while moving. | 165 | User finds that the King character is blurry while walking south. This issue could not be reproduced, and is thus deemed as a non-issue. |
 | Multiple models of the same character. | 166 | User states that facing south-west and moving up and down results in two character models imposed on each other. This issue could not be reproduced, and thus is deemed as a non-issue. |
-| No Mac build. | 168 | User could not run the game due to them owning a Mac. The game was not planned to support Mac in the requirements as none of the developers own a Mac to test the game on. The possibility of Mac support could be possible in the far future. |
 | Add friendly fire among players. | 173 | This is intentional as this is a competitive game where players fight each other. Adding instructions or a tutorial describing the game objectives and mechanics would solve this confusion. A tutorial is already planned. |
 | Artifact disappears after dying. | 178 | There is not much description in this issue. Not sure if the issuer meant when the player is holding the artifact and dies, or dies without picking up the artifact. If the issuer meant that the artifact disappears after player dies when the player is holding it, this is intentional. The player is supposed to pick up the artifact and return to their spawn point without dying. Adding instructions or a tutorial would resolve this confusion. |
 | Add controller support. | 108, 179 | Controller support is not in the requirements of the game. Support could be possible in the far future. |
