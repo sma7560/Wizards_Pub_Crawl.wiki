@@ -35,10 +35,13 @@ Priority is organized into 4 categories:
 | Correct Spelling in menus | 127, Misc | line on the text) would fix this issue. | P3 | March 30, 2019 |
 | Volume slider cannot be dragged fully. | 55 | User is unable to drag volume slider all the way to the right or left. This can be fixed with scaling UI. | P3 | March 30, 2019 |
 | Player's action is enabled in pre-phase | 74 | Creating new state for the characterts in pre-phase would fix this issue. | P3 | March 30, 2019 |
-|The remaining attributes point can't be revealed unless starting to assign attribute | 93|We will rework the pre-phase to solve the issues| P | February 29, 2019 |
-| No instruction in “How to play”| 95|We will implemt text instruction in vext version| P2 | February 29, 2019 |
-
-
+| The remaining attributes point can't be revealed unless starting to assign attribute | 93|We will rework the pre-phase to solve the issues| P3 | February 29, 2019 |
+| No instruction in "How to play"| 95, 154 | We will implement instructions in next version| P2 | February 29, 2019 |
+| When a new game starts, some texts on the left side are blocked. | 147 | Submitter did not attach any images, so it is unclear at what stage this occurs and with what text. Commented asking for images. | ? | March 30, 2019 |
+| Network settings menu option doesn't do anything. | 151, 158 | This menu will be removed. | P3 | March 30, 2019 |
+| There is an in-game graphics menu that doesn't do anything as it only offers one resolution and one preset (High). | 157 | We will likely remove the in-game graphics menu. | P3 | March 30, 2019 |
+| UI says player is Joining "Forsaken" when it should say "Seekers" | 159 | We will alter the text to correctly display "Seekers" | P2 | February 28, 2019 |
+| Display the maximum number of players allowed during a match. | 160 | We will add that to the UI. | P2 | February 28, 2019 |
 
 ### Map
 
@@ -51,21 +54,21 @@ Priority is organized into 4 categories:
 | Attacks go through walls | 66 | Attacks from characters go through walls. Adding rigid body to these projectiles should solve problem. | P1 | February 28, 2019 |
 | Artifact does not properly interact with map. | 72, 53, 98 | The artifact when dropped is embedded into the ground. Sometimes, it falls through completely. Potential fix is to have the artifact spawn a bit above ground, and have it "fall" down using gravity. | P1 | February 28th, 2019 |
 | Part of the map cannot be walked on.| 84, 92, 97|Some texture of the walls are off, so there is actually a wall so it can't be walked on.  Will rework the wall's texture.| P2 | February 29, 2019 |
+
 ### Networking
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |------------------------------------------------------------------|:---------------:|-------------------------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
 | Rotation of player not shown correctly on other player's screen. | 180, 61 | The rotation of other players is not shown correctly due to networking issues, which need to be resolved as soon as possible. | P0 | February 28, 2019 |
 | Display for number of characters connected incorrect for player 1 | 60 | The display for number of characters connected is never updated after initiliazed. Add an update function for UI whenever new player joins | P2 | March 30, 2019 |
-|Scoreboard is shown way too late after the match ended | 82, 100|We will set a new timer for the scoreboard.| P3 | February 29, 2019 |
-|The menu function after game ended doesn't work on guest's game. | 87|This is a network bug, further investigation is necessary| P2 | February 29, 2019 |
-
+| Scoreboard is shown way too late after the match ended | 82, 100|We will set a new timer for the scoreboard.| P3 | February 29, 2019 |
+| The menu function after game ended doesn't work on guest's game. | 87|This is a network bug, further investigation is necessary| P2 | February 29, 2019 |
 
 ### Game Objectives
 
 | Description                | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
 |----------------------------|-----------------|-----------------------------------------------------------------------------------------------|----------------|---------------|
-| Objectives status not updated | 67 | Objectives status does not update. This will be implemented soon. | P1 | February 28, 2019 |
+| Objectives status not updated | 67, 135 | Objectives status does not update. This will be implemented soon. | P1 | February 28, 2019 |
 
 ### Skills
 
@@ -75,13 +78,23 @@ Priority is organized into 4 categories:
 | Add more skills. | 177 | This is already planned. | P1 | February 28, 2019 |
 | Bouncing bolt path inconsistent. | 187 | The path of bouncing bolt is not predictable to users, which need to be resolved. | P3 | March 30, 2019 |
 | Skill shot does not follow direction of mouse when moving. | 64 | Users find it more intuitive for skills to aim in direction of mouse. Skill shot aiming via mouse will be added. | P3 | March 30, 2019 |
+| Bouncing bolt appears to bounce before hitting a wall. | 145 | We will look into this, it could be related to the camera angle and/or the colliders. | P2 | February 28, 2019 |
 
 ### Player Controls
 
 | Description                | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
 |----------------------------|-----------------|-----------------------------------------------------------------------------------------------|----------------|---------------|
 | Description of the problem | Links to issues | Determine (and document) why that feedback was given and what is the real "problem" behind it | P0, P1, P2, P3 | Deadline date |
-| Inconsistent moving speed | 75, 96 | Need to rework animation and movement script to fix this issue. | P2 | February 29, 2019 |
+| Inconsistent moving speed | 75, 96, 138 | Need to rework animation and movement script to fix this issue. | P2 | February 29, 2019 |
+| Press Enter key to join game | 132 | Menus with integrated keyboard controls are currently a low priority. | P3 | March 30, 2019 |
+| Issues adding/subtracting during stat allocation for Player 2. | 133 | We are considering revamping or removing stat allocation altogether. | P1 | February 28, 2019 |
+| Add numpad controls for spellcasting. | 137 | Key remapping support is low priority for us at the moment. | P3 | March 30, 2019 |
+| Add mouse-click to attack as an option. | 138 | We could offer different control schemes with or without the mouse, but this is low priority. | P3 | March 30, 2019 |
+| Revamp camera controls; add zooming to camera | 139, 142 | We plan to fine tune the camera as we continue development. We are also considering switching to a third-person perspective. | P2 | February 28, 2019 |
+| Add click-and-drag to rearrange skills | 140 | Skills can already be rearranged by unequipping and reequipping as necessary. While this would streamline the process, it is a low priority. | P3 | March 30, 2019 |
+| Character model does not face the direction of movement. | 148 | Can be fixed by coding the model to rotate in sync with its movement direction, or by switching to a third-person perspective. | P3 | March 30, 2019 |
+| E button in corner does not do anything. | 155 | E was originally reserved for a currently unimplemented item system. We are deciding whether to keep or drop the system. | P2 | February 28, 2019 |
+
 
 ### Stats
 
@@ -89,7 +102,8 @@ Priority is organized into 4 categories:
 |--------------------------------------------------|:---------------:|--------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
 | Stat allocation for Player 2 is initially all 0. | 133, 176 | Initially, the stats for Player 2 is set to all 0, which is incorrect. This code logic needs to be resolved. | P1 | February 28, 2019 |
 | Performing stat allocation on Player 2 does not behave as expected. | 133, 185 | There is currently a glitch with stat allocation on Player 2 (ie. incrementing/decrementing stats does not correspond to the correct stat being manipulated). This glitch will be looked into and resolved. | P1 | February 28, 2019 |
-|Players can't score through killing minions | 80|Minion script need to be reorked to fix the issue.| P2 | February 29, 2019 |
+| Players can't score through killing minions | 80|Minion script need to be reorked to fix the issue.| P2 | February 29, 2019 |
+
 ### Spawning and Death
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
@@ -99,18 +113,17 @@ Priority is organized into 4 categories:
 | Enemies do not change aggro after killing a player | 48 | Enemies do not find a different target for aggro after succesfully killing a player. This can be fixed, by telling the monster algorithm to look for a new object with tag "player" after it's current object with tag "player" is changed to "dead". | P1 | February 28, 2019 |
 | Player health can go under 0 | 62 | Player's health can continue going down after hitting 0. Add function to check if HP is above 0 before decrementing. | P2 | March 30, 2019 | 
 | Game continues after game over | 69 | User noticed that they could still move and attack, and enemies would still do the same after game over. A function to "pause" the game on game over will be added. | P2 | March 30, 2019 |
-|Incorrect character was spawned | 78|This is a rare bug, further investigation is necessary| P2 | February 29, 2019 |
+| Incorrect character was spawned | 78|This is a rare bug, further investigation is necessary| P2 | February 29, 2019 |
 
 ### Combat
 
 | Description                | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
 |----------------------------|-----------------|-----------------------------------------------------------------------------------------------|----------------|---------------|
 | Attribute allocation doesn't work. | 46, 58, 59 | Users complained that stat allocation did not work. Stats will be implemented into game soon. | P1 | February 28, 2019 |
-|Player's health sometimes not affected by minions | 74|Minion's script need to be reorked so it moved on to next target| P1 | February 28, 2019 |
-|Spell direction is not correct at the first time | 83|we will rework the animation to fix the issue| P2 | February 29, 2019 |
-| Minions will decrease player’s health even he/she’s dead| 94|Will rework minion script so it go after a new target| P3 | February 29, 2019 |
-
-
+| Player's health sometimes not affected by minions | 74 | Minion's script need to be reorked so it moved on to next target| P1 | February 28, 2019 |
+| Spell direction is not correct at the first time | 83 | We will rework the animation to fix the issue| P2 | February 29, 2019 |
+| Minions will decrease player’s health even he/she’s dead | 94 | Will rework minion script so it go after a new target | P3 | February 29, 2019 |
+| Players can move, attack, and cast all at the same time | 143 | We plan to rework it so that players cannot attack and cast simultaneously. | P2 | February 28, 2019 |
 
 ### Balancing
 
@@ -122,6 +135,7 @@ Priority is organized into 4 categories:
 | Melee attacks are too weak. | 45 | User finds that melee attacks are too weak compared to monster's melee attacks. | P2 | March 30, 2019 |
 | Deathball too slow. | 51 | User says the deathball skill is too slow, and makes navigating your character after casting it troublesome | p3 | March 30, 2019 |
 | Different classes do not have different attributes. | 54 | Users say picking different classes has no difference in stat. This will be implemented soon. | P2 | February 28, 2019 |
+| Deathball kills its caster too easily. | 134 | Potential fixes include immobilizing the player while casting, or removing self damage altogether. | P2 | February 28, 2019 |
 
 ### Invalid Issues
 
@@ -141,11 +155,15 @@ Priority is organized into 4 categories:
 | Player 2 was able to join player 1's game, but not vice versa. | 73 | User says player 1 cannot join player 1's game. This is intended, as player 1 is host, and player 2 client. |
 | Graphics settings not included in menu settings. | 57 | User says there is no graphics settings in menu, but there is one in-game. All graphics settings option will be removed completely. | None | N/A |
 | If player has an artifact, it is not visible to other player. | 68 | User  expected to know when other player has artifact. We don't believe it is necessary to tell other player that information. | None | N/A |
-|Number of character shows maximum of 2 | 77, 79|Right now the game is desinged for maximum 2 players.| None | N/A |
-|If the cast is spell right when the player’s health hits 0, the spell still comes out. | 91|Described issues was intended in the game design.| None |N/A |
-
-
-
+| Number of character shows maximum of 2 | 77, 79|Right now the game is desinged for maximum 2 players.| None | N/A |
+| If the cast is spell right when the player’s health hits 0, the spell still comes out. | 91| Described issues was intended in the game design.| None |N/A |
+| Give each Character type different weapons. | 136 | We have no plans to give the models different weapon models |
+| Pressing opposing directional movement keys result in no movement. | 141 | This is working as intended. |
+| Highlight position of other teammates. | 146 | This is currently a 1v1 competitive game. Submitter likely misinterpreted the game's objectives, but we will have a comprehensive How to Play section that should clear up confusion |
+| Add indicator of player lives remaining. | 149 | Currently players have infinite lives, scoring and points are mainly based off of capturing artifacts and completing side objectives. |
+| Player attacks fire in direction of movement. | 150 | Our current control scheme allows players to aim in any direction with the mouse even when moving. |
+| Player takes damage when game is paused. | 152 | This is a multiplayer game with no pause functionality present, this is working as intended. |
+| Characters should each have different appearances. | 153 | We do not plan to add skins for the different character classes. |
 
 <!------------------------------ 3. Strategy for Issue Resolution ------------------------------->
 
