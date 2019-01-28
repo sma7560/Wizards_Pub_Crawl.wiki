@@ -34,6 +34,9 @@ Priority is organized into 4 categories:
 | Game Options not persisting | 105 | Volume option does not persist after loading screens. | P3 | March 30, 2019 |
 | Correct Spelling in menus | 127, Misc | line on the text) would fix this issue. | P3 | March 30, 2019 |
 | Volume slider cannot be dragged fully. | 55 | User is unable to drag volume slider all the way to the right or left. This can be fixed with scaling UI. | P3 | March 30, 2019 |
+| Player's action is enabled in pre-phase | 74 | Creating new state for the characterts in pre-phase would fix this issue. | P3 | March 30, 2019 |
+|The remaining attributes point can't be revealed unless starting to assign attribute | 93|We will rework the pre-phase to solve the issues| P | February 29, 2019 |
+
 
 
 ### Map
@@ -46,13 +49,16 @@ Priority is organized into 4 categories:
 | Walls can be clipped through. | 49 | Players can sometimes clip through walls, and become unable to return to the actual map. Adding double face walls, or switching to 3D models would solve this. | P1 | Deadline |
 | Attacks go through walls | 66 | Attacks from characters go through walls. Adding rigid body to these projectiles should solve problem. | P1 | February 28, 2019 |
 | Artifact does not properly interact with map. | 72, 53 | The artifact when dropped is embedded into the ground. Sometimes, it falls through completely. Potential fix is to have the artifact spawn a bit above ground, and have it "fall" down using gravity. | P1 | February 28th, 2019 |
-
+| Part of the map cannot be walked on.| 84, 92|Some texture of the walls are off, so there is actually a wall so it can't be walked on.  Will rework the wall's texture.| P2 | February 29, 2019 |
 ### Networking
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |------------------------------------------------------------------|:---------------:|-------------------------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
 | Rotation of player not shown correctly on other player's screen. | 180, 61 | The rotation of other players is not shown correctly due to networking issues, which need to be resolved as soon as possible. | P0 | February 28, 2019 |
 | Display for number of characters connected incorrect for player 1 | 60 | The display for number of characters connected is never updated after initiliazed. Add an update function for UI whenever new player joins | P2 | March 30, 2019 |
+|Scoreboard is shown way too late after the match ended | 82|We will set a new timer for the scoreboard.| P3 | February 29, 2019 |
+|The menu function after game ended doesn't work on guest's game | 87|This is a network bug, further investigation is necessary| P2 | February 29, 2019 |
+
 
 ### Game Objectives
 
@@ -74,6 +80,7 @@ Priority is organized into 4 categories:
 | Description                | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
 |----------------------------|-----------------|-----------------------------------------------------------------------------------------------|----------------|---------------|
 | Description of the problem | Links to issues | Determine (and document) why that feedback was given and what is the real "problem" behind it | P0, P1, P2, P3 | Deadline date |
+| Inconsistent moving speed | 75 | Need to rework animation and movement script to fix this issue. | P2 | February 29, 2019 |
 
 ### Stats
 
@@ -81,7 +88,7 @@ Priority is organized into 4 categories:
 |--------------------------------------------------|:---------------:|--------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
 | Stat allocation for Player 2 is initially all 0. | 133, 176 | Initially, the stats for Player 2 is set to all 0, which is incorrect. This code logic needs to be resolved. | P1 | February 28, 2019 |
 | Performing stat allocation on Player 2 does not behave as expected. | 133, 185 | There is currently a glitch with stat allocation on Player 2 (ie. incrementing/decrementing stats does not correspond to the correct stat being manipulated). This glitch will be looked into and resolved. | P1 | February 28, 2019 |
-
+|Players can't score through killing minions | 80|Minion script need to be reorked to fix the issue.| P2 | February 29, 2019 |
 ### Spawning and Death
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
@@ -91,12 +98,17 @@ Priority is organized into 4 categories:
 | Enemies do not change aggro after killing a player | 48 | Enemies do not find a different target for aggro after succesfully killing a player. This can be fixed, by telling the monster algorithm to look for a new object with tag "player" after it's current object with tag "player" is changed to "dead". | P1 | February 28, 2019 |
 | Player health can go under 0 | 62 | Player's health can continue going down after hitting 0. Add function to check if HP is above 0 before decrementing. | P2 | March 30, 2019 | 
 | Game continues after game over | 69 | User noticed that they could still move and attack, and enemies would still do the same after game over. A function to "pause" the game on game over will be added. | P2 | March 30, 2019 |
+|Incorrect character was spawned | 78|This is a rare bug, further investigation is necessary| P2 | February 29, 2019 |
 
 ### Combat
 
 | Description                | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
 |----------------------------|-----------------|-----------------------------------------------------------------------------------------------|----------------|---------------|
 | Attribute allocation doesn't work. | 46, 58, 59 | Users complained that stat allocation did not work. Stats will be implemented into game soon. | P1 | February 28, 2019 |
+|Player's health sometimes not affected by minions | 74|Minion's script need to be reorked so it moved on to next target| P1 | February 28, 2019 |
+|Spell direction is not correct at the first time | 83|we will rework the animation to fix the issue| P2 | February 29, 2019 |
+
+
 
 ### Balancing
 
@@ -127,6 +139,9 @@ Priority is organized into 4 categories:
 | Player 2 was able to join player 1's game, but not vice versa. | 73 | User says player 1 cannot join player 1's game. This is intended, as player 1 is host, and player 2 client. |
 | Graphics settings not included in menu settings. | 57 | User says there is no graphics settings in menu, but there is one in-game. All graphics settings option will be removed completely. | None | N/A |
 | If player has an artifact, it is not visible to other player. | 68 | User  expected to know when other player has artifact. We don't believe it is necessary to tell other player that information. | None | N/A |
+|Number of character shows maximum of 2 | 77, 79|Right now the game is desinged for maximum 2 players.| None | N/A |
+|If the cast is spell right when the player’s health hits 0, the spell still comes out. | 91|Described issues was intended in the game design.| None |N/A |
+
 
 
 <!------------------------------ 3. Strategy for Issue Resolution ------------------------------->
