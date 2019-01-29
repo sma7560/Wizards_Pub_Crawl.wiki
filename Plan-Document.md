@@ -43,138 +43,140 @@ Priority is organized into 4 categories:
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |----------------------------------|:---------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
-| The dungeon map has holes. | 106, 109, 164 | A revamp of the map and prefabs used in the map could resolve issues with empty spaces between tiles. | P2 | February 28, 2019 |
-| Monsters can move through walls. | 92, 97, 171 | Need to look into how the map is baked (for navmesh agent of how monsters navigate) and fix issues with walls. A revamp of the map will resolve this issue. | P1 | February 28, 2019 |
-| Able to walk through some walls. | 49, 181 | Some of the walls do not have a collider, which will need to be fixed during map revamp. | P1 | February 28, 2019 |
-| Artifact does not properly interact with map. | 53, 72, 98 | The artifact when dropped is embedded into the ground. Sometimes, it falls through completely. Potential fix is to have the artifact spawn a bit above ground, and have it "fall" down using gravity. | P1 | February 28, 2019 |
-| Part of the map cannot be walked on.| 65, 84, 97, 124 |Some texture of the walls are off, making the wall invisible which results in displaying parts of the floor underneath. The player believes that they should be able to walk on that part of the floor when actually there is a wall preventing them doing so.  A rework of the walls will be needed.| P2 | February 28, 2019 |
-| Perspective change to see more elements of map. | 110, 122 | Players feels that map is too zoomed in, missing details which can be memorable in large rooms. We are currently considering switching to third-person perspective to fix map angle issues. | P1 | February 28, 2019 |
-| Change map's visual textures to make for a more unique environment.| 110, 119, 120 | One of the few issues for the map that won't be focused on as it has no real impact on gameplay and is more of a nice to have. | P3 | March 29, 2019 |
-| Walls appear to be invisible due to camera angle. | 121 | This will likely get resolved in a map revamp to change the map prefabs or a change to third-person perspective. | P2 | February 28, 2019 |
+| The dungeon map has holes. | [106](../issues/106), [109](../issues/109), [164](../issues/164) | A revamp of the map and prefabs used in the map could resolve issues with empty spaces between tiles. | P2 | February 28, 2019 |
+| Monsters can move through walls. | [92](../issues/92), [97](../issues/97), [171](../issues/171) | Need to look into how the map is baked (for navmesh agent of how monsters navigate) and fix issues with walls. A revamp of the map will resolve this issue. | P1 | February 28, 2019 |
+| Able to walk through some walls. | [49](../issues/49), [181](../issues/181) | Some of the walls do not have a collider, which will need to be fixed during map revamp. | P1 | February 28, 2019 |
+| Artifact does not properly interact with map. | [53](../issues/53), [72](../issues/72), [98](../issues/98) | The artifact when dropped is embedded into the ground. Sometimes, it falls through completely. Potential fix is to have the artifact spawn a bit above ground, and have it "fall" down using gravity. | P1 | February 28, 2019 |
+| Part of the map cannot be walked on.| [65](../issues/65), [84](../issues/84), [97](../issues/97), [124](../issues/124) |Some texture of the walls are off, making the wall invisible which results in displaying parts of the floor underneath. The player believes that they should be able to walk on that part of the floor when actually there is a wall preventing them doing so.  A rework of the walls will be needed.| P2 | February 28, 2019 |
+| Perspective change to see more elements of map. | [110](../issues/110), [122](../issues/122) | Players feels that map is too zoomed in, missing details which can be memorable in large rooms. We are currently considering switching to third-person perspective to fix map angle issues. | P1 | February 28, 2019 |
+| Change map's visual textures to make for a more unique environment.| [110](../issues/110), [119](../issues/119), [120](../issues/120) | One of the few issues for the map that won't be focused on as it has no real impact on gameplay and is more of a nice to have. | P3 | March 29, 2019 |
+| Walls appear to be invisible due to camera angle. | [121](../issues/121) | This will likely get resolved in a map revamp to change the map prefabs or a change to third-person perspective. | P2 | February 28, 2019 |
 
 ### Networking
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |------------------------------------------------------------------|:---------------:|-------------------------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
-| Rotation of player not shown correctly on other player's screen. | 61, 180 | The rotation of other players is not shown correctly due to networking issues, which need to be resolved as soon as possible. | P0 | February 28, 2019 |
-| Scoreboard shown when more than 1 player is trying to create a dungeon, soft locking the game for the second player. | 87, 100, 107 | This networking and scoreboard issue needs to be fixed in the code. | P0 | February 28, 2019 |
-| Incorrect character was spawned. | 78 | This is a rare bug, further investigation is necessary. Very likely to be networking related. | P2 | February 28, 2019 |
-| Number of characters shows maximum of 2. | 77, 79 | Right now, the game is designed for a maximum of 2 players. We will need to add a limitation to the number of players that can connect to the game to prevent these issues. | P1 | February 28, 2019 |
-| Error handling on occupied IP. | 107 | When running the game twice on the same computer, using the same IP for LAN causes the game to break as there is no proper error handling. | P0 | February 29, 2019 |
-| LAN Lobby Listing. | 118 | Suggestion that might be implemented if there is time as it allows for easier connection/networking use for the player. | P3 | March 29, 2019 |
+| Rotation of player not shown correctly on other player's screen. | [61](../issues/61), [180](../issues/180) | The rotation of other players is not shown correctly due to networking issues, which need to be resolved as soon as possible. | P0 | February 28, 2019 |
+| Scoreboard shown when more than 1 player is trying to create a dungeon, soft locking the game for the second player. | [87](../issues/87), [100](../issues/100), [107](../issues/107) | This networking and scoreboard issue needs to be fixed in the code. | P0 | February 28, 2019 |
+| Incorrect character was spawned. | [78](../issues/78) | This is a rare bug, further investigation is necessary. Very likely to be networking related. | P2 | February 28, 2019 |
+| Number of characters shows maximum of 2. | [77](../issues/77), [79](../issues/79) | Right now, the game is designed for a maximum of 2 players. We will need to add a limitation to the number of players that can connect to the game to prevent these issues. | P1 | February 28, 2019 |
+| Error handling on occupied IP. | [107](../issues/107) | When running the game twice on the same computer, using the same IP for LAN causes the game to break as there is no proper error handling. | P0 | February 29, 2019 |
+| LAN Lobby Listing. | [118](../issues/118) | Suggestion that might be implemented if there is time as it allows for easier connection/networking use for the player. | P3 | March 29, 2019 |
 
 ### Game Objectives
 
 | Description                | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
 |------------------------------------------------------------------|:---------------:|-------------------------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
-| Objectives status not updated. | 67, 135 | Objectives are not yet implemented, but is planned for implementation soon. | P1 | March 30, 2019 |
-| If player has an artifact, it is not visible to other player. | 68 | Players should be able to see if the other player is currently holding an artifact or not to incentivise them to attack that player. This issue will need to be looked into. | P1 | February 28, 2019 |
-| Provide players information on in game events such as the objective being claimed, etc. | 114 | Gives players more information to make decisions in game. | P1 | February 28, 2019 |
+| Objectives status not updated. | [67](../issues/67), [135](../issues/135) | Objectives are not yet implemented, but is planned for implementation soon. | P1 | March 30, 2019 |
+| If player has an artifact, it is not visible to other player. | [68](../issues/68) | Players should be able to see if the other player is currently holding an artifact or not to incentivise them to attack that player. This issue will need to be looked into. | P1 | February 28, 2019 |
+| Provide players information on in game events such as the objective being claimed, etc. | [114](../issues/114) | Gives players more information to make decisions in game. | P1 | February 28, 2019 |
 
 ### Skills & Combat
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |---------------------------------|:---------------:|------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
-| Can shoot attacks and skills through walls. | 66, 174 | Adding rigid body to these projectiles should solve problem. | P1 | February 28, 2019 |
-| Add more skills. | 177 | This is already planned. | P1 | February 28, 2019 |
-| Skill shot does not follow direction of mouse when moving. | 63, 83 | Users find it more intuitive for skills to aim in direction of mouse. Skill shot aiming via mouse will be added. | P2 | March 30, 2019 |
-| Bouncing bolt appears to bounce before hitting a wall. | 145, 187 | We will look into this, it could be related to the camera angle and/or the colliders. | P2 | February 28, 2019 |
-| Players can move, attack, and cast all at the same time. | 143 | We plan to rework it so that players cannot attack and cast simultaneously. | P2 | February 28, 2019 |
-| Players sometimes do not take damage when attacked by minions. | 76 | This issue will need to be looked into. | P1 | February 28, 2019 |
+| Can shoot attacks and skills through walls. | [66](../issues/66), [174](../issues/174) | Adding rigid body to these projectiles should solve problem. | P1 | February 28, 2019 |
+| Add more skills. | [177](../issues/177) | This is already planned. | P1 | February 28, 2019 |
+| Skill shot does not follow direction of mouse when moving. | [63](../issues/63), [83](../issues/83) | Users find it more intuitive for skills to aim in direction of mouse. Skill shot aiming via mouse will be added. | P2 | March 30, 2019 |
+| Bouncing bolt appears to bounce before hitting a wall. | [145](../issues/145), [187](../issues/187) | We will look into this, it could be related to the camera angle and/or the colliders. | P2 | February 28, 2019 |
+| Players can move, attack, and cast all at the same time. | [143](../issues/143) | We plan to rework it so that players cannot attack and cast simultaneously. | P2 | February 28, 2019 |
+| Players sometimes do not take damage when attacked by minions. | [76](../issues/76) | This issue will need to be looked into. | P1 | February 28, 2019 |
 
 ### Player Controls
 
 | Description                | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
 |---------------------------------|:---------------:|------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
-| Inconsistent moving speed. | 75, 126 | We will need to rework character movement to calculate the same movement speed for all directions. | P2 | March 30, 2019 |
-| Slow attack animation. | 88, 89, 90, 96, 137 | Animation will need to be reworked. | P2 | February 28, 2019 |
-| Press Enter key to join game. | 132 | Menus with integrated keyboard controls are currently a low priority. | P3 | March 30, 2019 |
-| Add key remapping for spellcasting. | 70, 138 | Key remapping support is low priority for us at the moment. | P3 | March 30, 2019 |
-| Add mouse-click to attack as an option. | 137 | We could offer different control schemes with or without the mouse, but this is low priority. | P3 | March 30, 2019 |
-| Revamp camera controls; add zooming to camera. | 139, 142 | We plan to fine tune the camera as we continue development. We are also considering switching to a third-person perspective. | P2 | February 28, 2019 |
-| Add click-and-drag to rearrange skills. | 140 | Skills can already be rearranged by unequipping and reequipping as necessary. While this would streamline the process, it is a low priority. | P3 | March 30, 2019 |
-| Character model does not face the direction of movement. | 148 | Can be fixed by coding the model to rotate in sync with its movement direction, or by switching to a third-person perspective. | P3 | March 30, 2019 |
-| E button in corner does not do anything. | 155 | E was originally reserved for a currently unimplemented item system. We are deciding whether to keep or drop the system. | P2 | February 28, 2019 |
-| Mouse controls lock up. | 125 | In separate instances when the actions to try and recreate this issue were performed the issue did not present itself. This control locking is currently under investigation. | P2 | February 28, 2019 |
-| Characters should each have different appearances. | 153 | This is low priority as it does not affect game functionality. Additionally, some different character models already exist. | P3 | April 1, 2019 |
-| Players can perform actions during pre-phase. | 74 | The current code logic does not lock player actions during pre-phase. This state needs to be added. | P1 | March 30, 2019 |
+| Inconsistent moving speed. | [75](../issues/75), [126](../issues/126) | We will need to rework character movement to calculate the same movement speed for all directions. | P2 | March 30, 2019 |
+| Slow attack animation. | [88](../issues/88), [89](../issues/89), [90](../issues/90), [96](../issues/96), [137](../issues/137) | Animation will need to be reworked. | P2 | February 28, 2019 |
+| Press Enter key to join game. | [132](../issues/132) | Menus with integrated keyboard controls are currently a low priority. | P3 | March 30, 2019 |
+| Add key remapping for spellcasting. | [70](../issues/70), [138](../issues/138) | Key remapping support is low priority for us at the moment. | P3 | March 30, 2019 |
+| Add mouse-click to attack as an option. | [137](../issues/137) | We could offer different control schemes with or without the mouse, but this is low priority. | P3 | March 30, 2019 |
+| Revamp camera controls; add zooming to camera. | [139](../issues/139), [142](../issues/142) | We plan to fine tune the camera as we continue development. We are also considering switching to a third-person perspective. | P2 | February 28, 2019 |
+| Add click-and-drag to rearrange skills. | [140](../issues/140) | Skills can already be rearranged by unequipping and reequipping as necessary. While this would streamline the process, it is a low priority. | P3 | March 30, 2019 |
+| Character model does not face the direction of movement. | [148](../issues/148) | Can be fixed by coding the model to rotate in sync with its movement direction, or by switching to a third-person perspective. | P3 | March 30, 2019 |
+| E button in corner does not do anything. | [155](../issues/155) | E was originally reserved for a currently unimplemented item system. We are deciding whether to keep or drop the system. | P2 | February 28, 2019 |
+| Mouse controls lock up. | [125](../issues/125) | In separate instances when the actions to try and recreate this issue were performed the issue did not present itself. This control locking is currently under investigation. | P2 | February 28, 2019 |
+| Characters should each have different appearances. | [153](../issues/153) | This is low priority as it does not affect game functionality. Additionally, some different character models already exist. | P3 | April 1, 2019 |
+| Players can perform actions during pre-phase. | [74](../issues/74) | The current code logic does not lock player actions during pre-phase. This state needs to be added. | P1 | March 30, 2019 |
 
 
 ### Stats
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |--------------------------------------------------|:---------------:|--------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
-| Stat allocation for Player 2 is initially all 0. | 58, 93, 133, 176 | Initially, the stats for Player 2 is set to all 0, which is incorrect. This code logic needs to be resolved. | P1 | February 28, 2019 |
-| Performing stat allocation on Player 2 does not behave as expected. | 59, 133, 185 | There is currently a glitch with stat allocation on Player 2 (ie. incrementing/decrementing stats does not correspond to the correct stat being manipulated). This glitch will be looked into and resolved. | P1 | February 28, 2019 |
-| Attribute allocation does not affect gameplay. | 46, 52 | Character stats are not yet implemented and therefore currently do nothing. A stat rework will be done to address this. | P1 | February 28, 2019 |
-| Explain each stat more. | 111 | Player stats need more explanation on how they affect the player. This will be altered when moving on with the re-configuration of stat system for the player side. | P3 | March 29, 2019 |
+| Stat allocation for Player 2 is initially all 0. | [58](../issues/58), [93](../issues/93), [133](../issues/133), [176](../issues/176) | Initially, the stats for Player 2 is set to all 0, which is incorrect. This code logic needs to be resolved. | P1 | February 28, 2019 |
+| Performing stat allocation on Player 2 does not behave as expected. | [59](../issues/59), [133](../issues/133), [185](../issues/185) | There is currently a glitch with stat allocation on Player 2 (ie. incrementing/decrementing stats does not correspond to the correct stat being manipulated). This glitch will be looked into and resolved. | P1 | February 28, 2019 |
+| Attribute allocation does not affect gameplay. | [46](../issues/46), [52](../issues/52) | Character stats are not yet implemented and therefore currently do nothing. A stat rework will be done to address this. | P1 | February 28, 2019 |
+| Explain each stat more. | [111](../issues/111) | Player stats need more explanation on how they affect the player. This will be altered when moving on with the re-configuration of stat system for the player side. | P3 | March 29, 2019 |
 
 ### Spawning and Death
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |--------------------------------------|:---------------:|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|-------------------|
-| Can enter walk animation while dead. | 144, 170 | Currently, the game simply rotates the model 90 degrees upon death and stops the model from moving. However, animation of walking is still possible. This needs to be resolved by using state machine in animations. | P2 | February 28, 2019 |
-| Character cannot respawn due to spawn being stuck | 47 | Monsters can follow character to spawn, and stand over the location where characters respawn, preventing them from respawning. This will be fixed by making spawn points a "safe zone". | P0 | February 28, 2019 |
-| Enemies do not change aggro after killing a player. | 48, 94 | Enemies do not find a different target for aggro after successfully killing a player. This can be fixed by telling the monster algorithm to look for a new object with tag "Player" after it's current object with tag "Player" is changed to "Dead". | P1 | February 28, 2019 |
-| Player health can go under 0. | 62, 94, 104 | Player's health can continue going down after hitting 0. Adding logic to prevent this will solve the issue. | P1 | March 30, 2019 |
-| Game continues after game over. | 69 | User noticed that they could still move and attack, and enemies would still do the same after game over. A function to "pause" the game on game over will be added. | P1 | March 30, 2019 |
-| Animations carry over after death. | 91| User states that if the player casts a spell then dies immediately after, the spell animation still plays while player is dead. This needs to be fixed in the animation revamp. | P3 | March 30, 2019 |
+| Can enter walk animation while dead. | [144](../issues/144), [170](../issues/170) | Currently, the game simply rotates the model 90 degrees upon death and stops the model from moving. However, animation of walking is still possible. This needs to be resolved by using state machine in animations. | P2 | February 28, 2019 |
+| Character cannot respawn due to spawn being stuck | [47](../issues/47) | Monsters can follow character to spawn, and stand over the location where characters respawn, preventing them from respawning. This will be fixed by making spawn points a "safe zone". | P0 | February 28, 2019 |
+| Enemies do not change aggro after killing a player. | [48](../issues/48), [94](../issues/94) | Enemies do not find a different target for aggro after successfully killing a player. This can be fixed by telling the monster algorithm to look for a new object with tag "Player" after it's current object with tag "Player" is changed to "Dead". | P1 | February 28, 2019 |
+| Player health can go under 0. | [62](../issues/62), [94](../issues/94), [104](../issues/104) | Player's health can continue going down after hitting 0. Adding logic to prevent this will solve the issue. | P1 | March 30, 2019 |
+| Game continues after game over. | [69](../issues/69) | User noticed that they could still move and attack, and enemies would still do the same after game over. A function to "pause" the game on game over will be added. | P1 | March 30, 2019 |
+| Animations carry over after death. | [91](../issues/91) | User states that if the player casts a spell then dies immediately after, the spell animation still plays while player is dead. This needs to be fixed in the animation revamp. | P3 | March 30, 2019 |
 
 ### Balancing
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |-----------------------------------|:---------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|----------------|
-| Pre-phase too short for Player 2. | 85, 86, 162 | User feels that Player 2 does not have enough time during pre-phase. Extending pre-phase and not allowing Player 1 to enter pre-phase before Player 2 could make the game more fair. | P3 | March 30, 2019 |
-| Balance skill cooldowns. | 177 | User feels that the cooldowns are not balanced. Balancing of combat will be done after all combat issues are resolved. | P2 | March 30, 2019 |
-| Hitboxes too large. | 186 | Balancing related to combat (such as hit boxes) will be done after combat is completed. Currently, the cube monsters in place are only placeholders and not the final monsters that will be implemented. Creation of the final monsters will take balancing of hit boxes into more consideration. | P3 | March 30, 2019 |
-| Melee attacks are too weak. | 45, 128 | User finds that melee attacks are too weak compared to monster's melee attacks. | P2 | March 30, 2019 |
-| Deathball too slow. | 51 | User says the deathball skill is too slow, and makes navigating your character after casting it troublesome. A rework on deathball for balancing issues will be needed. | P3 | March 30, 2019 |
-| Different classes do not have different attributes. | 54 | Users say picking different classes has no difference in stats. This will be implemented soon. | P2 | February 28, 2019 |
-| Deathball kills its caster too easily. | 134 | Potential fixes include immobilizing the player while casting, or removing self damage altogether. A rework on deathball will be considered. | P2 | February 28, 2019 |
-| Balance skill damage. | 115 | Balancing of damage will be done after combat is completed. | P2 | March 30, 2019 |
+| Pre-phase too short for Player 2. | [85](../issues/85), [86](../issues/86), [162](../issues/162) | User feels that Player 2 does not have enough time during pre-phase. Extending pre-phase and not allowing Player 1 to enter pre-phase before Player 2 could make the game more fair. | P3 | March 30, 2019 |
+| Balance skill cooldowns. | [177](../issues/177) | User feels that the cooldowns are not balanced. Balancing of combat will be done after all combat issues are resolved. | P2 | March 30, 2019 |
+| Hitboxes too large. | [186](../issues/186) | Balancing related to combat (such as hit boxes) will be done after combat is completed. Currently, the cube monsters in place are only placeholders and not the final monsters that will be implemented. Creation of the final monsters will take balancing of hit boxes into more consideration. | P3 | March 30, 2019 |
+| Melee attacks are too weak. | [45](../issues/45), [128](../issues/128) | User finds that melee attacks are too weak compared to monster's melee attacks. | P2 | March 30, 2019 |
+| Deathball too slow. | [51](../issues/51) | User says the deathball skill is too slow, and makes navigating your character after casting it troublesome. A rework on deathball for balancing issues will be needed. | P3 | March 30, 2019 |
+| Different classes do not have different attributes. | [54](../issues/54) | Users say picking different classes has no difference in stats. This will be implemented soon. | P2 | February 28, 2019 |
+| Deathball kills its caster too easily. | [134](../issues/134) | Potential fixes include immobilizing the player while casting, or removing self damage altogether. A rework on deathball will be considered. | P2 | February 28, 2019 |
+| Balance skill damage. | [115](../issues/115) | Balancing of damage will be done after combat is completed. | P2 | March 30, 2019 |
 
 ### Other
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |-----------------------------------|:---------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|----------------|
-| No Mac build. | 168 | User could not run the game due to them owning a Mac. A Mac build will be added to the game. | P3 | March 30, 2019 |
+| No Mac build. | [168](../issues/168) | User could not run the game due to them owning a Mac. A Mac build will be added to the game. | P3 | March 30, 2019 |
 
 ### Invalid Issues
 
 | Description | Issue Number(s) | Feedback |
 |----------------------------------------|:---------------:|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Blurry character model while moving. | 165 | User finds that the King character is blurry while walking south. This issue could not be reproduced, and is thus deemed as a non-issue. |
-| Multiple models of the same character. | 166 | User states that facing south-west and moving up and down results in two character models imposed on each other. This issue could not be reproduced, and thus is deemed as a non-issue. |
-| Add friendly fire among players. | 173 | This is intentional as this is a competitive game where players fight each other. Adding instructions or a tutorial describing the game objectives and mechanics would solve this confusion. A tutorial is already planned. |
-| Artifact disappears after dying. | 178 | There is not much description in this issue. Not sure if the issuer meant when the player is holding the artifact and dies, or dies without picking up the artifact. If the issuer meant that the artifact disappears after player dies when the player is holding it, this is intentional. The player is supposed to pick up the artifact and return to their spawn point without dying. Adding instructions or a tutorial would resolve this confusion. |
-| Add controller support. | 108, 179 | Controller support is not in the requirements of the game. Support could be possible in the far future. |
-| Can destroy other skills with skills. | 156, 172 | This was intentional to add another layer of depth to combat. |
-| Character clipping during movement. | 184 | User finds that King character clips during movement. More information is needed (ie. screenshot) to understand what the user means. |
-| Character dies when colliding with wall. | 50 | User claims to have died when walking into a wall. More information is needed as we could not reproduce this issue. |
-| Characters able to walk through objects. | 71 | This is intentional. |
-| Player 2 was able to join Player 1's game, but not vice versa. | 73 | This issue could not be reproduced. |
-| Give each character type different weapons. | 136 | We have no plans to give the models different weapons as it is not in our scope. |
-| Pressing opposing directional movement keys result in no movement. | 82, 141 | This is working as intended. |
-| Highlight position of other teammates. | 146 | This is currently a 1v1 competitive game. Submitter likely misinterpreted the game's objectives, but we will have a comprehensive How to Play section that should clear up confusion. |
-| Add indicator of player lives remaining. | 149 | Players are intended to have infinite lives. Scoring and points are mainly based off of capturing artifacts and completing side objectives. |
-| Player attack fires in direction of movement. | 150 | Our current control scheme allows players to aim in any direction with the mouse even when moving. |
-| Player takes damage when game is paused. | 152 | This is a multiplayer game with no pause functionality present, this is working as intended. |
-| When a new game starts, some text on the left side is blocked. | 147 | Could not be reproduced. |
-| Display for number of characters connected is incorrect for Player 1. | 60 | Could not be reproduced. |
-| Players can't gain score from killing minions. | 80 | This is intentional. The only way to gain score is to collect artifacts and complete objectives. |
-| Can reuse same IP address. | 56 | This is intentional and relates to our networking setup. |
-| Bouncing bolt disappears when it touches the other player. | 64 | This is intentional. Skills can be used to attack other players. |
-| All players disconnect from match when one player disconnects. | 81 | This is intentional, as the match cannot go on without all players. |
-| Shrink map size. | 99 | We believe that the current map size fits our purposes. The user may have felt that it was too big due to the lack of activities and objectives, but these will be added to populate the map more. |
-| Provide a mini-map. | 112 | We are not intending to provide a mini-map as this will add another layer of difficulty to the game. |
-| Controller Support | 108 | In its current stage controller support is not going to be implemented and the game was never designed to have controller support in mind.|
-| Edit player name in-game. | 129 | This suggestion is outside of scope and irrelevant to core gameplay. |
-| Stat distribution change suggestions. | 130 | The stat system for the prephase of the game is going to be changed such that there are no longer micro inputs to character stats. This suggestion then becomes irrelevant. |
-| Moving skills around. | 131 | The game already has a method to move skills around the skill bar. Needlessly polishing it will be a poor allocation of time. |
-| Allow players to save character pre-configurations. | 116 | This feature is currently not in our scope as we will likely not have time to implement it. |
+| Blurry character model while moving. | [165](../issues/165) | User finds that the King character is blurry while walking south. This issue could not be reproduced, and is thus deemed as a non-issue. |
+| Multiple models of the same character. | [166](../issues/166) | User states that facing south-west and moving up and down results in two character models imposed on each other. This issue could not be reproduced, and thus is deemed as a non-issue. |
+| Add friendly fire among players. | [173](../issues/173) | This is intentional as this is a competitive game where players fight each other. Adding instructions or a tutorial describing the game objectives and mechanics would solve this confusion. A tutorial is already planned. |
+| Artifact disappears after dying. | [178](../issues/178) | There is not much description in this issue. Not sure if the issuer meant when the player is holding the artifact and dies, or dies without picking up the artifact. If the issuer meant that the artifact disappears after player dies when the player is holding it, this is intentional. The player is supposed to pick up the artifact and return to their spawn point without dying. Adding instructions or a tutorial would resolve this confusion. |
+| Add controller support. | [108](../issues/108), [179](../issues/179) | Controller support is not in the requirements of the game. Support could be possible in the far future. |
+| Can destroy other skills with skills. | [156](../issues/156), [172](../issues/172) | This was intentional to add another layer of depth to combat. |
+| Character clipping during movement. | [184](../issues/184) | User finds that King character clips during movement. More information is needed (ie. screenshot) to understand what the user means. |
+| Character dies when colliding with wall. | [50](../issues/50) | User claims to have died when walking into a wall. More information is needed as we could not reproduce this issue. |
+| Characters able to walk through objects. | [71](../issues/71) | This is intentional. |
+| Player 2 was able to join Player 1's game, but not vice versa. | [73](../issues/73) | This issue could not be reproduced. |
+| Give each character type different weapons. | [136](../issues/136) | We have no plans to give the models different weapons as it is not in our scope. |
+| Pressing opposing directional movement keys result in no movement. | [82](../issues/82), [141](../issues/141) | This is working as intended. |
+| Highlight position of other teammates. | [146](../issues/146) | This is currently a 1v1 competitive game. Submitter likely misinterpreted the game's objectives, but we will have a comprehensive How to Play section that should clear up confusion. |
+| Add indicator of player lives remaining. | [149](../issues/149) | Players are intended to have infinite lives. Scoring and points are mainly based off of capturing artifacts and completing side objectives. |
+| Player attack fires in direction of movement. | [150](../issues/150) | Our current control scheme allows players to aim in any direction with the mouse even when moving. |
+| Player takes damage when game is paused. | [152](../issues/152) | This is a multiplayer game with no pause functionality present, this is working as intended. |
+| When a new game starts, some text on the left side is blocked. | [147](../issues/147) | Could not be reproduced. |
+| Display for number of characters connected is incorrect for Player 1. | [60](../issues/60) | Could not be reproduced. |
+| Players can't gain score from killing minions. | [80](../issues/80) | This is intentional. The only way to gain score is to collect artifacts and complete objectives. |
+| Can reuse same IP address. | [56](../issues/56) | This is intentional and relates to our networking setup. |
+| Bouncing bolt disappears when it touches the other player. | [64](../issues/64) | This is intentional. Skills can be used to attack other players. |
+| All players disconnect from match when one player disconnects. | [81](../issues/81) | This is intentional, as the match cannot go on without all players. |
+| Shrink map size. | [99](../issues/99) | We believe that the current map size fits our purposes. The user may have felt that it was too big due to the lack of activities and objectives, but these will be added to populate the map more. |
+| Provide a mini-map. | [112](../issues/112) | We are not intending to provide a mini-map as this will add another layer of difficulty to the game. |
+| Controller Support | [108](../issues/108) | In its current stage controller support is not going to be implemented and the game was never designed to have controller support in mind.|
+| Edit player name in-game. | [129](../issues/129) | This suggestion is outside of scope and irrelevant to core gameplay. |
+| Stat distribution change suggestions. | [130](../issues/130) | The stat system for the prephase of the game is going to be changed such that there are no longer micro inputs to character stats. This suggestion then becomes irrelevant. |
+| Moving skills around. | [131](../issues/131) | The game already has a method to move skills around the skill bar. Needlessly polishing it will be a poor allocation of time. |
+| Allow players to save character pre-configurations. | [116](../issues/116) | This feature is currently not in our scope as we will likely not have time to implement it. |
 
 <!------------------------------ 3. Strategy for Issue Resolution ------------------------------->
 
 ## Strategy for Issue Resolution
+
+### Priority
 
 ### Priority Breakdown by Problem Groups
 Current priorities after filtering through issues are as follows (ie. What will be worked on first):
