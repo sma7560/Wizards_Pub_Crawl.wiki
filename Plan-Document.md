@@ -25,19 +25,19 @@ Priority is organized into 4 categories:
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |---------------------------------------|:---------------:|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|----------------|
-| Add error messages. | 81, 113, 161 | Currently, if users perform invalid actions (such as joining a game without entering a valid IP address), there is no feedback at all from the game. This can leave users in confusion on what the current state of the game is and why their action resulted in no feedback. Therefore, adding error messages would remove this confusion. | P2 | March 30, 2019 |
+| Add error messages. | 81, 113, 161 | Currently, if users perform invalid actions (such as joining a game without entering a valid IP address), there is no feedback at all from the game. This can leave users in confusion on what the current state of the game is and why their action resulted in no feedback. Therefore, adding error messages would remove this confusion. | P2 | March 1, 2019 |
 | Add instructions or a tutorial. | 95, 111, 117, 154, 163 | Currently, a lot of game mechanics and controls have no description, leading to a lot of confusion on how the game operates and how to play. Therefore, adding a tutorial or instruction section could remedy a lot of the confusion regarding how to play the game and how the game works. | P2 | March 30, 2019 |
-| Add more options to the options menu. | 169 | User thinks that the options menu looks barren with only the volume option. More options such as master volume, volume for sfx, volume of music, and etc. were planned for future implementation, which would make the options menu seem less barren. | P3 | March 30, 2019 |
-| Add more content to the main menu. | 182 | User thinks that the main menu looks too simplistic, and that adding graphics would look better. This has already been planned, and we are looking to add footage of the dungeon to replace the current colour background. | P2 | March 30, 2019 |
-| Join match button looks like a title. | 183 | Due to the placement of the "Join Match" button, user thought that it was a title. Moving the button below the IP address field can make it seem more like a button rather than a title. | P3 | March 30, 2019 |
-| Some UI elements are hard to see. | 175 | Particularly, Q and E elements on player UI is hard to see on a black background. A change in the colouring (such as an outline on the text) would fix this issue. | P3 | March 30, 2019 |
-| Game options not persisting. | 105 | The volume option does not persist after finishing the game. This is a coding error, as the volume setting is not carried over from game scene to menu scene, and is reset back to the default of 100 (max volume). | P3 | March 30, 2019 |
-| Incorrect spelling; vague descriptions. | 101, 111, 102, 127 | Text changes are quick fixes as it requires simply changing the existing text. | P3 | March 30, 2019 |
-| Change volume slider. | 55, 123 | User is unable to drag volume slider all the way to the right or left. This was caused because the knob on the slider was hidden. This can be fixed by adding back the knob. Additionally, user suggests to add a mute button to volume options. | P3 | March 30, 2019 |
+| Add more options to the options menu. | 169 | User thinks that the options menu looks barren with only the volume option. More options such as master volume, volume for sfx, volume of music, and etc. were planned for future implementation, which would make the options menu seem less barren. Currently as it is irrelevent to core gameplay and is a nice to have feature for customizability it will not be assigned a deadline.| P3 | -- |
+| Add more content to the main menu. | 182 | User thinks that the main menu looks too simplistic, and that adding graphics would look better. This has already been planned, and we are looking to add footage of the dungeon to replace the current colour background. As it is not important to having a stable build of the game it will have a later deadline. | P2 | March 15, 2019 |
+| Join match button looks like a title. | 183 | Due to the placement of the "Join Match" button, user thought that it was a title. Moving the button below the IP address field can make it seem more like a button rather than a title. This is a surface level change and will not be assigned a deadline. | P3 | -- |
+| Some UI elements are hard to see. | 175 | Particularly, Q and E elements on player UI is hard to see on a black background. A change in the colouring (such as an outline on the text) would fix this issue. | P3 | February 22, 2019 |
+| Game options not persisting. | 105 | The volume option does not persist after finishing the game. This is a coding error, as the volume setting is not carried over from game scene to menu scene, and is reset back to the default of 100 (max volume). Though this will subtract from the overall user experience, it does not add to the gameplay, thus will not be assigned any deadlines. | P3 | -- |
+| Incorrect spelling; vague descriptions. | 101, 111, 102, 127 | Text changes are quick fixes as it requires simply changing the existing text. Deadline for this issue should be the last thing to be looked at as it does not affect the gameplay in any way. However it must be done before the final build as it will give a more polished user experience. | P3 | March 30, 2019 |
+| Change volume slider. | 55, 123 | User is unable to drag volume slider all the way to the right or left. This was caused because the knob on the slider was hidden. This can be fixed by adding back the knob. Additionally, user suggests to add a mute button to volume options. No deadline will be assigned to this issue as it is irrelevant to core game functionality. | P3 | -- |
 | Network settings menu option doesn't do anything. | 151, 158 | This menu will be removed. | P3 | March 30, 2019 |
-| There is an in-game graphics menu that doesn't do anything as it only offers one resolution and one preset (High). | 57, 157 | We will likely remove the in-game graphics menu. | P3 | March 30, 2019 |
+| There is an in-game graphics menu that doesn't do anything as it only offers one resolution and one preset (High). | 57, 157 | As the functionality for having graphics options does not add to the game in any way, it will declared as out of scope for the final build within the next school term. As such no deadline will be assigned. | P3 | -- |
 | UI says player is joining "Forsaken" when it should say "Seekers". | 159 | We will alter the text to correctly display "Seekers". | P2 | February 28, 2019 |
-| Display the maximum number of players allowed during a match. | 160 | We will add that to the UI. | P2 | February 28, 2019 |
+| Display the maximum number of players allowed during a match. | 160 | We will add that to the UI. As the data should already be accessible via UI this change should be quick. This should resolve any issues the player has with understanding the player constraints on the game. | P2 | February 15, 2019 |
 
 ### Map
 
@@ -176,9 +176,7 @@ Priority is organized into 4 categories:
 
 ## Strategy for Issue Resolution
 
-### Priority
-
-### Priority Breakdown by Problem Groups
+### Context/Outline by Category
 Current priorities after filtering through issues are as follows (ie. What will be worked on first):
 1. Networking
 2. Map rework/edits
