@@ -172,10 +172,53 @@ Priority is organized into 4 categories:
 | Moving skills around. | [131](../issues/131) | The game already has a method to move skills around the skill bar. Needlessly polishing it will be a poor allocation of time. |
 | Allow players to save character pre-configurations. | [116](../issues/116) | This feature is currently not in our scope as we will likely not have time to implement it. |
 
-<!------------------------------ 3. Strategy for Issue Resolution ------------------------------->
+<!------------------------------ 3. Priority Breakdown ------------------------------->
 
-## Strategy for Issue Resolution
+## Issue Priority Breakdown
 
+### P0: Urgent Priority (4)
+
+* Networking (3/6)
+* Spawning and Death (1/6)
+
+These game breaking issues need to be resolved as soon as possible; Ethan will take a look at the networking code and attempt to fix up the syncing and softlocking issues.
+
+### P1: High Priority (18)
+
+* Map (4/8)
+* Networking (1/6)
+* Game Objectives (3/3)
+* Skills and Combat (3/6)
+* Player Controls (1/12)
+* Stats (3/4)
+* Spawning and Death (3/6)
+
+Simon will work on revising the map to eliminate the bugs that negatively affect gameplay, and aims to have it patched by February 18. The objectives portion of the game we planned was unfortunately not implemented in time for the testable build. A high priority for us is to have it working by the end of February. We are also considering a revamp of the character stats implementation, which we aim to finish by the end of 
+
+### P2: Medium Priority (23)
+
+* Menu and UI (5/13)
+* Map (3/8)
+* Networking (1/6)
+* Skills and Combat (3/6)
+* Player Controls (5/12)
+* Spawning and Death (1/6)
+* Balancing (5/8)
+
+There are many UI bugs that can 
+
+### P3: Low Priority (24)
+
+* Menu and UI (8/13)
+* Map (1/8)
+* Networking (1/6)
+* Player Controls (6/12)
+* Stats (1/4)
+* Spawning and Death (1/6)
+* Balancing (3/8)
+* Other (1/1)
+
+BELOW IS TO BE DELETED
 ### Context/Outline by Category
 Current priorities after filtering through issues are as follows (ie. What will be worked on first):
 1. Networking
