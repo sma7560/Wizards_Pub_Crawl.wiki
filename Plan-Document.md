@@ -26,14 +26,14 @@ Priority is organized into 4 categories:
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |---------------------------------------|:---------------:|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|----------------|
 | Add error messages. | 81, 113, 161 | Currently, if users perform invalid actions (such as joining a game without entering a valid IP address), there is no feedback at all from the game. This can leave users in confusion on what the current state of the game is and why their action resulted in no feedback. Therefore, adding error messages would remove this confusion. | P2 | March 30, 2019 |
-| Add instructions or a tutorial. | 95, 111, 154, 163 | Currently, a lot of game mechanics and controls have no description, leading to a lot of confusion on how the game operates and how to play. Therefore, adding a tutorial or instruction section could remedy a lot of the confusion regarding how to play the game and how the game works. | P2 | March 30, 2019 |
+| Add instructions or a tutorial. | 95, 111, 117, 154, 163 | Currently, a lot of game mechanics and controls have no description, leading to a lot of confusion on how the game operates and how to play. Therefore, adding a tutorial or instruction section could remedy a lot of the confusion regarding how to play the game and how the game works. | P2 | March 30, 2019 |
 | Add more options to the options menu. | 169 | User thinks that the options menu looks barren with only the volume option. More options such as master volume, volume for sfx, volume of music, and etc. were planned for future implementation, which would make the options menu seem less barren. | P3 | March 30, 2019 |
 | Add more content to the main menu. | 182 | User thinks that the main menu looks too simplistic, and that adding graphics would look better. This has already been planned, and we are looking to add footage of the dungeon to replace the current colour background. | P2 | March 30, 2019 |
 | Join match button looks like a title. | 183 | Due to the placement of the "Join Match" button, user thought that it was a title. Moving the button below the IP address field can make it seem more like a button rather than a title. | P3 | March 30, 2019 |
 | Some UI elements are hard to see. | 175 | Particularly, Q and E elements on player UI is hard to see on a black background. A change in the colouring (such as an outline on the text) would fix this issue. | P3 | March 30, 2019 |
 | Game options not persisting. | 105 | The volume option does not persist after finishing the game. This is a coding error, as the volume setting is not carried over from game scene to menu scene, and is reset back to the default of 100 (max volume). | P3 | March 30, 2019 |
 | Incorrect spelling; vague descriptions. | 101, 111, 102, 127 | Text changes are quick fixes as it requires simply changing the existing text. | P3 | March 30, 2019 |
-| Volume slider cannot be dragged fully. | 55 | User is unable to drag volume slider all the way to the right or left. This was caused because the knob on the slider was hidden. This can be fixed by adding back the knob. | P3 | March 30, 2019 |
+| Change volume slider. | 55, 123 | User is unable to drag volume slider all the way to the right or left. This was caused because the knob on the slider was hidden. This can be fixed by adding back the knob. Additionally, user suggests to add a mute button to volume options. | P3 | March 30, 2019 |
 | Network settings menu option doesn't do anything. | 151, 158 | This menu will be removed. | P3 | March 30, 2019 |
 | There is an in-game graphics menu that doesn't do anything as it only offers one resolution and one preset (High). | 57, 157 | We will likely remove the in-game graphics menu. | P3 | March 30, 2019 |
 | UI says player is joining "Forsaken" when it should say "Seekers". | 159 | We will alter the text to correctly display "Seekers". | P2 | February 28, 2019 |
@@ -47,9 +47,10 @@ Priority is organized into 4 categories:
 | Monsters can move through walls. | 92, 97, 171 | Need to look into how the map is baked (for navmesh agent of how monsters navigate) and fix issues with walls. A revamp of the map will resolve this issue. | P1 | February 28, 2019 |
 | Able to walk through some walls. | 49, 181 | Some of the walls do not have a collider, which will need to be fixed during map revamp. | P1 | February 28, 2019 |
 | Artifact does not properly interact with map. | 53, 72, 98 | The artifact when dropped is embedded into the ground. Sometimes, it falls through completely. Potential fix is to have the artifact spawn a bit above ground, and have it "fall" down using gravity. | P1 | February 28, 2019 |
-| Part of the map cannot be walked on.| 65, 84, 97|Some texture of the walls are off, making the wall invisible which results in displaying parts of the floor underneath. The player believes that they should be able to walk on that part of the floor when actually there is a wall preventing them doing so.  A rework of the walls will be needed.| P2 | February 28, 2019 |
-| Perspective change to see more elements of map. | 110 | Players feels that map is too zoomed in, missing details which can be memorable in large rooms. We are currently considering switching to third-person perspective to fix map angle issues. | P1 | February 28, 2019 |
+| Part of the map cannot be walked on.| 65, 84, 97, 124 |Some texture of the walls are off, making the wall invisible which results in displaying parts of the floor underneath. The player believes that they should be able to walk on that part of the floor when actually there is a wall preventing them doing so.  A rework of the walls will be needed.| P2 | February 28, 2019 |
+| Perspective change to see more elements of map. | 110, 122 | Players feels that map is too zoomed in, missing details which can be memorable in large rooms. We are currently considering switching to third-person perspective to fix map angle issues. | P1 | February 28, 2019 |
 | Change map's visual textures to make for a more unique environment.| 110, 119, 120 | One of the few issues for the map that won't be focused on as it has no real impact on gameplay and is more of a nice to have. | P3 | March 29, 2019 |
+| Walls appear to be invisible due to camera angle. | 121 | This will likely get resolved in a map revamp to change the map prefabs or a change to third-person perspective. | P2 | February 28, 2019 |
 
 ### Networking
 
@@ -59,8 +60,8 @@ Priority is organized into 4 categories:
 | Scoreboard shown when more than 1 player is trying to create a dungeon, soft locking the game for the second player. | 87, 100, 107 | This networking and scoreboard issue needs to be fixed in the code. | P0 | February 28, 2019 |
 | Incorrect character was spawned. | 78 | This is a rare bug, further investigation is necessary. Very likely to be networking related. | P2 | February 28, 2019 |
 | Number of characters shows maximum of 2. | 77, 79 | Right now, the game is designed for a maximum of 2 players. We will need to add a limitation to the number of players that can connect to the game to prevent these issues. | P1 | February 28, 2019 |
-| Error handling on occupied IP | 107 | When running the game twice on the same computer, using the same IP for LAN causes the game to break as there is no proper error handling. | P0 | February 29, 2019 |
-| LAN Lobby Listing | 118 | Suggestion that might be implemented if there is time but it allows for easier connection/networking use for the player. | P3 | March 29, 2019 |
+| Error handling on occupied IP. | 107 | When running the game twice on the same computer, using the same IP for LAN causes the game to break as there is no proper error handling. | P0 | February 29, 2019 |
+| LAN Lobby Listing. | 118 | Suggestion that might be implemented if there is time as it allows for easier connection/networking use for the player. | P3 | March 29, 2019 |
 
 ### Game Objectives
 
@@ -94,8 +95,7 @@ Priority is organized into 4 categories:
 | Add click-and-drag to rearrange skills. | 140 | Skills can already be rearranged by unequipping and reequipping as necessary. While this would streamline the process, it is a low priority. | P3 | March 30, 2019 |
 | Character model does not face the direction of movement. | 148 | Can be fixed by coding the model to rotate in sync with its movement direction, or by switching to a third-person perspective. | P3 | March 30, 2019 |
 | E button in corner does not do anything. | 155 | E was originally reserved for a currently unimplemented item system. We are deciding whether to keep or drop the system. | P2 | February 28, 2019 |
-| Mouse Controls Locking up | 125 | In seperate instances when the actions to try and recreate this issue were performed the issue did not present itself. This control locking is currently under investigation. | P2 | February 28, 2019 |
-| Diagonal movement is faster than simple vertical/horizontal movement | 126 | This is caused by some internal logic for movement that needs to be altered. | P2 | February 28, 2019 |
+| Mouse controls lock up. | 125 | In separate instances when the actions to try and recreate this issue were performed the issue did not present itself. This control locking is currently under investigation. | P2 | February 28, 2019 |
 | Characters should each have different appearances. | 153 | This is low priority as it does not affect game functionality. Additionally, some different character models already exist. | P3 | April 1, 2019 |
 | Players can perform actions during pre-phase. | 74 | The current code logic does not lock player actions during pre-phase. This state needs to be added. | P1 | March 30, 2019 |
 
@@ -107,7 +107,7 @@ Priority is organized into 4 categories:
 | Stat allocation for Player 2 is initially all 0. | 58, 93, 133, 176 | Initially, the stats for Player 2 is set to all 0, which is incorrect. This code logic needs to be resolved. | P1 | February 28, 2019 |
 | Performing stat allocation on Player 2 does not behave as expected. | 59, 133, 185 | There is currently a glitch with stat allocation on Player 2 (ie. incrementing/decrementing stats does not correspond to the correct stat being manipulated). This glitch will be looked into and resolved. | P1 | February 28, 2019 |
 | Attribute allocation does not affect gameplay. | 46, 52 | Character stats are not yet implemented and therefore currently do nothing. A stat rework will be done to address this. | P1 | February 28, 2019 |
-| Explain each stat more | 111 | Player stats need more explanation on how they effect the player. This will be altered when moving on with the reconfiguration of stat system for the player side. | P3 | March 29, 2019 |
+| Explain each stat more. | 111 | Player stats need more explanation on how they affect the player. This will be altered when moving on with the re-configuration of stat system for the player side. | P3 | March 29, 2019 |
 
 ### Spawning and Death
 
@@ -131,6 +131,7 @@ Priority is organized into 4 categories:
 | Deathball too slow. | 51 | User says the deathball skill is too slow, and makes navigating your character after casting it troublesome. A rework on deathball for balancing issues will be needed. | P3 | March 30, 2019 |
 | Different classes do not have different attributes. | 54 | Users say picking different classes has no difference in stats. This will be implemented soon. | P2 | February 28, 2019 |
 | Deathball kills its caster too easily. | 134 | Potential fixes include immobilizing the player while casting, or removing self damage altogether. A rework on deathball will be considered. | P2 | February 28, 2019 |
+| Balance skill damage. | 115 | Balancing of damage will be done after combat is completed. | P2 | March 30, 2019 |
 
 ### Other
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
@@ -166,9 +167,11 @@ Priority is organized into 4 categories:
 | Shrink map size. | 99 | We believe that the current map size fits our purposes. The user may have felt that it was too big due to the lack of activities and objectives, but these will be added to populate the map more. |
 | Provide a mini-map. | 112 | We are not intending to provide a mini-map as this will add another layer of difficulty to the game. |
 | Controller Support | 108 | In its current stage controller support is not going to be implemented and the game was never designed to have controller support in mind.|
-| Edit Player Name in game | 129 | This suggestion is outside of scope and irrelevant to core gameplay. |
-| Stat Distribution Changes | 130 | The stat system for the prephase of the game is going to be changed such that there are no longer micro inputs to character stats. This suggestion then becomes irrelevant. |
-| Moving Skills Around | 131 | The game already has a method to move skills around the skill bar. Needlessly polishing it will be a poor allocation of time. |
+| Edit player name in-game. | 129 | This suggestion is outside of scope and irrelevant to core gameplay. |
+| Stat distribution change suggestions. | 130 | The stat system for the prephase of the game is going to be changed such that there are no longer micro inputs to character stats. This suggestion then becomes irrelevant. |
+| Moving skills around. | 131 | The game already has a method to move skills around the skill bar. Needlessly polishing it will be a poor allocation of time. |
+| Allow players to save character pre-configurations. | 116 | This feature is currently not in our scope as we will likely not have time to implement it. |
+
 <!------------------------------ 3. Strategy for Issue Resolution ------------------------------->
 
 ## Strategy for Issue Resolution
