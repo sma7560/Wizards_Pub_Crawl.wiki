@@ -133,6 +133,8 @@ We are planning an overhaul for our Character stats system that should help simp
 | Game continues after game over. | [69](../issues/69) | A User noticed that they could still move and attack, and enemies would still do the same after game over. A function to "pause" the game on game over will be added. | P1 | March 14, 2019 |
 | Animations carry over after death. | [91](../issues/91) | User states that if the player casts a spell then dies immediately after, the spell animation still plays while player is dead. This happens currently as the death animation currently in place is not an animation at all. Utilizing the death state in the animator state machine should solve this. | P3 | March 1, 2019 |
 
+First Simon and Susan will add the "pause" function to act as a Game Over, as well as patching Player health underflow; this should be completed Feb 25. Thien will work on patching the monster scripts so that they will not enter the spawn area, and so they can lock on to another player after they kill their target. Ethan can take a look at the animation issues and due to their relatively low priority, should be done by Mar 8.
+
 ### Balancing
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
@@ -204,8 +206,6 @@ We are planning an overhaul for our Character stats system that should help simp
 * Stats (3/4)
 * Spawning and Death (3/6)
 
-We are also considering a revamp of the character stats implementation, which we aim to finish by the end of 
-
 ### P2: Medium Priority (23)
 
 * Menu and UI (5/13)
@@ -228,9 +228,6 @@ We are also considering a revamp of the character stats implementation, which we
 * Other (1/1)
 
 BELOW IS TO BE DELETED
-
-#### Character Stats
-Simplification of the stat system is needed to further make it usable by the players in a easy to understand way.
 
 #### Skill Creation
 Skill creation is required to further enhance the different possible play styles for different players.  This is lower in the priority list as the amount of skills needed to improve game functionality isn't too high, but the higher the amount, the more polished the end product will be.
