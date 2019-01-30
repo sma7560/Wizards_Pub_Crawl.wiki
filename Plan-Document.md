@@ -90,6 +90,8 @@ The objectives portion of the game we planned was unfortunately not implemented 
 | Players can move, attack, and cast all at the same time. | [143](../issues/143) | We plan to rework it so that players cannot attack and cast simultaneously. | P2 | February 13, 2019 |
 | Players sometimes do not take damage when attacked by minions. | [76](../issues/76) | This issue will need to be looked into. | P1 | February 15, 2019 |
 
+Thien will look into these issues, first with the minion damage followed by the one where all actions can be performed simultaneously. Skills and attacks going through walls likely has to do with colliders and will be looked at by Simon. We will attempt to patch the simultaneous action issue by creating enums that serve as "states" for the player, though we may remove melee combat altogether in the future, both of which could help fix the issue.
+
 ### Player Controls
 
 | Description                | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
@@ -107,6 +109,7 @@ The objectives portion of the game we planned was unfortunately not implemented 
 | Characters should each have different appearances. | [153](../issues/153) | This is low priority as it does not affect game functionality. Additionally, some different character models already exist. Further unique appearances are out of scope. | P3 | -- |
 | Players can perform actions during pre-phase. | [74](../issues/74) | The current code logic does not lock player actions during pre-phase. This state needs to be added. Once included the issue should be resolved. | P1 | February 10, 2019 |
 
+We plan to change the current isometric camera to a third-person perspective, which could solve many of the issues listed such as discrepancies between player model direction and aiming, and invisible walls. We want to get this working by the end of reading week Feb 24. Other key mapping suggestions would be nice to have but are very low priority for us.
 
 ### Stats
 
@@ -116,6 +119,8 @@ The objectives portion of the game we planned was unfortunately not implemented 
 | Performing stat allocation on Player 2 does not behave as expected. | [59](../issues/59), [133](../issues/133), [185](../issues/185) | There is currently a glitch with stat allocation on Player 2 (ie. incrementing/decrementing stats does not correspond to the correct stat being manipulated). This glitch will be looked into and resolved. Most likely happening due to networking issues. | P1 | February 28, 2019 |
 | Attribute allocation does not affect gameplay. | [46](../issues/46), [52](../issues/52) | Character stats are not yet implemented and therefore currently do nothing. A stat rework will be done to address this. | P1 | February 22, 2019 |
 | Explain each stat more. | [111](../issues/111) | Player stats need more explanation on how they affect the player. This item will be dependent on the stat rework for the game and as such will have a later due date. | P3 | March 15, 2019 |
+
+We are planning an overhaul for our Character stats system that should help simplify it. This includes removal of stat allocation at the pregame phase and instead giving each character class predetermined stats. This can reduce player confusion in regards to the stats can fix the issues mentioned. This would have to be implemented before reading week on Feb 15.
 
 ### Spawning and Death
 
@@ -223,31 +228,12 @@ We are also considering a revamp of the character stats implementation, which we
 * Other (1/1)
 
 BELOW IS TO BE DELETED
-### Context/Outline by Category
-Current priorities after filtering through issues are as follows (ie. What will be worked on first):
-1. Networking
-2. Map rework/edits
-3. Remapping/changing player character controller
-4. Character stats rework/simplification
-5. Game objectives
-6. Spawning & Combat
-	- Health drops
-	- Animation synchronization 
-7. Skill creation
-8. Menu + UI
-9. Balancing
 
 #### Character Stats
 Simplification of the stat system is needed to further make it usable by the players in a easy to understand way.
 
-#### Spawning and Combat
-This includes everything from additional mechanics for combat such as healing item drops, player spawning, and animations synchronization. This is important for maintaining game flow for the player.
-
 #### Skill Creation
 Skill creation is required to further enhance the different possible play styles for different players.  This is lower in the priority list as the amount of skills needed to improve game functionality isn't too high, but the higher the amount, the more polished the end product will be.
-
-#### Menu + UI
-Most changes here will be superficial and quick to make. These changes are not as important as it does not relate to the main game's functionality. However, it is related to the polish of the game.
 
 #### Balance
 Balancing the game will require lots of play testing as well as incremental tweaks. Balancing issues will be last to be addressed as it assumes the rest of the game is working and functional.
