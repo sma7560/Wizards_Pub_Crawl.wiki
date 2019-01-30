@@ -39,8 +39,7 @@ Priority is organized into 4 categories:
 | UI says player is joining "Forsaken" when it should say "Seekers". | [159](../issues/159) | We will alter the text to correctly display "Seekers". As this does not affect core gameplay functionality and is a simple fix, it will be given a later deadline. | P3 | February 28, 2019 |
 | Display the maximum number of players allowed during a match. | [160](../issues/160) | We will add that to the UI. As the data should already be easily accessible in the data, this change should be quick. This should resolve any issues the player has with understanding the player constraints on the game. | P2 | February 15, 2019 |
 
-Since menu and UI issues do not affect core gameplay, we've categorized them as Medium or Low priority. Menu and UI additions such as instructions or error messages will be worked on after all P0 and most P1 issues are closed - March 1 - 22 will be spent working on these issues, as well as and other P2 issues. While things like UI typos and unnecessary menus are low priority, they should not require much effort to patch. After the menu and UI additions, we will spend another week on these issues.
-Susan is the lead UI designer and is in charge of patching these issues.
+Since Menu and UI issues do not affect core gameplay, we've categorized them as medium or low priority. Menu and UI additions such as instructions or error messages will be worked on after all P0 and most P1 issues are closed. March 1-22 will be spent working on these issues, as well as and other P2 issues. While things like UI typos and unnecessary menus are low priority, they should not require much effort to patch. After the Menu and UI additions, we will spend another week on these issues. Susan is the lead UI designer and is in charge of patching these issues.
 
 ### Map
 
@@ -54,7 +53,7 @@ Susan is the lead UI designer and is in charge of patching these issues.
 | Perspective change to see more elements of map. | [110](../issues/110), [122](../issues/122) | Players feel that map is too zoomed in, missing details which can be memorable in large rooms. We are currently considering switching to third-person perspective to fix map angle and perspective issues. | P1 | February 28, 2019 |
 | Change map's visual textures to make for a more unique environment.| [110](../issues/110), [119](../issues/119), [120](../issues/120) | This is one of the few issues for the map that won't be focused on as it has no real impact on gameplay and is more of a nice to have. Thus, no deadline will be assigned. Changes will happen incrementally as other tasks are completed and time frees up. | P3 | -- |
 
-Simon will work on patching the various collision issues on the map by looking at the wall/floor colliders and map geometry. This will be done alongside furnishing the dungeon with various objects to enhance its aesthetics. He and aims to be done by Feb 18. 
+Simon will work on patching the various collision issues on the map by looking at the wall/floor colliders and map geometry. This will be done alongside furnishing the dungeon with various objects to enhance its aesthetics. He aims to be done by February 18, 2019. 
 
 ### Networking
 
@@ -67,7 +66,7 @@ Simon will work on patching the various collision issues on the map by looking a
 | Error handling on occupied IP. | [107](../issues/107) | When running the game twice on the same computer, using the same IP for LAN causes the game to break as there is no proper error handling. This networking issue will need to be looked into ASAP as it is a bug related to the game running. | P0 | February 29, 2019 |
 | LAN Lobby Listing. | [118](../issues/118) | This is a suggestion that might be implemented if there is time as it allows for easier connection/networking use for the player. It also will be more intuitive for players to connect to a game. However, this issue will most likely fall out of scope due to time constraints, and therefore will not be assigned a deadline. | P3 | -- |
 
-Ethan will take a look at the networking syncing and softlock issues first, since the networking is a key aspect of the project. He aims to solve the issues by the end of reading week on Feb 25. The lower priority networking issues will be looked at afterwards.
+Ethan will take a look at the network syncing and soft lock issues first, since the networking is a key aspect of the project. He aims to solve the issues by the end of reading week on Feb 25. The lower priority networking issues will be looked at afterwards.
 
 ### Game Objectives
 
@@ -109,7 +108,7 @@ Thien will look into these issues, first with the minion damage followed by the 
 | Characters should each have different appearances. | [153](../issues/153) | This is low priority as it does not affect game functionality. Additionally, some different character models already exist. Further unique appearances are out of scope. | P3 | -- |
 | Players can perform actions during pre-phase. | [74](../issues/74) | The current code logic does not lock player actions during pre-phase. This state needs to be added. Once included, the issue should be resolved. Since this can have a negative effect on gameplay (ie. player dying during pre-phase), this issue has been given high priority and will be resolved soon. | P1 | February 10, 2019 |
 
-We plan to change the current isometric camera to a third-person perspective, which could solve many of the issues listed such as discrepancies between player model direction and aiming, and invisible walls. We want to get this working by the end of reading week Feb 24. Other key mapping suggestions would be nice to have but are very low priority for us.
+We plan to change the current isometric camera to a third-person perspective, which could solve many of the issues listed, such as discrepancies between player model direction and aiming and invisible walls. We want to get this working by the end of reading week on February 24, 2019. Other key mapping suggestions would be nice to have but are very low priority for us.
 
 ### Stats
 
@@ -120,7 +119,7 @@ We plan to change the current isometric camera to a third-person perspective, wh
 | Attribute allocation does not affect gameplay. | [46](../issues/46), [52](../issues/52) | Character stats are not yet implemented and therefore currently do nothing. A stat rework will be done to address this, and will be looked into soon as it dictates the how the rest of our combat system will work. | P1 | February 22, 2019 |
 | Explain each stat more. | [111](../issues/111) | Player stats need more explanation on how they affect the player. This item will be dependent on the stat rework for the game and as such will have a later due date. | P3 | March 15, 2019 |
 
-We are planning an overhaul for our Character stats system that should help simplify it. This includes removal of stat allocation at the pregame phase and instead giving each character class predetermined stats. This can reduce player confusion in regards to the stats can fix the issues mentioned. This would have to be implemented before reading week on Feb 15.
+We are planning an overhaul for our character stats system that should help simplify it. This includes removal of stat allocation during the pre-phase and instead giving each character class predetermined stats. This can reduce player confusion in regards to the stats and can fix the issues mentioned. This would have to be implemented before reading week on February 15, 2019.
 
 ### Spawning and Death
 
@@ -133,7 +132,7 @@ We are planning an overhaul for our Character stats system that should help simp
 | Game continues after game over. | [69](../issues/69) | User noticed that they could still move and attack, and enemies would still do the same after game over. A function to "pause" the game on game over will be added. This is of high priority as we do not want gameplay to occur during parts of the game where it shouldn't, as it may skew or bug out the final scoreboard. | P1 | March 14, 2019 |
 | Animations carry over after death. | [91](../issues/91) | User states that if the player casts a spell then dies immediately after, the spell animation still plays while player is dead. This happens because the death animation currently in place is not an animation at all. Utilizing the death state in the animator state machine should solve this. This is of low priority as it is purely graphical and does not affect gameplay. | P3 | March 1, 2019 |
 
-First Simon and Susan will add the "pause" function to act as a Game Over, as well as patching Player health underflow; this should be completed Feb 25. Thien will work on patching the monster scripts so that they will not enter the spawn area, and so they can lock on to another player after they kill their target. Ethan can take a look at the animation issues and due to their relatively low priority, should be done by Mar 8.
+First Simon and Susan will add the "pause" function to act as a Game Over, as well as patching player health underflow; this should be completed February 25, 2019. Thien will work on patching the monster scripts so that they will not enter the spawn area, and so they can lock on to another player after they kill their target. Ethan can take a look at the animation issues and due to their relatively low priority, which should be done by March 8, 2019.
 
 ### Balancing
 
@@ -148,15 +147,13 @@ First Simon and Susan will add the "pause" function to act as a Game Over, as we
 | Deathball kills its caster too easily. | [134](../issues/134) | Potential fixes include immobilizing the player while casting, or removing self damage altogether. A rework on deathball will be considered. | P2 | February 28, 2019 |
 | Balance skill damage. | [115](../issues/115) | Balancing of damage will be done after combat is completed. Thus, the deadline will be later. | P2 | March 30, 2019 |
 
-Similar to Menu and UI issues, these issues low priority but quick to tweak. Balancing requires a lot of playtesting and while we all aim to complete it by Mar 30, it will likely continue to be tweaked afterwards as well. The amount of time spent on balancing would depend on how functional the rest of the game is and how quickly we can patch higher priority issues.
+Similar to the Menu and UI issues, these issues are low priority but quick to tweak. Balancing requires a lot of play testing and while we all aim to complete it by March 30, 2019, it will likely continue to be tweaked afterwards as well. The amount of time spent on balancing would depend on how functional the rest of the game is and how quickly we can patch higher priority issues.
 
 ### Other
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |-----------------------------------|:---------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|----------------|
-| No Mac build. | [168](../issues/168) | User could not run the game due to them owning a Mac. A Mac build will be added to the game. The deadline is set to a later date as it simply needs to be added before or during the final build of the game. | P3 | March 30, 2019 |
-
-Adding a Mac build is an easy fix and will be added by the end of January.
+| No Mac build. | [168](../issues/168) | User could not run the game due to them owning a Mac. A Mac build will be added to the game. Since this is a quick fix, it will be done soon. | P3 | January 31, 2019 |
 
 ### Invalid Issues
 
