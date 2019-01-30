@@ -148,10 +148,14 @@ First Simon and Susan will add the "pause" function to act as a Game Over, as we
 | Deathball kills its caster too easily. | [134](../issues/134) | Potential fixes include immobilizing the player while casting, or removing self damage altogether. A rework on deathball will be considered. | P2 | February 28, 2019 |
 | Balance skill damage. | [115](../issues/115) | Balancing of damage will be done after combat is completed and an array of skills has been made. | P2 | March 30, 2019 |
 
+Similar to Menu and UI issues, these issues low priority but quick to tweak. Balancing requires a lot of playtesting and while we all aim to complete it by Mar 30, it will likely continue to be tweaked afterwards as well. The amount of time spent on balancing would depend on how functional the rest of the game is and how quickly we can patch higher priority issues.
+
 ### Other
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
 |-----------------------------------|:---------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------:|----------------|
 | No Mac build. | [168](../issues/168) | User could not run the game due to them owning a Mac. A Mac build will be added to the game. | P3 | March 30, 2019 |
+
+Adding a Mac build is an easy fix and will be added by the end of January.
 
 ### Invalid Issues
 
@@ -187,9 +191,9 @@ First Simon and Susan will add the "pause" function to act as a Game Over, as we
 | Moving skills around. | [131](../issues/131) | The game already has a method to move skills around the skill bar. Needlessly polishing it will be a poor allocation of time. |
 | Allow players to save character pre-configurations. | [116](../issues/116) | This feature is currently not in our scope as we will likely not have time to implement it. |
 
-<!------------------------------ 3. Priority Breakdown ------------------------------->
+<!------------------------------ 3. Priority Summary ------------------------------->
 
-## Issue Priority Breakdown
+## Issue Priority Summary
 
 ### P0: Urgent Priority (4)
 
@@ -226,11 +230,3 @@ First Simon and Susan will add the "pause" function to act as a Game Over, as we
 * Spawning and Death (1/6)
 * Balancing (3/8)
 * Other (1/1)
-
-BELOW IS TO BE DELETED
-
-#### Skill Creation
-Skill creation is required to further enhance the different possible play styles for different players.  This is lower in the priority list as the amount of skills needed to improve game functionality isn't too high, but the higher the amount, the more polished the end product will be.
-
-#### Balance
-Balancing the game will require lots of play testing as well as incremental tweaks. Balancing issues will be last to be addressed as it assumes the rest of the game is working and functional.
