@@ -36,8 +36,11 @@ Priority is organized into 4 categories:
 | Change volume slider. | [55](../issues/55), [123](../issues/123) | User is unable to drag volume slider all the way to the right or left. This was caused because the knob on the slider was hidden. This can be fixed by adding back the knob. Additionally, user suggests to add a mute button to volume options. No deadline will be assigned to this issue as it is irrelevant to core game functionality. | P3 | -- |
 | Network settings menu option doesn't do anything. | [151](../issues/151), [158](../issues/158) | This menu will be removed. | P3 | March 30, 2019 |
 | There is an in-game graphics menu that doesn't do anything as it only offers one resolution and one preset (High). | [57](../issues/57), [157](../issues/157) | As the functionality for having graphics options does not add to the game in any way, it will declared as out of scope for the final build within the next school term. As such no deadline will be assigned. | P3 | -- |
-| UI says player is joining "Forsaken" when it should say "Seekers". | [159](../issues/159) | We will alter the text to correctly display "Seekers". | P2 | February 28, 2019 |
+| UI says player is joining "Forsaken" when it should say "Seekers". | [159](../issues/159) | We will alter the text to correctly display "Seekers". | P3 | February 28, 2019 |
 | Display the maximum number of players allowed during a match. | [160](../issues/160) | We will add that to the UI. As the data should already be accessible via UI this change should be quick. This should resolve any issues the player has with understanding the player constraints on the game. | P2 | February 15, 2019 |
+
+Since menu and UI issues do not affect core gameplay, we've categorized them as Medium or Low priority. Menu and UI additions such as instructions or error messages will be worked on after all P0 and most P1 issues are closed - March 1 - 22 will be spent working on these issues, as well as and other P2 issues. While things like UI typos and unnecessary menus are low priority, they should not require much effort to patch. After the menu and UI additions, we will spend another week on these issues.
+Susan is the lead UI designer and is in charge of patching these issues.
 
 ### Map
 
@@ -51,6 +54,8 @@ Priority is organized into 4 categories:
 | Perspective change to see more elements of map. | [110](../issues/110), [122](../issues/122) | Players feels that map is too zoomed in, missing details which can be memorable in large rooms. We are currently considering switching to third-person perspective to fix map angle issues. | P1 | February 28, 2019 |
 | Change map's visual textures to make for a more unique environment.| [110](../issues/110), [119](../issues/119), [120](../issues/120) | One of the few issues for the map that won't be focused on as it has no real impact on gameplay and is more of a nice to have. Thus no deadline will be assigned. Changes will happen incrementally as other tasks are completed and time frees up. | P3 | -- |
 
+Simon will work on patching the various collision issues on the map by looking at the wall/floor colliders and map geometry. This will be done alongside furnishing the dungeon with various objects to enhance its aesthetics. He and aims to be done by Feb 18. 
+
 ### Networking
 
 | Description | Issue Number(s) | Feedback | Priority | Deadline |
@@ -62,6 +67,8 @@ Priority is organized into 4 categories:
 | Error handling on occupied IP. | [107](../issues/107) | When running the game twice on the same computer, using the same IP for LAN causes the game to break as there is no proper error handling. | P0 | February 29, 2019 |
 | LAN Lobby Listing. | [118](../issues/118) | Suggestion that might be implemented if there is time as it allows for easier connection/networking use for the player. As this issue will most likely fall out of scope it will not be assigned a deadline. | P3 | -- |
 
+Ethan will take a look at the networking syncing and softlock issues first, since the networking is a key aspect of the project. He aims to solve the issues by the end of reading week on Feb 25. The lower priority networking issues will be looked at afterwards.
+
 ### Game Objectives
 
 | Description                | Issue Number(s) | Feedback                                                                                      | Priority       | Deadline      |
@@ -69,6 +76,8 @@ Priority is organized into 4 categories:
 | Objectives status not updated. | [67](../issues/67), [135](../issues/135) | Objectives are not yet implemented, but is planned for implementation soon. Once complete the placeholder element will be altered such that it will be functional. The time line for this task will be broken down into its own parts. The deadline assigned pertains to the prototype for testing. | P1 | February 22, 2019 |
 | If player has an artifact, it is not visible to other player. | [68](../issues/68) | Players should be able to see if the other player is currently holding an artifact or not to incentivise them to attack that player. This issue will need to be looked into. | P1 | February 28, 2019 |
 | Provide players information on in game events such as the objective being claimed, etc. | [114](../issues/114) | Gives players more information to make decisions in game. This issue came as a suggestion which will be considered to the later due dates. | P1 | March 30, 2019 |
+
+The objectives portion of the game we planned was unfortunately not implemented in time for the testable build. A high priority for us is to have it working by the end of February, and will be worked on by Simon, Ethan, Susan, and Zihao. This feature will help add more depth to the gameplay and give players more to do.
 
 ### Skills & Combat
 
@@ -180,8 +189,6 @@ Priority is organized into 4 categories:
 * Networking (3/6)
 * Spawning and Death (1/6)
 
-These game breaking issues need to be resolved as soon as possible; Ethan will take a look at the networking code and attempt to fix up the syncing and softlocking issues.
-
 ### P1: High Priority (18)
 
 * Map (4/8)
@@ -192,7 +199,7 @@ These game breaking issues need to be resolved as soon as possible; Ethan will t
 * Stats (3/4)
 * Spawning and Death (3/6)
 
-Simon will work on revising the map to eliminate the bugs that negatively affect gameplay, and aims to have it patched by February 18. The objectives portion of the game we planned was unfortunately not implemented in time for the testable build. A high priority for us is to have it working by the end of February. We are also considering a revamp of the character stats implementation, which we aim to finish by the end of 
+We are also considering a revamp of the character stats implementation, which we aim to finish by the end of 
 
 ### P2: Medium Priority (23)
 
@@ -203,8 +210,6 @@ Simon will work on revising the map to eliminate the bugs that negatively affect
 * Player Controls (5/12)
 * Spawning and Death (1/6)
 * Balancing (5/8)
-
-There are many UI bugs that can 
 
 ### P3: Low Priority (24)
 
@@ -232,17 +237,8 @@ Current priorities after filtering through issues are as follows (ie. What will 
 8. Menu + UI
 9. Balancing
 
-#### Networking
-As Networking is a key part of the game, it is of the highest priority to finish synchronizing all key variables to ensure the game's mechanics are robust and synchronized on all clients. The reason why this is at the top of the list is because this is the key element that requires the most time to polish and is vital for the game to work.
-
-#### Map Rework
-The changes here can all be done in engine and should be relatively simple to edit within Unity. These changes include adding decorations to populate the map, as well as add any additional features to the map with respect to the in-game mechanics. This is important as it contains most of the aesthetic of the game from the player's perspective.
-
 #### Character Stats
 Simplification of the stat system is needed to further make it usable by the players in a easy to understand way.
-
-#### Game Objectives
-Another priority is adding in the additional game objective feature as promised in the requirements. This is important as it builds off of the core functionality of the game but also gives the matches content on top of the capture the flag aspect.
 
 #### Spawning and Combat
 This includes everything from additional mechanics for combat such as healing item drops, player spawning, and animations synchronization. This is important for maintaining game flow for the player.
