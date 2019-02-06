@@ -28,9 +28,6 @@ This section should describe the general architecture of the system (ie. how the
 ## Folder Hierarchy
 (Get from project roadmap)
 
-### Folder Description
-Describe each folder briefly.
-
 <!------------------------------ 3. Component Description ------------------------------->
 
 ## Component Description
