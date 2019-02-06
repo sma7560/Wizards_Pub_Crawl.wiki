@@ -1,102 +1,59 @@
 Concept Overview
 ------
-In a land abundant with sacred artifacts found in dangerous dungeons, do you choose to form a party to reclaim them, or be the one who hoards and defends them from would-be looters? Earn cards as either an attacker or a defender to boost skills in order to wipe the other team out. Play with up to 4 players in a 1 vs 1-3 head-to-head multiplayer dungeon crawler!
+In a land abundant with sacred artifacts found in dangerous dungeons, hardy adventurers are tasked with obtaining artifacts for profit and research. Forming different organizations, the adventurers compete against one in another within the dangerous dungeons to retrieve the artifacts. As a Seeker, the player must compete against other players in a race against time to obtain the most artifacts from the dungeon. As a player, you control an adventurer and compete against other players in a gauntlet of strength and danger. 
 
 Player's Role, Goal, Motivation
 ------
 #### a) Role
-The player's role will depend entirely on whether the player is playing as the dungeon's defender or as an attacker invading the dungeon for artifacts. As the defender, the player will play as a tactical strategist and dungeon master determined to stop any intruders from reaching the dungeon's treasures no matter the cost. As the defender, the player will additionally be able to take on the role of a final boss monster determined to crush the paths of the attackers and stop them from claiming the treasure. As an attacker, the player's role will be an archaeologist determined to retrieve locked up artifacts from the dungeon.
+All players will play the role of an employed adventurer, tasked with collecting the resources of the dungeon. In this player versus player game there will be no teams, following a more free for all format.
 #### b) Goal
-As the role of a defender, the goal of the player is to ultimately put a stop to the attackers invading the dungeon, with a secondary goal of collecting enough resources to do so in order to place obstacles in the attacker's path. As the role of an attacker, the player's goal is to retrieve all the hidden artifacts within the dungeon. The secondary goal of the attacking player is to improve their character's abilities in order to help them realize their goal and ensure their victory.
+As a player your goal is to collect more artifacts than opposing players before time runs out. This then is extended to impeding other players on their quest to collect the artifacts. While exploring the dungeon, the player must also do their best to survive as dying may impede their progress.
 #### c) Motivation
-Players of the game will be able to face head to head in a competitive and asymmetrical multiplayer experience. They will be able to play with colleagues who may enjoy different styles of gameplay all in the same game, allowing them to independently strategize as a defender and watch others suffer, or work together as a team of attackers towards one common goal. Players will be able to experience uniquely competitive, challenging, and social gameplay that differs with every playthrough.
+Players of the game will be able to face head to head in a competitive multiplayer experience. They will be able to play with colleagues who may enjoy different styles of gameplay all in the same game, allowing them to independently strategize and watch others suffer or approach the game with a more straight forward style. Players will be able to experience uniquely competitive, challenging, and social gameplay that differs with every playthrough.
 
 Genre
 ------
-This category is split between the two modes of play - attacking and defending.
-#### Genre of Attacker Mode
-Attackers will experience classic top-down dungeon-crawling gameplay, similar to the likes of Hammerwatch or The Binding of Isaac. With the different cards, the player's character can be outfitted with different passive and active skills that will aid them in their quest. As the player progresses through the dungeon, they will earn points that they can use to purchase additional cards to bolster their abilities.
-#### Genre of Defender Mode
-The role of the defender will resemble that of an real-time strategy, where the player must keep track of the attacker's movements and place obstacles, be it monsters or traps, accordingly. Defenders will need to properly manage resource points and either spend them on obstacles or to level themselves up in preparation for the final battle.
+Players will experience classic top-down dungeon-crawling gameplay, similar to the likes of Hammerwatch or The Binding of Isaac. With the different cards, the player's character can be outfitted with different passive and active skills that will aid them in their quest. As the player progresses through the dungeon, they will earn points that they can use to purchase additional cards to bolster their abilities. With the addition of multiplayer in the competitive sense, the game is designed to fit the term "Competitive Dungeon Crawler" with minor elements pulled from the RPG genre.
 
 Player Experience
 ------
-With human players controlling both sides of the dungeon crawl, we aim to create a game where there can be tension from the stakes (limited lives and so forth), and creative mischief as either side can try and outsmart their opponent(s). As the game goes on, players should also feel a sense of progression and growth as the rewards from their trek so far can fund additional abilities and buffs.
+Being both a player versus player game as well as a dungeon crawler, the player should feel a sense of competition like that of a race. The player shall also experience a unique twist on the traditional dungeon crawler, which is typically players versus the environment.
 
 Lore
 ------
-In the medieval land of White Rock, artifacts of immense power are said to be hidden across the lands. Legends say these artifacts are the product of old world blood magic and attract the cruel-hearted and the unholy. As monsters and undead amass around these relics, their numbers grow and territory expands and endanger White Rock's good citizens. To combat the rise of monstrocities, newly crowned King Archibald has commissioned expeditions from the Cerulean University, warrior guilds, and other treasure seekers in order to capture or destroy these dangerous objects. Meanwhile, shadowy cults seek to protect these relics such that they can absorb the blood magic that remains.
+In the medieval land of White Rock, artifacts of immense power are said to be hidden across the lands. Legends say these artifacts are the product of old world blood magic and attract the cruel-hearted and the unholy. As monsters and undead amass around these relics, their numbers grow and territory expands and endanger White Rock's good citizens. To combat the rise of monstrocities, newly crowned King Archibald has commissioned expeditions from the Cerulean University, warrior guilds, and other treasure seekers in order to capture or destroy these dangerous objects.
 
 Design Goals
 ------
 #### 1) Multiplayer
-Multiplayer will be asymmetrical having two opposing sides. One player will take the role of defender for the dungeon and the remaining players will take on the role of attacker.
-
-**Attackers**: 1-3 players will have the attacking role in which they each have their own respective "Hero". These player will be tasked with defeating the defending player in any way they see fit.
-
-**Defenders**: Defenders have the ability to spawn obstacles to thwart the advance of attacking players. Trying to eliminate them or stall them till the game times out.
+Multiplayer will be free for all having all 2-4 players compete against each other to complete the same objective.  Each player will player will control a selected hero with a custom skill loadout. 
 
 #### 2) Progression
 The game consists of three phases - the pre-phase, the dungeon phase, and the final boss phase.
-1. **Pre-phase**: The pre-phase grants players time to prepare for the other phases. Attacker players are able to select and prepare the skills of the three attacker characters, and defenders are able to setup their card deck and familiarize themselves with the dungeon's arrangement during this pre-phase. The pre-phase lasts for 1 minute and 30 seconds.
-2. **Dungeon phase**: In this phase, the defender attempts to defend their artifacts from the attackers by spawning obstacles, and the attackers attempt to traverse the dungeon and successfully infiltrate it. In total, there are 2 levels of the dungeon which make up the dungeon phase. Each level of the dungeon has a time limit of 5 minutes, which may or may not be changed through special items. A level of the dungeon phase is completed when all artifacts in that level are collected by the attackers.
-3. **Boss phase**: The boss phase is the final phase of the game, in which the defender plays as a final boss monster. During this phase, the attackers must work together to fight and defeat the defender player.
-
-The game begins with a pre-phase, then progresses to the dungeon phase. There exists a pre-phase between the levels of the dungeon phase, as well as a pre-phase prior to the final boss phase. These additional pre-phases allow players time to setup and familiarize themselves with new skills or items gained from the previous level.
+1. **Pre-phase**: The pre-phase grants players time to prepare for the match. In this phase players select their starting load out and character. The pre-phase lasts for 1 minute and 30 seconds.
+2. **Dungeon phase**: In this phase, players race to collect artifacts via exploring the dungeon. While exploring, the player will also be tasked with defending themselves against spawned creatures of the dungeon as well as potential attacking players. In this phase, the players will also have the ability to pick up usable items with unique functions which can aid them in their adventure.
 
 #### 3) Win Condition
-The win conditions for the defender are as follows:
-* Attacker characters lose all six lives from their shared life pool. An attacker character loses a life when their health points reach 0 or below.
-* Attackers are unable to reach the end point of the current level and time runs out.
-
-The win condition for the attackers is as follows:
-* Successfully complete each floor within the time limit and defeat the final boss without losing all six lives from the shared life pool.
+To win the game the player must earn the most points via collecting artifacts, defeating monsters and other players. This is all tallied after the match duration.
 
 #### 4) Camera Model
-The camera model will depend on the role of the player as an attacker or a defender.
+The camera model used shall be a top-down camera model with moving fog of war. Think of the game "Don't Starve" during the night where there is limited visibility centered around the player.
 
-* **Attacker Camera Model**: Top-down camera model with moving fog of war. Think of the game "Don't Starve" during the night where there is limited visibility centered around the player.
-* **Defender Camera Model**: Top-down camera model following the lines of standard RTS and MOBA games.
+#### 5) Skillsets
+The flavor of the abilities will roughly follow traditional RPG tropes such as magic spells for a wizard or caster type character, temporary invisibility for rogue like characters, and shield bashing for warrior type characters. These skills will be selectable during the pre-match phase, with a total of 4 equipped skills per player. Additionally, skills can also be mixed and matched, without any limitations based on skill types. Therefore, a hero can be a mix of various character types, such as a battle mage, a warrior rogue, and etc.
 
-#### 5) Deck Building
-
-###### Deck mechanics
-Defenders will utilize a card deck and an energy bar that recovers over time to perform actions to defend the dungeon. The deck will be of size 8, and cards will be shuffled back in after all are used. To use cards, the defender will expend activation energy from their energy bar.
-
-###### Card Properties
-**Tier:** This will determine how powerful a card is. The higher the tier, the more powerful the card will be. All tiers will not immediately be available, and will be unlocked with every new floor the attackers climb to.
-
-**Energy Cost:** This is how much energy is required to activate a card. The stronger the card, the more it'll cost relative to cards in the same tier.
-
-**Type:** Cards will fall into 3 categories:
-* Monster: These cards will spawn enemies to attack the attackers.
-* Curse: These cards will activate different effects on the attackers. These cards may also affect the time limit of the current level.
-* Traps: These cards will spawn traps to attempt to affect the attackers.
-* Boss: These cards can only be used to buff or add skills to the final boss form. These cards are only usable during the final boss phase.
-
-###### Building the Deck
-Defenders can unlock new types of cards by purchasing them with resources at the start of every new floor. Stronger cards and higher tiered cards will cost more resources. Resources for the defender will be generated by a resource room over time as long as the room has not been compromised by the attackers.
-
-#### 6) Skillsets
-Skills for the attackers will mainly be divided into two main categories. There will be active skills which grant attacks, or passive skills that buff the character itself. The flavor of the abilities will roughly follow traditional RPG tropes such as magic spells for a wizard or caster type character, temporary invisibility for rogue like characters, and shield bashing for warrior type characters. The skills available to the attacking player will be divided into tiers. As players go through the dungeon floors, higher tiered skills will unlock. The skill system for the player should be designed in such a way that it should be easy to expand and add additional skills.
-
-#### 7) Scoring System
-The scoring system varies depending on the player's role.
-
-* **Attackers:** Attacking players will be scored based on their ability to get through and complete the dungeon. To add variety to game play, there will also be additional objectives that allow for attackers to further add to their score. Furthermore, an in-game currency will be gained by the attacking players as they progress and overcome the dungeon obstacles spawned by the defending player.
-
-* **Defenders:** Defending players will be scored on their abilities to thwart attacking players. The score of the defending player will mostly be dependent on time or the number of lives lost by the attacking party.
+#### 6) Scoring System
+The scoring system will be built on the main objectives of the game, such as collecting artifacts, killing monsters, exploring the dungeon, and potentially killing other players.
 
 Unique Selling Points
 ------
 * Multiplayer dungeon-crawling experience
-* Deck-building integration
 * Player progression
 * Opportunities to outwit friends/family
 
 Target Market
 ------
-Gamers who are interested in a dungeon crawl where they pit their wits against other humans. Target demographic would be PC gamers with an interest in indie games aged 13+. 
+The target market consists of gamers aged 13 and up who are interested in a competitive dungeon crawl where they pit their wits against other humans, and are willing to explore indie games.
 
 Inspiration
 ------
