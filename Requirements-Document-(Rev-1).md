@@ -133,16 +133,16 @@ The budget constraint for the development of the game is $200 for possible purch
 |  9 | Character Respawn | Player Hero |  Hero Life Boolean Value (In), Hero Life Value (Out) |
 |  10 | View Character Statistics | Player Hero | Key Input (In), Statistics Window (Out) |
 |  11 | View monster health | Player Hero | System Display (Out) |
-|  12 | View current objectives | Player Hero | Key Input (In), Quest Window (Out)   |
+|  12 | View current objectives | Player Hero | System Display (Out)   |
 |  13 | Kill Monsters| Player Hero | System Notification (Out) |
 |  14 | View Health | Player Hero |System Display (Out)|
 |  15 | Create a new Match | Player Hero | Mouse Input (In), Load Level (Out) |
 |  16 | Join a Match | Player Hero | Mouse Input (In), Load Level (Out)    |
-|  17 | Finish a Match         | Player Hero | level Status Boolean (In), Load next scene (out) |
+|  17 | Finish a Match         | Player Hero | Level Status Boolean (In), Load Next Scene (out) |
 |  18 | Exiting a Match        | Player Hero | Mouse Input (In), Key Input (In), Load Menus (Out) |
 |  19 | Exit Game         | Player Hero | Key Input (In), Mouse Input (In) |
-|  20 | Change Game Settings         | Player Hero | Key Input (In)|
-|  21 | View Help        | Player Hero | Key Input (In) |
+|  20 | Change Game Settings         | Player Hero | Mouse Input (In), Update System Settings (Out) |
+|  21 | View Help        | Player Hero | Mouse Input (In) |
 |  22 | View Current Game State        | Player Hero | System Display (Out) |
 
 ### Individual Product Use Cases
@@ -217,7 +217,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Procedure     | 1. Determine which character corresponds to the player. 2. Display the status window for the player. |
 | Outcome       | The player can now see their current stats, equipped skills and artifacts in inventory. |
 
-|   PUC No. 11   | Event: View defending monster health |
+|   PUC No. 11   | Event: View monster health |
 |---------------|:-------------------|
 | Trigger       | Monster receives damage. |
 | Preconditions | The player is in-game inside dungeon.             |
@@ -242,8 +242,8 @@ The budget constraint for the development of the game is $200 for possible purch
 |---------------|:-------------------|
 | Trigger       | Player is in the dungeon crawling stage.  |
 | Preconditions | The player is in-game inside dungeon.  |
-| Procedure     | 1. Display health counter of the hero to the player.               |
-| Outcome       | The player now knows how much health they possess.  |
+| Procedure     | 1. Display health counter of the current hero and other on-screen heroes to the player. |
+| Outcome       | The player now knows how much health they and their opponents possess.  |
 
 |   PUC No. 15   | Event: Create a new match           |
 |---------------|:-------------------|
@@ -314,9 +314,9 @@ The budget constraint for the development of the game is $200 for possible purch
 |:----------------|:------------------------------------------------------------------|
 | PUC: 5, 6      | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Test Cases      | ST-AP1                                                            |
-| Description     | The players must be able to customize their hero by selecting 4 skills from a list. |
+| Description     | The players must be able to customize their hero by selecting 4 skills from a list and allocating attribute points. |
 | Rationale       | The player should be allowed to customize their hero to fit their play style. |
-| Fit Criterion   | Upon the start of a new game, the system will present a list of all the available skills that the player can choose from. The player will select 4 different skills from the list based on their preferred play style, and their hero will adopt the 4 chosen skills. |
+| Fit Criterion   | Upon the start of a new game, the system will present a list of all the available skills that the player can choose from and a pool of attribute points which they can allocate to various stats. The player will select 4 different skills from the list based on their preferred play style, and their hero will adopt the 4 chosen skills. The player will also allocate attribute points to their desired stats. |
 | Priority        | High                                                              |
 
 | ID: FR-2        | Type: Functional (Pre-match Setup)                     |
@@ -389,7 +389,7 @@ The budget constraint for the development of the game is $200 for possible purch
 |:----------------|:------------------------------------------------------------------|
 | PUC: 12         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Case       | UT-HC2, ST-AS2, ST-AS6, ST-AS7                                    |
-| Description     | The system must be able to display the objectives list for the attackers. |
+| Description     | The system must be able to display the objectives list for the players. |
 | Rationale       | The objective list is necessary to help reinforce the player's goal. |
 | Fit Criterion   | The objectives list will always be on-screen during gameplay when in effect.  |
 | Priority        | High                                                              |
@@ -405,7 +405,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-11       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: n/a         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: N/A         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Case       | UT-HC2, ST-AS2, ST-AS6, ST-AS9                                            |
 | Description     | The system must be able to display the cool-down time of the hero's equipped skills. |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players must be aware of the status of their equipped skills in order to know which actions are available to them at the moment. |
@@ -432,7 +432,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-14       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: N/A        | Originator: Susan Yuen (Dec 6, 2018)                             |
+| PUC: 9        | Originator: Susan Yuen (Dec 6, 2018)                             |
 | Test Case       | N/A	                                              |
 | Description     | Each hero will spawn at a different pre-determined location on the map. |
 | Rationale       | The different spawn locations will ensure fairness between the players for both collecting artifacts and controlling battle interaction between players. |
@@ -441,7 +441,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-15       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: N/A        | Originator: Zihao Chen (Oct 18, 2018)                             |
+| PUC: 9        | Originator: Zihao Chen (Oct 18, 2018)                             |
 | Test Case       | ST-AS3, UT-CS1	                                              |
 | Description     | The heroes will spawn with full HP of 100 health points.       |
 | Rationale       | This function is the enforcement of game rules and a core mechanic of the game's combat system. |
@@ -453,16 +453,16 @@ The budget constraint for the development of the game is $200 for possible purch
 | PUC: 8         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Case       | UT-HC1, ST-AS4, ST-AS5, ST-AS10, ST-C5                            |
 | Description     | A hero whose health has reached 0 must die.                       |
-| Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have run out of health should die. |
+| Rationale       | In order to incite a sense of penalty to the players, heroes whom have run out of health should die. |
 | Fit Criterion   | When the health of a hero has reached 0 or below, the hero will assume a state of death. |
 | Priority        | Very High                                                         |
 
 | ID: FR-17       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 8        | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Case       | UT-HC1, ST-AI13, ST-AI19                                          |
 | Description     | Upon the death of a hero, the character will no longer be controllable until respawned. |
-| Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have died should not be controllable for a set amount of time. |
+| Rationale       | In order to incite a sense of penalty to the players, heroes whom have died should not be controllable for a set amount of time. |
 | Fit Criterion   | When a hero has died, they will remain inactive and uncontrollable in the game for a set period of time. |
 | Priority        | High                                                              |
 
@@ -471,7 +471,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | PUC: 9         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Case       | ST-AS11, UT-C2	                                              |
 | Description     | A hero who has died must respawn again if the win condition has not yet been met. |
-| Rationale       | In order to progress the game and reset the attacker side's available actions, deceased heroes must return to the game as a healthy and controllable unit. |
+| Rationale       | In order to progress the game and reset the hero's available actions, deceased heroes must return to the game as a healthy and controllable unit. |
 | Fit Criterion   | If the win condition has not been met as a result of a hero's death and their inactive period of time has passed, the hero will respawn on the current level of the game at a predetermined safe respawn location. |
 | Priority        | Very High                                                         |
 
@@ -489,7 +489,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Case       | UT-HC2, ST-AS1                                                    |
 | Description     | The players will have a limited field of vision.         |
-| Rationale       | In order to incite a sense of mystery and ensure fairness between the attackers, the players should have a limited view of the map surrounding their hero's location. |
+| Rationale       | In order to incite a sense of mystery and ensure fairness between players, the players should have a limited view of the map surrounding their hero's location. |
 | Fit Criterion   | The field of the view for the player will be a set radius centered around the controlled character. |
 | Priority        | Medium                                                            |
 
@@ -497,7 +497,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-21        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 15,16         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 15, 16         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The pre-phase must occur before the dungeon-crawling phase. |
 | Rationale       | In order to allow players to set up their characters before gameplay begins, the pre-phase must occur first. |
 | Fit Criterion   | Following an initial and necessary pre-phase, the system will start the dungeon-crawling phase. |
@@ -514,7 +514,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-23       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: n/a         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: N/A         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-C9                                                             |
 | Description     | The minions spawned by the system must be able to automatically follow and attack opposing players. |
 | Rationale       | Minions are a necessary component of the game. Their actions are a constituent factor in their existence and impact on gameplay. |
@@ -676,7 +676,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-M10      | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 15,16     | Originator: Susan Yuen (Nov 16, 2018)                             |
+| PUC: N/A     | Originator: Susan Yuen (Nov 16, 2018)                             |
 | Test Cases      | ST-M8, ST-M10, ST-M12, ST-M14, ST-IGM9, ST-IGM10, ST-IGM13, ST-IGM20, ST-IGM22 |
 | Description     | The system must allow the user to return to the previous menu on any menu screen that is not the main menu. |
 | Rationale       | The system should allow users to go back to the previous menu when desired so that they may perform other desired actions that may not be on the current menu screen. |
@@ -707,7 +707,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-3     | Type: Non-Functional (Look and Feel - Style)                                                      |
 |:--------------|:--------------------------------------------------------------------------------------------------|
-| PUC: 12, 14, 24, 26   | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
+| PUC: 5, 6, 7   | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
 | Description   | The playable characters should not be pre-defined.                                                |
 | Rationale     | Players should be allowed to "create" and customize their characters to fit their own play-style. |
 | Fit Criterion | After creation, players will have created a "unique" character that suits their style.            |
@@ -730,7 +730,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | PUC: N/A      | Originator: Thien Trandinh (Oct 15, 2018)       |
 | Description   | The game will have at least 3 different soundtracks. |
 | Rationale     | There must be at minimum a soundtrack for the menu, pre-phase, and dungeon phase. |
-| Fit Criterion | A menu theme plays on the menu screen.          |
+| Fit Criterion | Different soundtracks play on various stages of the game. |
 | Priority      | Low                                             |
 
 | ID: NFR-6     | Type: Non-Functional (Requisite Assets - Audio) |
@@ -765,7 +765,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-9     | Type: Non-Functional (Usability and Humanity - Ease of Use)                                       |
 |:--------------|:--------------------------------------------------------------------------------------------------|
-| PUC: 1, 11, 13, 25, 39| Originator: Thien Trandinh (Oct 12, 2018)                                                         |
+| PUC: N/A | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
 | Description   | The in-game UI should be quick and easy to use.                                                   |
 | Rationale     | In a real-time competitive game, players should be able to quickly execute any desired actions easily. |
 | Fit Criterion | Most controls available to players will have a use-depth of 1 or 2 at most. This way, the player will not have to perform more than 1 or 2 actions to execute an in-game action. |
@@ -775,15 +775,15 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: NFR-10    | Type: Non-Functional (Usability and Humanity - Personalization)                                   |
 |:--------------|:--------------------------------------------------------------------------------------------------|
-| PUC: 12, 14    | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
+| PUC: 5, 6, 7    | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
 | Description   | Players will be able to customize their character to suit their style of play.               |
 | Rationale     | The players should be made to feel like they themselves are the ones exploring, therefore their created character should represent a persona of themselves. |
-| Fit Criterion | Players will be able to choose different skills before the game starts, as well as customize it further as the game progresses. |
+| Fit Criterion | Players will be able to choose different character models, skills, and allocate attribute points to various stats before the game starts. |
 | Priority      | High                                                                                              |
 
 | ID: NFR-12    | Type: Non-Functional (Usability and Humanity - Personalization)            |
 |:--------------|:---------------------------------------------------------------------------|
-| PUC: 48       | Originator: Thien Trandinh (Oct 12, 2018)                                  |
+| PUC: 20       | Originator: Thien Trandinh (Oct 12, 2018)                                  |
 | Description   | The player will be able to change audio settings.                |
 | Rationale     | Players should be able to customize the game settings to their preference. |
 | Fit Criterion | The menu settings will allow players to change audio settings.   |
@@ -804,7 +804,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: NFR-14    | Type: Non-Functional (Usability and Humanity - Understandability and Politeness)                 |
 |:--------------|:-------------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                        |
-| Description   | The game and all its mechanics will be understandable through natural intuition or in-game tutorials/hints. |
+| Description   | The game and all its mechanics will be understandable through natural intuition or in-game tutorials/instructions. |
 | Rationale     | Users should not have to rely on external sources to play the game properly.                     |
 | Fit Criterion | Users will be able to play the game without an external source of information.                   |
 | Priority      | High                                                                                             |
@@ -834,7 +834,7 @@ The budget constraint for the development of the game is $200 for possible purch
 |:--------------|:--------------------------------------------------------------------------------------------------|
 | PUC: N/A       | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
 | Description   | Actions performed by players must execute within the game world in real-time instantly.           |
-| Rationale     | To be a real-time adventure game, actions in the real world must directly translate to in-game.   |
+| Rationale     | To be a real-time competitive game, actions in the real world must directly translate to in-game.   |
 | Fit Criterion | Actions of characters in-game is based directly on the player's input.                            |
 | Priority      | Very High                                                                                         |
 
@@ -879,8 +879,8 @@ The game does not have any robustness or fault tolerance requirements.
 |:--------------|:----------------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                           |
 | Description   | The system should be able to handle up to 2 players, the current map, and a total number of 40 enemies and items. |
-| Rationale     | The system should be expected to handle the greatest possible number of character, NPC, or item spawns.  |
-| Fit Criterion | The game renders 4 characters and 40 different objects in the current map without showing noticeable signs of game latency or performance issues. |
+| Rationale     | The system should be expected to handle the greatest possible number of characters, minions, artifact, or item spawns.  |
+| Fit Criterion | The game renders 2 characters and 40 different objects in the current map without showing noticeable signs of game latency or performance issues. |
 | Priority      | High                                                                                                |
 
 ### Scalability and Extensibility Requirements
@@ -912,7 +912,7 @@ The game does not have any robustness or fault tolerance requirements.
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                         |
 | Description   | The game will run on Mac OS or Windows 7 and up desktops with a graphic card of GTX 550 (or equivalent) or higher. |
 | Rationale     | This will support the platform of most PC gamers.  |
-| Fit Criterion | A person boots this game on a windows 8 desktop with a GTX 550 graphics card.                                                                                 |
+| Fit Criterion | A person boots this game on a Windows 8 desktop with a GTX 550 graphics card.                                                                                 |
 | Priority      | High                                                                              |
 
 | ID: NFR-25    | Type: Non-Functional (Operational - Release)                                         |
@@ -952,7 +952,7 @@ The game does not contain any supportability requirements outside of tutorials o
 
 ### Adaptability Requirements
 
-The game does not have any adaptability requirements. It only needs to run on its expected platform of Windows (Windows 7 and up) and Linux.
+The game does not have any adaptability requirements. It only needs to run on its expected platform of Windows (Windows 7 and up) and Mac OS.
 
 ## Security Requirements
 
