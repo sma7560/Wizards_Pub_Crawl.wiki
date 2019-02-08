@@ -30,7 +30,7 @@ The goals of the players are to compete against other players and arrive victori
 * **Sasha Soraine**: The teaching assistant of the SFWR ENG 4GP6B course, whom marks and provides feedback for each milestone of the project, set by Dr. Carette.
 
 #### The Customers
-The customers of the game are members of the general public aged 13+ whom are interested in dungeon crawler or real-time strategy and action games, and are looking for a multiplayer game encompassing these elements to play with their friends. Customers of the game also may be looking for a competitive experience, and have friends whom share these interests.
+The customers of the game are members of the general public aged 13+ whom are interested in dungeon crawlers and/or action games, and are looking for a multiplayer game encompassing these elements to play with their friends. Customers of the game may also be looking for a competitive experience, and have friends whom share these interests.
 
 #### Other Stakeholders
 * **Natural 1**: This project will serve as game development experience for its developers. It will be the first project developed by the studio, and will act as important foundation for the studio's future outlook. The outcome of this project will also impact the grades of the developers, as well as possible future career opportunities depending upon final judgement from judges whom are members of the game industry.
@@ -72,8 +72,7 @@ The budget constraint for the development of the game is $200 for possible purch
 * **OS**: Operating system. Software that supports basic functionality of a computer, such as scheduling tasks, executing applications, and controlling hardware.
 * **UI**: User interface. The communication layer that allows the player to interact with the game and its mechanics using input devices.
 * **PUC**: Product use case. Lists an action or event between the player and the game, and describes the event by defining its trigger, preconditions, procedure, and outcome.
-* **Hero**: An player character in the game that is controllable and customizable through appearance and skills by players on the attacking, dungeon-crawling side.
-* **NPC**: Non-playable character. A character present in the game that cannot be controlled by a player, and its actions and interactions with the players are set in the game's mechanics.
+* **Hero**: A playable character in the game that is controllable and customizable through their appearance and skills.
 * **AI**: Artificial intelligence. Refers to computer controlled actions of entities in the game, programmed by the developers.
 * **HP**: Health points. The points allocated to heroes that indicate their current health status. The hero is healthy when their HP is above 0, and will be deceased when their health reaches 0.
 
@@ -89,7 +88,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 * No member outside of the Natural 1 Games team will sell or resell the product or any part of the product for commercial value.
 * Original graphics and audio are not required for the making of the product. Third-party assets are acceptable for use, with appropriate credit and under proper use of its license.
-* Players of the game will run the game on the intended system with the intended input and output devices. The intended system is a device running Windows 7 and up or Linux, the intended input devices are a keyboard and mouse or other pointing device which controls the cursor, and the intended output device is a computer monitor attached to the intended device running the game.
+* Players of the game will run the game on the intended system with the intended input and output devices. The intended system is a device running Mac OS or Windows 7 or later, the intended input devices are a keyboard and mouse or other pointing device which controls the cursor, and the intended output device is a computer monitor attached to the intended device running the game.
 
 <!-- ------------------------------------------------------------------------------------------------------------- -->
 <!-- 2. PRODUCT SCOPE @lawlbit -->
@@ -97,28 +96,25 @@ The budget constraint for the development of the game is $200 for possible purch
 ## The Scope of the Work
 
 ### Existing Inspirations
-* **Trine**: side scrolling puzzle game in which 3 characters must work together to progress. The elements of skill usage and character personalization for the attackers are referenced from this game.
-* **Gauntlet (1985)**: One of the first dungeon crawlers where the player chooses one of 4 heroes to go through a dungeon with friends/other players. Typical elements of a dungeon crawler are referenced from this game for the attacker side of gameplay.
-* **Clash Royale**: mobile player versus player deck building game where the cards in the player's deck determines what can be done. The use of cards and energy limitations are referenced from this game for the defender's side of gameplay.
-* **Heroes of Hammerwatch**: rogue-lite action-adventure game in which a party of players progress through a procedurally generated dungeon. The project's dungeon structure and dungeon crawling aspect will be a reference to this game.
+* **Trine**: a side-scrolling puzzle game in which 3 characters must work together to progress. The elements of skill usage and character personalization for the heroes are referenced from this game.
+* **Gauntlet (1985)**: One of the first dungeon crawlers where the player chooses one of 4 heroes to go through a dungeon with friends/other players. Typical elements of a dungeon crawler are referenced from this game.
+* **Heroes of Hammerwatch**: a rogue-lite action-adventure game in which a party of players progress through a procedurally generated dungeon. The project's dungeon structure and dungeon crawling aspect will be a reference to this game.
 
 ### Context of the Work
 * This game is developed for Dr. Jacques Carette and all associated teaching assistants for the capstone course SFWRENG 4GP6.
 * There will be at least 15 minutes worth of gameplay for review and grading.
 * Though the game is being created for a capstone project, the final goal is to make it polished enough to bring to market, which may occur at a later date past the course deadline.
-* The target audience for the game are gamers that are aged 13 and up and have a preference to indie, co-op, competitive, strategy and role-playing games. 
+* The target audience for the game are gamers that are aged 13 and up whom have a preference for indie competitive role-playing games.
 
 ## The Scope of the Product
 
 ### Product Boundary
 
-#### Attackers
+#### Heroes
   * **Movement:** Exploring the game world.
-  * **Combat:** Fighting the creatures that impede the attacking player's progress.
+  * **Combat:** Fighting other players and creatures present in the game.
   * **Interact:** Having presence in the game world. Being able to pick things up.
   * **Strategy:** Create a plan of approach to complete objectives.
-
-#### All Players
   * **Menu:** Accessing and interacting with game menu items.
   * **View:** View numbers and statistics relevant to the game and its character mechanics.
 
@@ -126,7 +122,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | PUC | PUC Name | Actor(s) | Input/Output |
 |:---:|----------|------------------|--------------|
-|  1  | Moving the in game character | Player Hero | Key Input (In), 2D Position Vector (Out)|
+|  1  | Moving the in-game character | Player Hero | Key Input (In), 2D Position Vector (Out)|
 |  2  | Basic Attacks | Player Hero | Key Input (In)   |
 |  3  | Using skills | Player Hero | Key Input (In)    |
 |  4  | Pick up artifacts | Player Hero | Key Input (In), Data Value Change (Out)   |
@@ -136,7 +132,7 @@ The budget constraint for the development of the game is $200 for possible purch
 |  8 | Character Dies | Player Hero | Hero Life Value (In), Hero Life Boolean Value (Out) |
 |  9 | Character Respawn | Player Hero |  Hero Life Boolean Value (In), Hero Life Value (Out) |
 |  10 | View Character Statistics | Player Hero | Key Input (In), Statistics Window (Out) |
-|  11 | View defending monster health | Player Hero | System Display (Out) |
+|  11 | View monster health | Player Hero | System Display (Out) |
 |  12 | View current objectives | Player Hero | Key Input (In), Quest Window (Out)   |
 |  13 | Kill Monsters| Player Hero | System Notification (Out) |
 |  14 | View Health | Player Hero |System Display (Out)|
@@ -147,13 +143,13 @@ The budget constraint for the development of the game is $200 for possible purch
 |  19 | Exit Game         | Player Hero | Key Input (In), Mouse Input (In) |
 |  20 | Change Game Settings         | Player Hero | Key Input (In)|
 |  21 | View Help        | Player Hero | Key Input (In) |
-|  22 | View Current Game State        | Player Hero |  |
+|  22 | View Current Game State        | Player Hero | System Display (Out) |
 
 ### Individual Product Use Cases
 
-|   PUC No. 2   | Event:  Moving the in game character           |
+|   PUC No. 1   | Event:  Moving the in-game character           |
 |---------------|:-------------------|
-| Trigger       | The corresponding key inputs to character movement is pressed. |
+| Trigger       | The corresponding key inputs for character movement is pressed. |
 | Preconditions | The player is in-game inside dungeon.        |
 | Procedure     | 1. Obtain the input key id. 2. Move character by a predetermined amount. |
 | Outcome       | The character controlled by the player is moved a certain increment in the desired direction. |
@@ -176,14 +172,14 @@ The budget constraint for the development of the game is $200 for possible purch
 |---------------|:-------------------|
 | Trigger       | Key input by a player. |
 | Preconditions | In a dungeon floor.   |
-| Procedure     | 1. Character is adjacent to artifact with controlled character 2. Remove Artifact from the scene. 3. Add corresponding object to inventory. |
+| Procedure     | 1. Character is adjacent to artifact with controlled character. 2. Remove Artifact from the scene. 3. Add corresponding object to inventory. |
 | Outcome       | The artifact is added to player's inventory.|
 
 |   PUC No. 5   | Event:  Select equipped skills |
 |---------------|:-------------------|
 | Trigger       | Mouse click on skill. |
 | Preconditions | In pre-phase before game starts.  |
-| Procedure     | 1. Select skill 2. Skill is added to one of the 3 hero's skill slot. |
+| Procedure     | 1. Select skill. 2. Skill is added to one of the 4 hero's skill slot. |
 | Outcome       | A new skill is gained by the player.  |
 
 |   PUC No. 6   | Event:  Allocate attribute points |
@@ -195,28 +191,28 @@ The budget constraint for the development of the game is $200 for possible purch
 
 |   PUC No. 7   | Event: Select Character          |
 |---------------|:-------------------|
-| Trigger       | Mouse input                  |
-| Preconditions | In the pre phase of the game, at game match start.  |
+| Trigger       | Mouse input by player.                  |
+| Preconditions | In the pre-phase of the game, at game match start.  |
 | Procedure     | 1. Determine which hero is selected by the player. 2. Assign character to player for control. |
-| Outcome       | The attacking player now has an character to control in the match.                  |
+| Outcome       | The attacking player now has a character to control in the match.                  |
 
 |   PUC No. 8   | Event: Character Dies           |
 |---------------|:-------------------|
-| Trigger       | Revive timer runs to zero or character health reaches zero.                  |
+| Trigger       | Character health reaches zero.                  |
 | Preconditions | The player is in-game inside dungeon.               |
 | Procedure     | 1. Character dies and becomes uncontrollable. Character respawn is then initiated.                 |
-| Outcome       | The player will proceed too respawn, and drop artifacts (if any).                  |
+| Outcome       | The player will proceed to respawn, and drop artifacts (if any).                  |
 
 |   PUC No. 9  | Event: Character Respawn           |
 |---------------|:-------------------|
 | Trigger       | Revive timer runs out.                  |
 | Preconditions | Player has died.                 |
-| Procedure     | 1. Remove old character avatar from scene. 2. Re-add the character in different location in the game world. 3. Player to resume control of character.               |
+| Procedure     | 1. Remove old character avatar from scene. 2. Re-add the character in a different location in the game world. 3. Player to resume control of character.               |
 | Outcome       | Allows a killed character's player to continue playing.                  |
 
 |   PUC No. 10   | Event: View character screen |
 |---------------|:-------------------|
-| Trigger       | In Game  |
+| Trigger       | Key input by player.  |
 | Preconditions | The player is in-game inside dungeon.  |
 | Procedure     | 1. Determine which character corresponds to the player. 2. Display the status window for the player. |
 | Outcome       | The player can now see their current stats, equipped skills and artifacts in inventory. |
@@ -226,54 +222,54 @@ The budget constraint for the development of the game is $200 for possible purch
 | Trigger       | Monster receives damage. |
 | Preconditions | The player is in-game inside dungeon.             |
 | Procedure     | 1. Perform damage calculations. 2. Display health to attacking players.                  |
-| Outcome       | The attacking players can better target and plan around defending player's minions.                  |
+| Outcome       | The player can better target and plan around defeating monsters.                  |
 
 |   PUC No. 12   | Event: View current objectives            |
 |---------------|:-------------------|
-| Trigger       | Button press from players.                 |
+| Trigger       | Player is in dungeon crawling stage.                 |
 | Preconditions | The player is in-game inside dungeon.              |
 | Procedure     | 1. Display current quest objectives for the dungeon.                  |
-| Outcome       | The player can now see available objectives in the game world.     |
+| Outcome       | The player can see available objectives in the game world.     |
 
 |   PUC No. 13   | Event: Kill Monsters           |
 |---------------|:-------------------|
 | Trigger       | Monster health dropping to 0.          |
 | Preconditions | The player is in-game inside dungeon.            |
 | Procedure     | 1. Delete model from rendering.                  |
-| Outcome       | The monster is destroyed and out of play.   |          
+| Outcome       | The monster is destroyed.   |          
 
 |   PUC No. 14 | Event: View health |
 |---------------|:-------------------|
-| Trigger       | Getting in game.  |
+| Trigger       | Player is in the dungeon crawling stage.  |
 | Preconditions | The player is in-game inside dungeon.  |
-| Procedure     | 1. Display health counter to player or respective characters.               |
-| Outcome       | The players now knows how much health they possess.  |
+| Procedure     | 1. Display health counter of the hero to the player.               |
+| Outcome       | The player now knows how much health they possess.  |
 
 |   PUC No. 15   | Event: Create a new match           |
 |---------------|:-------------------|
 | Trigger       | Selecting the correct menu items to create and host a match.                  |
-| Preconditions | In the main menus of the game.                  |
+| Preconditions | In the main menu of the game.                  |
 | Procedure     | 1. Launch loading screen for player. 2. Load match pre-phase scene. 3. Wait for additional players to join.               |
 | Outcome       | A match is started.                   |
 
 |   PUC No. 16   | Event: Join a Match           |
 |---------------|:-------------------|
 | Trigger       | Selecting the correct menu items to join a game.                 |
-| Preconditions | In the main menus of the game.             |
+| Preconditions | In the main menu of the game.             |
 | Procedure     | 1. Launch a loading screen for the player. 2. Access server. 3. Load pre-phase scene with other players.                  |
-| Outcome       | Player filled out vacant slot in game.                  |
+| Outcome       | Player filled out vacant slot in game and joins the game.                  |
 
 |   PUC No. 17   | Event: Finish a Match           |
 |---------------|:-------------------|
-| Trigger       | End Game booleans set.                  |
-| Preconditions | In a match. End game conditions met between all participating players.                  |
-| Procedure     | 1. Display game status and winners. 2. Exit match. 3. Return to main menu.                  |
-| Outcome       | Game is complete.                  |
+| Trigger       | Timer in the match reaches 0.                  |
+| Preconditions | In a match, end game conditions are met between all participating players.                  |
+| Procedure     | 1. Display the scoreboard. 2. Exit match. 3. Return to main menu.                  |
+| Outcome       | Match is complete.                  |
 
 |   PUC No. 18   | Event: Exiting a Match            |
 |---------------|:-------------------|
-| Trigger       | Mouse click while in menus.                  |
-| Preconditions | In game accessing the in game menu.                  |
+| Trigger       | Mouse click while in menu.                  |
+| Preconditions | In-game accessing the in-game menu.                  |
 | Procedure     | 1. Disconnect player from server. 2. Return quitting player to main menu screen.                  |
 | Outcome       | Player exits game and is back on the main menu.                  |
 
@@ -286,8 +282,8 @@ The budget constraint for the development of the game is $200 for possible purch
 
 |   PUC No. 20   | Event: Change Game Setting           |
 |---------------|:-------------------|
-| Trigger       | Key input.                  |
-| Preconditions | In the main menu screen.                  |
+| Trigger       | Click on the Options menu button and change the settings. |
+| Preconditions | In the main menu screen or in-game menu.                  |
 | Procedure     | 1. Display Game options.                  |
 | Outcome       | Player is able to change game options.             |
 
@@ -298,12 +294,12 @@ The budget constraint for the development of the game is $200 for possible purch
 | Procedure     | 1. Display controls and additional information.                  |
 | Outcome       | Player becomes educated on the game.                  |
 
-|   PUC No. 22   | Event: View Current Game State           |
+|   PUC No. 22   | Event: View Current Game State |
 |---------------|:-------------------|
-| Trigger       | Menu navigation and selection.                  |
+| Trigger       | Player is in the dungeon crawling stage. |
 | Preconditions | In the game/match phase.                |
-| Procedure     | Look at the designated slots tracking time and current game state on UI.                 |
-| Outcome       | Player becomes educated on the game state.                  |
+| Procedure     | Look at the designated slots tracking time and current game state on UI. |
+| Outcome       | Player becomes educated on the game state. |
 
 <!-- ------------------------------------------------------------------------------------------------------------- -->
 <!-- 3. FUNCTIONAL REQUIREMENTS -->
@@ -316,7 +312,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-1        | Type: Functional (Pre-match Setup)                     |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 5,6      | Originator: Thien Trandinh (Oct 15, 2018)                         |
+| PUC: 5, 6      | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Test Cases      | ST-AP1                                                            |
 | Description     | The players must be able to customize their hero by selecting 4 skills from a list. |
 | Rationale       | The player should be allowed to customize their hero to fit their play style. |
@@ -365,9 +361,9 @@ The budget constraint for the development of the game is $200 for possible purch
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Cases      | UT-C1, ST-C6                                                      |
-| Description     | The heroes must gain score upon killing enemies. |
+| Description     | The heroes must gain score upon completing objectives. |
 | Rationale       | The score system is essential to the win condition. Therefore, a means of gaining score is necessary. |
-| Fit Criterion   | Heroes whom kill monsters will increase their score. The system will keep track of the score of each hero. |
+| Fit Criterion   | Heroes whom complete objectives will increase their score. The system will keep track of the score of each hero. |
 | Priority        | High                                                              |
 
 | ID: FR-7        | Type: Functional (In-Game Mechanics)                   |
@@ -376,7 +372,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Test Cases      | N/A                                                      |
 | Description     | The heroes must gain score upon collecting an artifact. |
 | Rationale       | The score system is essential to the win condition. Therefore, a means of gaining score is necessary, especially for collecting artifacts. |
-| Fit Criterion   | Heroes who collect an artifact will be rewarded with a set amount of score depending on price of that artifact. The system will keep track of the score of each hero. |
+| Fit Criterion   | Heroes whom collect an artifact will be rewarded with a set amount of score depending on price of that artifact. The system will keep track of the score of each hero. |
 | Priority        | High                                                              |
 
 
@@ -384,9 +380,9 @@ The budget constraint for the development of the game is $200 for possible purch
 |:----------------|:------------------------------------------------------------------|
 | PUC: 10         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-AI16                                                           |
-| Description     | The system must be able to display the currently controlled hero's status window where players can see their items and statistics. |
+| Description     | The system must be able to display the currently controlled hero's status window where players can see their skills, statistics, and currently equipped artifact. |
 | Rationale       | The status window is an essential component of allowing players to review their statistics and artifacts currently held. |
-| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the status window will open. The system will keep track of artifacts the player is currently holding, as well as current hero statistics. |
+| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the status window will open. The system will keep track of artifacts the player is currently holding, as well as current hero statistics and skills. |
 | Priority        | High                                                              |
 
 | ID: FR-9        | Type: Functional (In-Game Mechanics)                   |
@@ -404,7 +400,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Test Case       | UT-HC2, ST-AS2, ST-AS6, ST-AS8                                            |
 | Description     | The system must always display the equipped skills of the hero.   |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players need to know the equipped skills they have to be aware of their possible next actions and to aid in their decision making. |
-| Fit Criterion   | All equipped skills of the currently controlled hero will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
+| Fit Criterion   | All equipped skills of the currently controlled hero will always be displayed on-screen to the player during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
 | ID: FR-11       | Type: Functional (In-Game Mechanics)                   |
@@ -413,7 +409,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Test Case       | UT-HC2, ST-AS2, ST-AS6, ST-AS9                                            |
 | Description     | The system must be able to display the cool-down time of the hero's equipped skills. |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players must be aware of the status of their equipped skills in order to know which actions are available to them at the moment. |
-| Fit Criterion   | All equipped skills of the currently controlled hero with their cool-down status will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
+| Fit Criterion   | All equipped skills of the currently controlled hero with their cool-down status will always be displayed on-screen to the player during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
 | ID: FR-12       | Type: Functional (In-Game Mechanics)                   |
@@ -502,9 +498,9 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: FR-21        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: 15,16         | Originator: Susan Yuen (Oct 15, 2018)                             |
-| Description     | The pre-match setup phase must occur before the dungeon-crawling phase. |
-| Rationale       | In order to allow players to set up their characters before gameplay begins, the pre-match setup phase must occur first. |
-| Fit Criterion   | Following an initial and necessary pre-match setup phase, the system will start the dungeon-crawling phase. |
+| Description     | The pre-phase must occur before the dungeon-crawling phase. |
+| Rationale       | In order to allow players to set up their characters before gameplay begins, the pre-phase must occur first. |
+| Fit Criterion   | Following an initial and necessary pre-phase, the system will start the dungeon-crawling phase. |
 | Priority        | Very High                                                         |
 
 | ID: FR-22       | Type: Functional (Primary Gameplay Mode)                          |
@@ -619,7 +615,7 @@ The budget constraint for the development of the game is $200 for possible purch
 |:----------------|:------------------------------------------------------------------|
 | PUC: 15         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-M9                                                             |
-| Description     | The system shall host a new game when the player selects the "Crreate Match" button from the "Start Game" menu. |
+| Description     | The system shall host a new game when the player selects the "Create Match" button from the "Start Game" menu. |
 | Rationale       | The game needs to transition from its initial start menu to the core gameplay. |
 | Fit Criterion   | When the game is initially launched, a menu is displayed. From the "Start Game" menu, when the "Create Match" button is selected, the game initializes an instance of a new match and hosts it. |
 | Priority        | Very High                                                         |
@@ -732,8 +728,8 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: NFR-5     | Type: Non-Functional (Requisite Assets - Audio) |
 |:--------------|:------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 15, 2018)       |
-| Description   | The game will have at least 4 different soundtracks. |
-| Rationale     | There must be at minimum a soundtrack for the menu, pre-phase, dungeon phase, and boss phase. |
+| Description   | The game will have at least 3 different soundtracks. |
+| Rationale     | There must be at minimum a soundtrack for the menu, pre-phase, and dungeon phase. |
 | Fit Criterion | A menu theme plays on the menu screen.          |
 | Priority      | Low                                             |
 
@@ -788,22 +784,14 @@ The budget constraint for the development of the game is $200 for possible purch
 | ID: NFR-12    | Type: Non-Functional (Usability and Humanity - Personalization)            |
 |:--------------|:---------------------------------------------------------------------------|
 | PUC: 48       | Originator: Thien Trandinh (Oct 12, 2018)                                  |
-| Description   | The player will be able to change video and audio settings.                |
+| Description   | The player will be able to change audio settings.                |
 | Rationale     | Players should be able to customize the game settings to their preference. |
-| Fit Criterion | The menu settings will allow players to change video and audio settings.   |
+| Fit Criterion | The menu settings will allow players to change audio settings.   |
 | Priority      | Medium                                                                     |
-
-| ID: NFR-13    | Type: Non-Functional (Usability and Humanity - Personalization)                             |
-|:--------------|:--------------------------------------------------------------------------------------------|
-| PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                   |
-| Description   | The system will be able to change video and audio settings.                                 |
-| Rationale     | If a player changes the settings, it can be assumed the player would want the same settings the next time they play the game. |
-| Fit Criterion | The game will save a default start-up setting state.                                        |
-| Priority      | High                                                                                        |
 
 ### Learning Requirements
 
-| ID: NFR-14    | Type: Non-Functional (Usability and Humanity - Learning)                                         |
+| ID: NFR-13    | Type: Non-Functional (Usability and Humanity - Learning)                                         |
 |:--------------|:-------------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                        |
 | Description   | The game should be attractive to competitive gamers.                                             |
@@ -813,7 +801,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ### Understandability and Politeness Requirements
 
-| ID: NFR-15    | Type: Non-Functional (Usability and Humanity - Understandability and Politeness)                 |
+| ID: NFR-14    | Type: Non-Functional (Usability and Humanity - Understandability and Politeness)                 |
 |:--------------|:-------------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                        |
 | Description   | The game and all its mechanics will be understandable through natural intuition or in-game tutorials/hints. |
@@ -822,7 +810,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Priority      | High                                                                                             |
 
 ### Accessibility Requirements
-| ID: NFR-16    | Type: Non-Functional (Usability and Humanity - Accessibility)                                   |
+| ID: NFR-15    | Type: Non-Functional (Usability and Humanity - Accessibility)                                   |
 |:--------------|:------------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                       |
 | Description   | The game will be accessible through any PC running supported platforms.                         |
@@ -834,7 +822,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ### Speed and Latency Requirements
 
-| ID: NFR-17    | Type: Non-Functional (Performance - Speed and Latency)                                                 |
+| ID: NFR-16    | Type: Non-Functional (Performance - Speed and Latency)                                                 |
 |:--------------|:-------------------------------------------------------------------------------------------------------|
 | PUC: N/A       | Originator: Thien Trandinh (Oct 12, 2018)                                                              |
 | Description   | The game will update in real-time corresponding to the actions of all players.                         |
@@ -842,7 +830,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | All players will see the same current state of the game, although not necessarily the same view of it. |
 | Priority      | Very High                                                                                              |
 
-| ID: NFR-18    | Type: Non-Functional (Performance - Speed and Latency)                                            |
+| ID: NFR-17    | Type: Non-Functional (Performance - Speed and Latency)                                            |
 |:--------------|:--------------------------------------------------------------------------------------------------|
 | PUC: N/A       | Originator: Thien Trandinh (Oct 12, 2018)                                                         |
 | Description   | Actions performed by players must execute within the game world in real-time instantly.           |
@@ -850,7 +838,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | Actions of characters in-game is based directly on the player's input.                            |
 | Priority      | Very High                                                                                         |
 
-| ID: NFR-19    | Type: Non-Functional (Performance - Speed and Latency)                             |
+| ID: NFR-18    | Type: Non-Functional (Performance - Speed and Latency)                             |
 |:--------------|:-----------------------------------------------------------------------------------|
 | PUC: N/A       | Originator: Thien Trandinh (Oct 12, 2018)                                          |
 | Description   | The current view of each player should be rendered within a quarter of a second.   |
@@ -858,7 +846,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion | When a player's view is changed, the new view is immediately available.            |
 | Priority      | Very High                                                                          |
 
-| ID: NFR-20    | Type: Non-Functional (Performance - Speed and Latency)                                   |
+| ID: NFR-19    | Type: Non-Functional (Performance - Speed and Latency)                                   |
 |:--------------|:-----------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                               |
 | Test Cases    | ST-C4                                            |
@@ -869,7 +857,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 ### Precision or Accuracy Requirements
 
-| ID: NFR-21    | Type: Non-Functional (Performance - Precision or Accuracy)                               |
+| ID: NFR-20    | Type: Non-Functional (Performance - Precision or Accuracy)                               |
 |:--------------|:-----------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                |
 | Description   | Inputs performed by the user that correspond to an in-game action should accurately and consistently be translated to some in-game action. |
@@ -887,17 +875,17 @@ The game does not have any robustness or fault tolerance requirements.
 
 ### Capacity Requirements
 
-| ID: NFR-22    | Type: Non-Functional (Performance - Capacity)                                                       |
+| ID: NFR-21    | Type: Non-Functional (Performance - Capacity)                                                       |
 |:--------------|:----------------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                           |
-| Description   | The system should be able to handle up to 4 players, the current map, and a total number of 40 enemies and items. |
+| Description   | The system should be able to handle up to 2 players, the current map, and a total number of 40 enemies and items. |
 | Rationale     | The system should be expected to handle the greatest possible number of character, NPC, or item spawns.  |
 | Fit Criterion | The game renders 4 characters and 40 different objects in the current map without showing noticeable signs of game latency or performance issues. |
 | Priority      | High                                                                                                |
 
 ### Scalability and Extensibility Requirements
 
-| ID: NFR-23    | Type: Non-Functional (Performance - Scalability and Extensibility)                        |
+| ID: NFR-22    | Type: Non-Functional (Performance - Scalability and Extensibility)                        |
 |:--------------|:------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                 |
 | Description   | The game should logically allow for upgrades and new features in the future.              |
@@ -907,7 +895,7 @@ The game does not have any robustness or fault tolerance requirements.
 
 ### Longevity Requirements
 
-| ID: NFR-24    | Type: Non-Functional (Performance - Longevity)                                    |
+| ID: NFR-23    | Type: Non-Functional (Performance - Longevity)                                    |
 |:--------------|:----------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                         |
 | Description   | A match of the game must have a play-time of at exactly fifteen minutes.          |
@@ -919,15 +907,15 @@ The game does not have any robustness or fault tolerance requirements.
 
 ### Release Requirements
 
-| ID: NFR-25    | Type: Non-Functional (Operational - Release)                                      |
+| ID: NFR-24    | Type: Non-Functional (Operational - Release)                                      |
 |:--------------|:----------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                         |
-| Description   | The game will run on Windows 7 and up, or Linux desktops with a graphic card of GTX 550 (or equivalent) or higher. |
+| Description   | The game will run on Mac OS or Windows 7 and up desktops with a graphic card of GTX 550 (or equivalent) or higher. |
 | Rationale     | This will support the platform of most PC gamers.  |
 | Fit Criterion | A person boots this game on a windows 8 desktop with a GTX 550 graphics card.                                                                                 |
 | Priority      | High                                                                              |
 
-| ID: NFR-26    | Type: Non-Functional (Operational - Release)                                         |
+| ID: NFR-25    | Type: Non-Functional (Operational - Release)                                         |
 |:--------------|:-------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                            |
 | Description   | The user must have a monitor supporting 1280*720 minimum resolution.                 |
@@ -935,7 +923,7 @@ The game does not have any robustness or fault tolerance requirements.
 | Fit Criterion | A person with a 1280*720 resolution will be able to easily launch and play the game. |
 | Priority      | High                                                                                 |
 
-| ID: NFR-27    | Type: Non-Functional (Operational - Release)                                      |
+| ID: NFR-26    | Type: Non-Functional (Operational - Release)                                      |
 |:--------------|:----------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                         |
 | Description   | The user must have some form of audio device for the full experience.             |
@@ -944,7 +932,7 @@ The game does not have any robustness or fault tolerance requirements.
 | Priority      | Medium                                                                            |
 
 ### Expected Physical Environment
-| ID: NFR-28    | Type: Non-Functional (Environmental - Physical Environment)                                   |
+| ID: NFR-27    | Type: Non-Functional (Environmental - Physical Environment)                                   |
 |:--------------|:----------------------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                                     |
 | Description   | The user will be sitting at a computer in an indoor environment.                              |
@@ -968,7 +956,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 
 ## Security Requirements
 
-| ID: NFR-29    | Type: Non-Functional (Security)                                                   |
+| ID: NFR-28    | Type: Non-Functional (Security)                                                   |
 |:--------------|:----------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                         |
 | Description   | The game will not allow players to modify any in-game data, attributes, or properties that are not intended to be tampered with. |
@@ -978,7 +966,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 
 ## Cultural Requirements
 
-| ID: NFR-30    | Type: Non-Functional (Cultural)                                                   |
+| ID: NFR-29    | Type: Non-Functional (Cultural)                                                   |
 |:--------------|:----------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                         |
 | Description   | The product will not purposefully be offensive to any religious or ethnic group.  |
@@ -990,7 +978,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 
 ### Compliance Requirements
 
-| ID: NFR-31    | Type: Non-Functional (Legal - Compliance)                   |
+| ID: NFR-30    | Type: Non-Functional (Legal - Compliance)                   |
 |:--------------|:------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                   |
 | Description   | The game will follow all terms and conditions set by Unity. |
@@ -998,7 +986,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 | Fit Criterion | Unity terms and conditions will be followed.                |
 | Priority      | Very High                                                   |
 
-| ID: NFR-32    | Type: Non-Functional (Legal - Compliance)            |
+| ID: NFR-31    | Type: Non-Functional (Legal - Compliance)            |
 |:--------------|:-----------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)            |
 | Description   | The game will follow all terms and conditions set out by the course and McMaster University's academic integrity regulations. |
@@ -1006,7 +994,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 | Fit Criterion | The rules and regulations will be followed.          |
 | Priority      | Very High                                            |
 
-| ID: NFR-33    | Type: Non-Functional (Legal - Compliance)                                       |
+| ID: NFR-32    | Type: Non-Functional (Legal - Compliance)                                       |
 |:--------------|:--------------------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                                       |
 | Description   | The game will follow all terms and conditions of the Creative Commons License.  |
@@ -1016,7 +1004,7 @@ The game does not have any adaptability requirements. It only needs to run on it
 
 ### Standards Requirements
 
-| ID: NFR-34    | Type: Non-Functional (Legal - Standards)                           |
+| ID: NFR-33    | Type: Non-Functional (Legal - Standards)                           |
 |:--------------|:-------------------------------------------------------------------|
 | PUC: N/A      | Originator: Thien Trandinh (Oct 12, 2018)                          |
 | Description   | The game will follow standards set by Professor Carette.           |
@@ -1030,16 +1018,19 @@ The game does not have any adaptability requirements. It only needs to run on it
 ## Project Schedule
 | Deliverable   | Due Date | Description |
 |:--------------|:---------|:----------------------------------------------------------|
-| High Concept Doc Rev 0 | Sept 25, 2018 | High level description of game, backstory, and mechanics |
-| Sales Pitch Demo       | Oct 2, 2018   | Sales pitch demonstrating gameplay |
-| Requirements Doc Rev 0 | Oct 16, 2018  | Document of Requirements |
-| First Demo             | Oct 23, 2018  | First demo of the game |
-| Implementation Rev 0   | TBD | First implementation of the game |
-| Validation & Verification Rev 0   | TBD | Testing for Rev 0 Implementation |
-| Concept & Requirements Doc Rev 1  | TBD | Updated High Concept and Requirements Doc for Rev 1 |
-| Implementation Rev 1   | TBD | Updated implementation for Rev 1 |
-| V & V Rev 1            | TBD | Testing for Rev 1 Implementation |
-| Final Demo             | TBD April 2019 | Final demonstration of game in front of judges |
+| High Concept Doc (Rev 0) | Sept 25, 2018 | High level description of the game, backstory, and mechanics. |
+| Sales Pitch Demo | Oct 2, 2018   | Sales pitch of our gameplay concept. |
+| Requirements Doc (Rev 0) | Oct 18, 2018  | Document of requirements of the game. |
+| First Demo             | Oct 23, 2018  | First demo of the game. |
+| Art Assets   | Nov 6, 2018 | Presentation of a library of assets to be used in the game. |
+| Validation & Verification (Rev 0)   | Nov 20, 2018 | Testing of the game's implementation. |
+| Implementation (Rev 0)   | Dec 7, 2018 | Presentable code of the game. |
+| Testable Game | Dec 20, 2018 | First playable version of the game. |
+| Plan Document   | Jan 29, 2019 | Specifies our plans to resolving bugs and addressing suggestions from play testers of the game. |
+| Requirements Doc (Rev 1) & Design Document | Feb 12, 2019 | Revised requirements document reflecting any changes in our requirements. The design document reflects the software architecture of our game's implementation. |
+| Implementation (Rev 1)   | TBD | Updated playable version of our game. |
+| V & V (Rev 1)            | TBD | Testing of the game's updated implementation. |
+| Final Demo             | TBD (April 2019) | Final demonstration of the game to present to the judges. |
 
 ## Risks
 Due to the time constraints, the game must be created and assembled in a timely manner at the risk of producing a substandard product which will negatively affect course grades.
@@ -1047,7 +1038,7 @@ Due to the time constraints, the game must be created and assembled in a timely 
 ## Costs
 Though there is no budget requirements put in place by Dr. Carette, the group is in agreement that the cost should not exceed $200 CAD. This project is being developed with Unity Personal Edition, with additional paid and free assets acquired from the Unity Asset Store.
 
-The game is projected to take 7 months time to complete with a hard deadline at the time of the final Demo in April 2019.
+The game is projected to take 7 months time to complete with a hard deadline at the time of the final demo in April 2019.
 
 ## User Documentation and Training
 
