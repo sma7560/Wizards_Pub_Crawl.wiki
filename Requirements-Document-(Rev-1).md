@@ -30,7 +30,7 @@ The goals of the players are to compete against other players and arrive victori
 * **Sasha Soraine**: The teaching assistant of the SFWR ENG 4GP6B course, whom marks and provides feedback for each milestone of the project, set by Dr. Carette.
 
 #### The Customers
-The customers of the game are members of the general public aged 13+ whom are interested in dungeon crawler or real-time strategy games, and are looking for a multiplayer game encompassing these elements to play with their friends. Customers of the game also may be looking for a competitive and/or co-op experience, and have friends whom share these interests.
+The customers of the game are members of the general public aged 13+ whom are interested in dungeon crawler or real-time strategy and action games, and are looking for a multiplayer game encompassing these elements to play with their friends. Customers of the game also may be looking for a competitive experience, and have friends whom share these interests.
 
 #### Other Stakeholders
 * **Natural 1**: This project will serve as game development experience for its developers. It will be the first project developed by the studio, and will act as important foundation for the studio's future outlook. The outcome of this project will also impact the grades of the developers, as well as possible future career opportunities depending upon final judgement from judges whom are members of the game industry.
@@ -72,8 +72,7 @@ The budget constraint for the development of the game is $200 for possible purch
 * **OS**: Operating system. Software that supports basic functionality of a computer, such as scheduling tasks, executing applications, and controlling hardware.
 * **UI**: User interface. The communication layer that allows the player to interact with the game and its mechanics using input devices.
 * **PUC**: Product use case. Lists an action or event between the player and the game, and describes the event by defining its trigger, preconditions, procedure, and outcome.
-* **Attacker**: A player whom is exploring the dungeon and attempting to achieve objectives laid out for them by the game.
-* **Hero**: An attacker character in the game that is controllable and customizable through appearance and skills by players on the attacking, dungeon-crawling side.
+* **Hero**: An player character in the game that is controllable and customizable through appearance and skills by players on the attacking, dungeon-crawling side.
 * **NPC**: Non-playable character. A character present in the game that cannot be controlled by a player, and its actions and interactions with the players are set in the game's mechanics.
 * **AI**: Artificial intelligence. Refers to computer controlled actions of entities in the game, programmed by the developers.
 * **HP**: Health points. The points allocated to heroes that indicate their current health status. The hero is healthy when their HP is above 0, and will be deceased when their health reaches 0.
@@ -127,268 +126,179 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | PUC | PUC Name | Actor(s) | Input/Output |
 |:---:|----------|------------------|--------------|
-|  1  | Moving the Camera | Attacking Player| 2D position vector (In/Out)            |
-|  2  | Moving the in game character | Attacking Player | Key Input (In), 2D Position Vector (Out)|
-|  3  | Basic Attacks | Attacking Player, Defending Player (Boss) | Key Input (In)   |
-|  4  | Using skills | Attacking Player, Defending Player (Boss) | Key Input (In)    |
-|  5  | Trigger Environmental Hazard| Attacking Player | Trigger Boolean Value (In)  |
-|  6  | Interact with Environment | Attacking Player | Trigger Boolean Value (In)  |
-|  7  | Pick up items | Attacking Player | Key Input (In), Data Value Change (Out)   |
-|  8  | Use Items | Attacking Player | Key Input (In), Data Value Change (Out)   |
-|  9  | Discard Items | Attacking Player | Key Input (In), Data Value Change (Out)   |
-|  10  | View Items | Attacking Player | Key Input (In), Window Display(Out)   |
-|  11 | View equipped skills   | Attacking Player | Key Input (In), Skill Window (Out) |
-|  12 | Unlock New Skills | Attacking Player | Key Input (in), Add to Skill Bank (Out) |
-|  13 | View Unlocked skills   | Attacking Player | Key Input (In), Skil Window (Out) |
-|  14 | Switch Out Equipped Skills   | Attacking Player | Mouse Input (In), Game Data Change(Out)  |
-|  15 | Select Character | Attacking Player | Mouse Input (In), Data Value Change (Out)        |
-|  16 | Character Dies | Attacking Player | Hero Life Value (In), Hero Life Boolean Value (Out) |
-|  17 | Character Respawn | Attacking Player |  Hero Life Boolean Value (In), Hero Life Value (Out) |
-|  18 | View Character Statistics | Attacking Player | Key Input (In), Statistics Window (Out) |
-|  19 | View defending monster health | Attacking Player | System Display (Out) |
-|  20 | View current objectives | Attacking Player | Key Input (In), Quest Window (Out)   |
-|  21 | Kill Monsters| Attacking Player | System Notification (Out) |
-|  22 | View Health | All Players |System Display (Out)|
-|  23 | Switch Game Phases   | All Players | Level Status Boolean (In), Load new level (Out) |
-|  24 | Search for a Match | All Players |  Mouse Input (In), Keyboard Input (In) |
-|  25 | Start new Match | All Players | Mouse Input (In), Load Level (Out) |
-|  26 | Join a Match | All Players | Mouse Input (In), Load Level (Out)    |
-|  27 | Transition Between Levels         | All Players | level Status Boolean (In), Load next scene (out) |
-|  28 | Finish a Match         | All Players | level Status Boolean (In), Load next scene (out) |
-|  29 | Exiting a Match        | All Player | Mouse Input (In), Key Input (In), Load Menus (Out) |
-|  30 | Exit Game         | All Players | Key Input (In), Mouse Input (In) |
-|  31 | Change Game Settings         | All Players | Key Input (In)|
-|  32 | View Help        | All Players | Key Input (In) |
-|  33 | View Current Game State        | All Players |  |
+|  1  | Moving the in game character | Player Hero | Key Input (In), 2D Position Vector (Out)|
+|  2  | Basic Attacks | Player Hero | Key Input (In)   |
+|  3  | Using skills | Player Hero | Key Input (In)    |
+|  4  | Pick up artifacts | Player Hero | Key Input (In), Data Value Change (Out)   |
+|  5 | Select equipped skills   | Player Hero | Mouse Input (In), Game Data Change(Out)  |
+|  6 | Allocate attribute points   | Player Hero | Mouse Input (In), Game Data Change(Out)  |
+|  7 | Select Character | Player Hero | Mouse Input (In), Data Value Change (Out)        |
+|  8 | Character Dies | Player Hero | Hero Life Value (In), Hero Life Boolean Value (Out) |
+|  9 | Character Respawn | Player Hero |  Hero Life Boolean Value (In), Hero Life Value (Out) |
+|  10 | View Character Statistics | Player Hero | Key Input (In), Statistics Window (Out) |
+|  11 | View defending monster health | Player Hero | System Display (Out) |
+|  12 | View current objectives | Player Hero | Key Input (In), Quest Window (Out)   |
+|  13 | Kill Monsters| Player Hero | System Notification (Out) |
+|  14 | View Health | Player Hero |System Display (Out)|
+|  15 | Create a new Match | Player Hero | Mouse Input (In), Load Level (Out) |
+|  16 | Join a Match | Player Hero | Mouse Input (In), Load Level (Out)    |
+|  17 | Finish a Match         | Player Hero | level Status Boolean (In), Load next scene (out) |
+|  18 | Exiting a Match        | Player Hero | Mouse Input (In), Key Input (In), Load Menus (Out) |
+|  19 | Exit Game         | Player Hero | Key Input (In), Mouse Input (In) |
+|  20 | Change Game Settings         | Player Hero | Key Input (In)|
+|  21 | View Help        | Player Hero | Key Input (In) |
+|  22 | View Current Game State        | Player Hero |  |
 
 ### Individual Product Use Cases
-
-|   PUC No. 1   | Event: Moving the Camera            |
-|---------------|:-------------------|
-| Trigger       | The Player's character moves. |
-| Preconditions | The player is control of a character. |
-| Procedure     | 1. Get new position of the character.  2. Align Camera position with player's position. |
-| Outcome       | The Camera becomes aligned with the character. |
 
 |   PUC No. 2   | Event:  Moving the in game character           |
 |---------------|:-------------------|
 | Trigger       | The corresponding key inputs to character movement is pressed. |
-| Preconditions | The player has control over the character to be moved.         |
+| Preconditions | The player is in-game inside dungeon.        |
 | Procedure     | 1. Obtain the input key id. 2. Move character by a predetermined amount. |
 | Outcome       | The character controlled by the player is moved a certain increment in the desired direction. |
 
-|   PUC No. 3   | Event: Basic Attacks           |
+|   PUC No. 2   | Event: Basic Attacks           |
 |---------------|:-------------------|
 | Trigger       | Key input by attacking player. |
-| Preconditions | The player is in control of a single character. |
+| Preconditions | The player is in-game inside dungeon. |
 | Procedure     | 1. Get direction that the character is facing. 2. Play the proper animation corresponding to the attack. 3. Damage to nearby minions is calculated accordingly.|
 | Outcome       | The basic attack of the controlled character is performed. |
 
-|   PUC No. 4   | Event: Using skills |
+|   PUC No. 3   | Event: Using skills |
 |---------------|:-------------------|
 | Trigger       | Key input by a player. |
 | Preconditions | A skill is equipped to a character a player controls.   |
 | Procedure     | 1. Determine which skill is activated. 2. Perform the ability with the specified parameters of the skill. 3. Display the corresponding graphic components.|
 | Outcome       | The skill is performed.|
 
-|   PUC No. 5   | Event: Trigger Environmental Hazard |
+|   PUC No. 4   | Event: Pick up artifacts |
 |---------------|:-------------------|
-| Trigger       | The attacking player steps on a specified terrain type.|
-| Preconditions | The terrain stepped on is special/enhanced by the defending player. |
-| Procedure     | 1. Determine the terrain type. 2. Activate the function of the terrain. |
-| Outcome       | The function of the given terrain type is activated. |
+| Trigger       | Key input by a player. |
+| Preconditions | In a dungeon floor.   |
+| Procedure     | 1. Character is adjacent to artifact with controlled character 2. Remove Artifact from the scene. 3. Add corresponding object to inventory. |
+| Outcome       | The artifact is added to player's inventory.|
 
-|   PUC No. 6   | Event: Interact with Environment |
+|   PUC No. 5   | Event:  Select equipped skills |
 |---------------|:-------------------|
-| Trigger       | Attacking player performs key input near functional environment. |
-| Preconditions | In dungeon phase. |
-| Procedure     | 1. Determine proximity to environment piece. 2. Activate the function of the terrain. |
-| Outcome       | The function of the environment piece is activated.  |
-
-|   PUC No. 7   | Event: Pick up item |
-|---------------|:-------------------|
-| Trigger       | Key input by attacking player. |
-| Preconditions | The attacking player's character is within proximity of an item. |
-| Procedure     | 1. Determine what object is closest to the player character. 2. Remove the item from the scene. 3. Add the corresponding item attributes to the player's inventory. |
-| Outcome       | An item is added to the player's inventory. |
-
-|   PUC No. 8   | Event:  Use Item |
-|---------------|:-------------------|
-| Trigger       | Key input by player with equipment in inventory. |
-| Preconditions | Item is held by player.                  |
-| Procedure     | 1. Determine Item activated. 2. Activate effect with specified parameters. |
-| Outcome       | The item effect comes in play. |
-
-|   PUC No. 9   | Event: Discard Items |
-|---------------|:-------------------|
-| Trigger       | Key Input by player with item context.               |
-| Preconditions | In inventory Screen/Menu                   |
-| Procedure     | 1. Determine Item chosen. 2. Delete item from data. |
-| Outcome       | Item is removed from player use and play. |
-
-|   PUC No. 10   | Event: View items |
-|---------------|:-------------------|
-| Trigger       | Key Input by player.            |
-| Preconditions | In dungeon phase.    |
-| Procedure     | 1. Open screen to display items.|
-| Outcome       | Player can view held items.. |
-
-|   PUC No. 11   | Event: View equipped skills           |
-|---------------|:-------------------|
-| Trigger       | In Game  |
-| Preconditions | Skills are equipped.  |
-| Procedure     | 1.Display skills equipped. |
-| Outcome       | The player can now see their current equipped skills.       |
-
-|   PUC No. 12   | Event: Unlock New Skills           |
-|---------------|:-------------------|
-| Trigger       | Launching Dungeon Crawl Phase of game.  |
-| Preconditions | Skills are equipped to current controlled character.  |
-| Procedure     | 1. Determine which slots attach to what skills. 2. Render on screen for player viewing .  |
-| Outcome       | The attacking player is now able to see what abilities are available at any given moment.       |
-
-|   PUC No. 13   | Event: View unlocked Skills           |
-|---------------|:-------------------|
-| Trigger       | Key input by player. |
-| Preconditions | In a match. |
-| Procedure     | 1. Open display listing all unlocked skills..  |
-| Outcome       | The attacking player is now able to see what abilities are unlocked at any given moment.       |
-
-|   PUC No. 14   | Event:  Switch out equipped skills            |
-|---------------|:-------------------|
-| Trigger       | Two mouse clicks with delay in-between.                  |
-| Preconditions | In the intermediate phase between dungeon levels.                  |
-| Procedure     | 1. Determine which skills are selected. 2. Remove skill that is equipped to character. 3. Attach new selected skill to character.                  |
+| Trigger       | Mouse click on skill. |
+| Preconditions | In pre-phase before game starts.  |
+| Procedure     | 1. Select skill 2. Skill is added to one of the 3 hero's skill slot. |
 | Outcome       | A new skill is gained by the player.  |
 
-|   PUC No. 15   | Event: Select Character          |
+|   PUC No. 6   | Event:  Allocate attribute points |
+|---------------|:-------------------|
+| Trigger       | Mouse click on plus and minus button. |
+| Preconditions | In pre-phase before game starts.  |
+| Procedure     | 1. Select plus or minus on a stat. 2. Stat change is then reflected on character's stats. |
+| Outcome       | An attribute point is changed by the player.  |
+
+|   PUC No. 7   | Event: Select Character          |
 |---------------|:-------------------|
 | Trigger       | Mouse input                  |
 | Preconditions | In the pre phase of the game, at game match start.  |
-| Procedure     | 1. Determine which hero is selected by the player. 2. Assign character to player for control.                  |
+| Procedure     | 1. Determine which hero is selected by the player. 2. Assign character to player for control. |
 | Outcome       | The attacking player now has an character to control in the match.                  |
 
-
-|   PUC No. 16   | Event: Character Dies           |
+|   PUC No. 8   | Event: Character Dies           |
 |---------------|:-------------------|
 | Trigger       | Revive timer runs to zero or character health reaches zero.                  |
-| Preconditions | No extra lives left for attackers.                 |
-| Procedure     | 1. Remove the character/hero from play.                 |
-| Outcome       | The attacking players move towards a lose state.                  |
+| Preconditions | The player is in-game inside dungeon.               |
+| Procedure     | 1. Character dies and becomes uncontrollable. Character respawn is then initiated.                 |
+| Outcome       | The player will proceed too respawn, and drop artifacts (if any).                  |
 
-|   PUC No. 17   | Event: Character Respawn           |
+|   PUC No. 9  | Event: Character Respawn           |
 |---------------|:-------------------|
 | Trigger       | Revive timer runs out.                  |
-| Preconditions | There are lives left for the attackers.                 |
-| Procedure     | 1. Remove old character avatar from scene. 2. Re-add the character in different location in the game world. 3. Deduct 1 life from the lives pool of the attacking team. 4. All player to resume control of character.               |
+| Preconditions | Player has died.                 |
+| Procedure     | 1. Remove old character avatar from scene. 2. Re-add the character in different location in the game world. 3. Player to resume control of character.               |
 | Outcome       | Allows a killed character's player to continue playing.                  |
 
-|   PUC No. 18   | Event: View Character Statistics           |
+|   PUC No. 10   | Event: View character screen |
 |---------------|:-------------------|
-| Trigger       | Key input by attacking player.        |
-| Preconditions | Player is in a match.                 |
-| Procedure     | 1. Determine which character corresponds to the player. 2. Display the status window for the player.  |
-| Outcome       | The player gets to view their hero's stats and attributes.                  |
+| Trigger       | In Game  |
+| Preconditions | The player is in-game inside dungeon.  |
+| Procedure     | 1. Determine which character corresponds to the player. 2. Display the status window for the player. |
+| Outcome       | The player can now see their current stats, equipped skills and artifacts in inventory. |
 
-|   PUC No. 19   | Event: View defending monster health |
+|   PUC No. 11   | Event: View defending monster health |
 |---------------|:-------------------|
 | Trigger       | Monster receives damage. |
-| Preconditions | Player is on the attacker's side.                  |
+| Preconditions | The player is in-game inside dungeon.             |
 | Procedure     | 1. Perform damage calculations. 2. Display health to attacking players.                  |
 | Outcome       | The attacking players can better target and plan around defending player's minions.                  |
 
-|   PUC No. 20   | Event: View current objectives            |
+|   PUC No. 12   | Event: View current objectives            |
 |---------------|:-------------------|
 | Trigger       | Button press from players.                 |
-| Preconditions | The player is on the attacking side.                  |
+| Preconditions | The player is in-game inside dungeon.              |
 | Procedure     | 1. Display current quest objectives for the dungeon.                  |
 | Outcome       | The player can now see available objectives in the game world.     |
 
-|   PUC No. 21   | Event: Kill Monsters           |
+|   PUC No. 13   | Event: Kill Monsters           |
 |---------------|:-------------------|
 | Trigger       | Monster health dropping to 0.          |
-| Preconditions | The player is on the attacking side.                |
+| Preconditions | The player is in-game inside dungeon.            |
 | Procedure     | 1. Delete model from rendering.                  |
 | Outcome       | The monster is destroyed and out of play.   |          
 
-|   PUC No. 22 | Event: View health |
+|   PUC No. 14 | Event: View health |
 |---------------|:-------------------|
 | Trigger       | Getting in game.  |
-| Preconditions | In a dungeon floor and not an intermediate floor.  |
+| Preconditions | The player is in-game inside dungeon.  |
 | Procedure     | 1. Display health counter to player or respective characters.               |
 | Outcome       | The players now knows how much health they possess.  |
 
-|   PUC No. 23   | Event: Switch Game Phases           |
+|   PUC No. 15   | Event: Create a new match           |
 |---------------|:-------------------|
-| Trigger       | Game Phase Completion, Game State Change.                  |
-| Preconditions | Current Stage/Phase Complete.                  |
-| Procedure     | 1. Determine what the next phase to load. 2. Load next scene.                  |
-| Outcome       | Progression of the match.                  |
-
-|   PUC No. 24   | Event: Search for a Match           |
-|---------------|:-------------------|
-| Trigger       | Key inputs by the player in the main menu.                  |
-| Preconditions | In the Main menu of the game.                  |
-| Procedure     | 1. Set up query for all available servers. 2. List connections for the player to join. |
-| Outcome       | Player is able to see all active games.                 |
-
-|   PUC No. 25   | Event: Start new Match           |
-|---------------|:-------------------|
-| Trigger       | Selecting the correct menu items to initiate a match.                  |
+| Trigger       | Selecting the correct menu items to create and host a match.                  |
 | Preconditions | In the main menus of the game.                  |
 | Procedure     | 1. Launch loading screen for player. 2. Load match pre-phase scene. 3. Wait for additional players to join.               |
 | Outcome       | A match is started.                   |
 
-|   PUC No. 26   | Event: Join a Match           |
+|   PUC No. 16   | Event: Join a Match           |
 |---------------|:-------------------|
-| Trigger       | Mouse input when selecting menu items from the main menu screen.                  |
-| Preconditions | Not in a game.                  |
+| Trigger       | Selecting the correct menu items to join a game.                 |
+| Preconditions | In the main menus of the game.             |
 | Procedure     | 1. Launch a loading screen for the player. 2. Access server. 3. Load pre-phase scene with other players.                  |
 | Outcome       | Player filled out vacant slot in game.                  |
 
-|   PUC No. 27   | Event: Transition Between Levels           |
-|---------------|:-------------------|
-| Trigger       | Level completion state reached.                  |
-| Preconditions | In game, not at boss phase.                  |
-| Procedure     | 1. Save current player progress. 2. Load new scene with saved stats.                  |
-| Outcome       | Bringing players over to new levels/dungeons.                  |
-
-|   PUC No. 28   | Event: Finish a Match           |
+|   PUC No. 17   | Event: Finish a Match           |
 |---------------|:-------------------|
 | Trigger       | End Game booleans set.                  |
 | Preconditions | In a match. End game conditions met between all participating players.                  |
 | Procedure     | 1. Display game status and winners. 2. Exit match. 3. Return to main menu.                  |
 | Outcome       | Game is complete.                  |
 
-|   PUC No. 29   | Event: Exiting a Match            |
+|   PUC No. 18   | Event: Exiting a Match            |
 |---------------|:-------------------|
 | Trigger       | Mouse click while in menus.                  |
 | Preconditions | In game accessing the in game menu.                  |
 | Procedure     | 1. Disconnect player from server. 2. Return quitting player to main menu screen.                  |
 | Outcome       | Player exits game and is back on the main menu.                  |
 
-|   PUC No. 30   | Event: Exit Game            |
+|   PUC No. 19   | Event: Exit Game            |
 |---------------|:-------------------|
 | Trigger       | Menu navigation and selection.                  |
 | Preconditions | In the main menu screen.                  |
 | Procedure     | 1. Close game program.                  |
 | Outcome       | Player is not in the game system anymore.                  |
 
-|   PUC No. 31   | Event: Change Game Setting           |
+|   PUC No. 20   | Event: Change Game Setting           |
 |---------------|:-------------------|
 | Trigger       | Key input.                  |
 | Preconditions | In the main menu screen.                  |
 | Procedure     | 1. Display Game options.                  |
 | Outcome       | Player is able to change game options.             |
 
-|   PUC No. 32   | Event: View Help           |
+|   PUC No. 21   | Event: View Help           |
 |---------------|:-------------------|
 | Trigger       | Menu navigation and selection.                  |
 | Preconditions | In the main menu screen.                  |
 | Procedure     | 1. Display controls and additional information.                  |
 | Outcome       | Player becomes educated on the game.                  |
 
-|   PUC No. 33   | Event: View Current Game State           |
+|   PUC No. 22   | Event: View Current Game State           |
 |---------------|:-------------------|
 | Trigger       | Menu navigation and selection.                  |
 | Preconditions | In the game/match phase.                |
@@ -406,7 +316,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-1        | Type: Functional (Pre-match Setup)                     |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 14         | Originator: Thien Trandinh (Oct 15, 2018)                         |
+| PUC: 5,6      | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Test Cases      | ST-AP1                                                            |
 | Description     | The players must be able to customize their hero by selecting 4 skills from a list. |
 | Rationale       | The player should be allowed to customize their hero to fit their play style. |
@@ -415,11 +325,11 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-2        | Type: Functional (Pre-match Setup)                     |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 15         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 7         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Cases      | ST-AP2                                                            |
 | Description     | The players must be able to choose the appearance of the heroes. |
-| Rationale       | The player should be allowed to customize their hero's appearance to suit their taste. |
-| Fit Criterion   | Upon the start of a new game, the system will present a random appearance for each hero. The player will be able to cycle through all preset appearances to select their desired look before the start of the game. |
+| Rationale       | The player should be allowed to select a character that suits their preferences. |
+| Fit Criterion   | Upon the start of a new game, the system will present 3 different characters to choose from. The player will be able to cycle through all characters to select their desired look before the start of the game. |
 | Priority        | Low                                                              |
 
 #### In-Game Mechanics
@@ -428,14 +338,14 @@ The budget constraint for the development of the game is $200 for possible purch
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Cases      | UT-MM3, UT-MM4                                                    |
-| Description     | The number of heroes in the game must between 2 to 4.                       |
-| Rationale       | In order to allow the players to experience all elements the game has to offer, there must be more than one player in the game at all times. Additionally, a maximum of 4 must be set to prevent overwhelming the players. |
-| Fit Criterion   | There will always be 2 to 4 heroes active and present in the game at all times. |
+| Description     | The number of heroes in the game must be 2.                       |
+| Rationale       | In order to allow the players to experience all elements the game has to offer, there must be more than one player in the game at all times. |
+| Fit Criterion   | There will always be 2 heroes active and present in the game at all times. |
 | Priority        | High                                                              |
 
 | ID: FR-4        | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 2          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 1          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | UT-CM1, UT-CM2, UT-CM3, UT-CM4, UT-CM5, UT-CM6, ST-AI1, ST-AI2, ST-AI3, ST-AI4 |
 | Description     | The playable characters shall perform 2D movement including: up, down, left, right. |
 | Rationale       | Character movement is an essential part of gameplay, and is necessary to give the players a sense of control and their presence in the game world. |
@@ -444,20 +354,20 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-5        | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 6          | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 4          | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-AI14                                                           |
-| Description     | The heroes shall be able to interact with other objects during the game. |
-| Rationale       | Object interaction is an essential part of the gameplay. Players must be able to interact with objects in order to complete their objective and perform actions. |
-| Fit Criterion   | Users can interact with usable objects with their controlled heroes anytime during the game play when available and when they meet the required conditions to perform the interaction. |
+| Description     | The heroes shall be able to pick up artifacts in the game. |
+| Rationale       | Artifact interaction is an essential part of the gameplay. Players must be able to pick up artifacts in order to gain points and win. |
+| Fit Criterion   | Users can pick up artifacts with their controlled heroes anytime during the game play when they are beside an artifact that is not owned by anyone. |
 | Priority        | Very High                                                               |
 
 | ID: FR-6        | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Cases      | UT-C1, ST-C6                                                      |
-| Description     | The heroes must gain score upon overcoming an obstacle. |
+| Description     | The heroes must gain score upon killing enemies. |
 | Rationale       | The score system is essential to the win condition. Therefore, a means of gaining score is necessary. |
-| Fit Criterion   | Heroes whom overcome obstacles such as disarming a trap or defeating minions will be rewarded with a set amount of score depending on the difficulty and strength of the obstacle. The system will keep track of the score of each hero. |
+| Fit Criterion   | Heroes whom kill monsters will increase their score. The system will keep track of the score of each hero. |
 | Priority        | High                                                              |
 
 | ID: FR-7        | Type: Functional (In-Game Mechanics)                   |
@@ -469,70 +379,62 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | Heroes who collect an artifact will be rewarded with a set amount of score depending on price of that artifact. The system will keep track of the score of each hero. |
 | Priority        | High                                                              |
 
+
 | ID: FR-8        | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 44         | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Test Cases      | ST-AI15                                                           |
-| Description     | The attacking players shall be able to open doors to access different areas. |
-| Rationale       | Accessing different areas is essential to the game's progression. Therefore, performing the necessary mechanic to access the next stage is necessary. |
-| Fit Criterion   | The state of the doors and the currently accessible rooms or floor will change depending on the player's actions. |
-| Priority        | Very High                                                         |
+| PUC: 10         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| Test Cases      | ST-AI16                                                           |
+| Description     | The system must be able to display the currently controlled hero's status window where players can see their items and statistics. |
+| Rationale       | The status window is an essential component of allowing players to review their statistics and artifacts currently held. |
+| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the status window will open. The system will keep track of artifacts the player is currently holding, as well as current hero statistics. |
+| Priority        | High                                                              |
 
 | ID: FR-9        | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 19         | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Test Cases      | ST-AI16                                                           |
-| Description     | The system must be able to display the currently controlled hero's status window where players can see their items and statistics. |
-| Rationale       | The status window is an essential component of allowing players to review their statistics and items currently held. Players will have the ability to interact with their items during gameplay through this window. |
-| Fit Criterion   | When the user selects the respective menu option or hotkey setting, the status window will open. The system will keep track of items that the hero has gained or lost during gameplay, as well as current hero statistics. |
-| Priority        | High                                                              |
-
-| ID: FR-10        | Type: Functional (In-Game Mechanics)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 21         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 12         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Case       | UT-HC2, ST-AS2, ST-AS6, ST-AS7                                    |
 | Description     | The system must be able to display the objectives list for the attackers. |
 | Rationale       | The objective list is necessary to help reinforce the player's goal. |
 | Fit Criterion   | The objectives list will always be on-screen during gameplay when in effect.  |
 | Priority        | High                                                              |
 
-| ID: FR-11       | Type: Functional (In-Game Mechanics)                   |
+| ID: FR-10       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 11         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 10         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Case       | UT-HC2, ST-AS2, ST-AS6, ST-AS8                                            |
 | Description     | The system must always display the equipped skills of the hero.   |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players need to know the equipped skills they have to be aware of their possible next actions and to aid in their decision making. |
 | Fit Criterion   | All equipped skills of the currently controlled hero will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
-| ID: FR-12       | Type: Functional (In-Game Mechanics)                   |
+| ID: FR-11       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 11         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: n/a         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Case       | UT-HC2, ST-AS2, ST-AS6, ST-AS9                                            |
 | Description     | The system must be able to display the cool-down time of the hero's equipped skills. |
 | Rationale       | Skills are a necessary component of the combat mechanic. Players must be aware of the status of their equipped skills in order to know which actions are available to them at the moment. |
 | Fit Criterion   | All equipped skills of the currently controlled hero with their cool-down status will always be displayed on-screen to the attacker player during parts of gameplay which have combat components. |
 | Priority        | High                                                              |
 
-| ID: FR-13       | Type: Functional (In-Game Mechanics)                   |
+| ID: FR-12       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 3          | Originator: Thien Trandinh (Oct 15, 2018)                         |
+| PUC: 2          | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Test Cases      | ST-AI5                                                            |
 | Description     | The hero must be able to perform a basic attack.                  |
 | Rationale       | The player must have a basic way of damaging enemies to kill them or break obstacles in order to achieve their objectives. |
 | Fit Criterion   | Upon the player pressing a hotkey set to attack, the currently controlled hero will perform their basic attack.  |
 | Priority        | High                                                              |
 
-| ID: FR-14       | Type: Functional (In-Game Mechanics)                   |
+| ID: FR-13       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 4          | Originator: Thien Trandinh (Oct 15, 2018)                         |
+| PUC: 3          | Originator: Thien Trandinh (Oct 15, 2018)                         |
 | Test Case       | UT-AM4, ST-AI6, ST-AI17, ST-AI18, ST-AI9	                      |
 | Description     | The hero must be able to perform their equipped skill moves.      |
 | Rationale       | The players must be able to use the skills they selected for their hero. These skills are necessary to give the players a sense of character customization and individuality to each hero, as well as to use the skill's utility and power to help them achieve their objective. |
 | Fit Criterion   | Upon the player pressing a hotkey set to a skill, the currently controlled hero will perform the respective skill. |
 | Priority        | High                                                              |
 
-| ID: FR-15       | Type: Functional (In-Game Mechanics)                   |
+| ID: FR-14       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Susan Yuen (Dec 6, 2018)                             |
 | Test Case       | N/A	                                              |
@@ -541,7 +443,7 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When the system spawns the hero, they will spawn at their pre-determined location on the map. |
 | Priority        | High                                                              |
 
-| ID: FR-16       | Type: Functional (In-Game Mechanics)                   |
+| ID: FR-15       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Zihao Chen (Oct 18, 2018)                             |
 | Test Case       | ST-AS3, UT-CS1	                                              |
@@ -550,25 +452,16 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When the system spawns the heroes, it will spawn them with full 100 HP. |
 | Priority        | High                                                              |
 
-| ID: FR-17       | Type: Functional (In-Game Mechanics)                   |
+| ID: FR-16       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 8          | Originator: Zihao Chen (Oct 18, 2018)                             |
-| Test Case       | ST-AI10, ST-AI11, ST-AI12                                         |
-| Description     | Health of heroes can be recovered through the use of health recovery items. |
-| Rationale       | This function is a core mechanic of the combat system and serves as an additional tool the attacker gameplay. |
-| Fit Criterion   | Upon use of an item that regenerates health, the hero will gain the amount of health associated with the item, with a cap of 100 HP for the hero. |
-| Priority        | High                                                              |
-
-| ID: FR-18       | Type: Functional (In-Game Mechanics)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 16         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 8         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Case       | UT-HC1, ST-AS4, ST-AS5, ST-AS10, ST-C5                            |
 | Description     | A hero whose health has reached 0 must die.                       |
 | Rationale       | In order to incite a sense of penalty to the attacker players, heroes whom have run out of health should die. |
 | Fit Criterion   | When the health of a hero has reached 0 or below, the hero will assume a state of death. |
 | Priority        | Very High                                                         |
 
-| ID: FR-19       | Type: Functional (In-Game Mechanics)                   |
+| ID: FR-17       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Case       | UT-HC1, ST-AI13, ST-AI19                                          |
@@ -577,25 +470,25 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | When a hero has died, they will remain inactive and uncontrollable in the game for a set period of time. |
 | Priority        | High                                                              |
 
-| ID: FR-20       | Type: Functional (In-Game Mechanics)                   |
+| ID: FR-18       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 18         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 9         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Case       | ST-AS11, UT-C2	                                              |
 | Description     | A hero who has died must respawn again if the win condition has not yet been met. |
 | Rationale       | In order to progress the game and reset the attacker side's available actions, deceased heroes must return to the game as a healthy and controllable unit. |
 | Fit Criterion   | If the win condition has not been met as a result of a hero's death and their inactive period of time has passed, the hero will respawn on the current level of the game at a predetermined safe respawn location. |
 | Priority        | Very High                                                         |
 
-| ID: FR-21       | Type: Functional (In-Game Mechanics)                   |
+| ID: FR-19       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 18         | Originator: Susan Yuen (Dec 6, 2018)                             |
+| PUC: 9         | Originator: Susan Yuen (Dec 6, 2018)                             |
 | Test Case       | N/A	                                              |
 | Description     | A hero who has respawned must always respawn at the same pre-determined location. |
 | Rationale       | In order to keep fairness, respawned heroes must always respawn at the same location. |
 | Fit Criterion   | Upon a hero death and respawn, the hero will spawn at the same location every time. |
 | Priority        | Very High                                                         |
 
-| ID: FR-22       | Type: Functional (In-Game Mechanics)                   |
+| ID: FR-20       | Type: Functional (In-Game Mechanics)                   |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A        | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Case       | UT-HC2, ST-AS1                                                    |
@@ -604,107 +497,89 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The field of the view for the player will be a set radius centered around the controlled character. |
 | Priority        | Medium                                                            |
 
-| ID: FR-23       | Type: Functional (In-Game Mechanics)                   |
-|:----------------|:------------------------------------------------------------------|
-| PUC: N/A        | Originator: Zihao Chen (Oct 18, 2018)                             |
-| Test Case       | UT-CS3, UT-CS4, UT-CC1, ST-C1, ST-C8                              |
-| Description     | The heroes will lose HP when injured by an obstacle.              |
-| Rationale       | This function is the enforcement of game rules and a core mechanic of the game. |
-| Fit Criterion   | When a malicious obstacle affects a hero, the hero will lose a predetermined amount of HP associated with the damage that the obstacles does. |
-| Priority        | High                                                              |
-
 #### Primary Gameplay Mode
 
-| ID: FR-24        | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-21        | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 40         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 15,16         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Description     | The pre-match setup phase must occur before the dungeon-crawling phase. |
 | Rationale       | In order to allow players to set up their characters before gameplay begins, the pre-match setup phase must occur first. |
 | Fit Criterion   | Following an initial and necessary pre-match setup phase, the system will start the dungeon-crawling phase. |
 | Priority        | Very High                                                         |
 
-| ID: FR-25       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-22       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 29         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 13         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | UT-DC1, ST-DI2                                                            |
 | Description     | The system shall be able to spawn minions.                        |
 | Rationale       | Minions are a necessary component of the combat mechanics of the game as well as a content piece which adds to the games longevity and possible activities. |
 | Fit Criterion   | The system will spawn minions in predesignated locations according to previously scripted quantity and attributes. |
 | Priority        | High                                                              |
 
-| ID: FR-26       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-23       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 29         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: n/a         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-C9                                                             |
 | Description     | The minions spawned by the system must be able to automatically follow and attack opposing players. |
 | Rationale       | Minions are a necessary component of the game. Their actions are a constituent factor in their existence and impact on gameplay. |
 | Fit Criterion   | The system shall know the heroes' real-time location and the AI will control minions to automatically follow and attack them. |
 | Priority        | High                                                              |
 
-| ID: FR-27       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-24       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 29         | Originator: Susan Yuen (Dec 6, 2018)                             |
+| PUC: 4         | Originator: Susan Yuen (Dec 6, 2018)                             |
 | Test Cases      | N/A                                                            |
 | Description     | The system shall be able to spawn artifacts.                        |
 | Rationale       | Artifacts are a necessary component of the currency and win condition mechanics of the game. They are also a major objective of the players. |
 | Fit Criterion   | The system will spawn artifacts in random locations according to previously scripted characteristics. |
 | Priority        | High                                                              |
 
-| ID: FR-28       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-25       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 29         | Originator: Susan Yuen (Dec 6, 2018)                             |
+| PUC: 4         | Originator: Susan Yuen (Dec 6, 2018)                             |
 | Test Cases      | N/A                                                            |
-| Description     | Each artifact shall have a pre-determined price attached to it. |
-| Rationale       | Artifacts are a necessary component of the currency and win condition mechanics of the game. They are also a major objective of the players. In order to incite priority of objectives, a price must be attached to the artifacts to entice players to go after it, or to re-prioritize their current goals. |
-| Fit Criterion   | The system will have a set price for each spawned artifact in the game. |
+| Description     | Each artifact shall have a pre-determined amount of points (that contributes to score) attached to it.|
+| Rationale       | Artifacts are a necessary component of the currency and win condition mechanics of the game. They are also a major objective of the players. In order to incite priority of objectives, a score value must be attached to the artifacts to entice players to go after it, or to re-prioritize their current goals. |
+| Fit Criterion   | The system will have a set point value for each spawned artifact in the game. |
 | Priority        | High                                                              |
 
-| ID: FR-29       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-26       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 3, 4, 22   | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 2, 3   | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | UT-CS3, UT-CS4                                                    |
 | Description     | The system shall correctly calculate damage of characters during a fight. |
 | Rationale       | Damage is an essential component of combat mechanics, and will need to be properly calculated fairly as the game progresses in order to give the player a sense of accomplishment and fairness. |
 | Fit Criterion   | The system will analyze character attributes and a combination of other factors to calculate the resulting damage using predetermined rules set in the game. |
 | Priority        | High                                                              |
 
-| ID: FR-30       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-27       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 3, 4, 5, 20   | Originator: Susan Yuen (Oct 15, 2018)                          |
+| PUC: 2, 3   | Originator: Susan Yuen (Oct 15, 2018)                          |
 | Test Cases      | UT-CS3, UT-CS4, UT-CC1, ST-C3, ST-C7, ST-C8                       |
 | Description     | The system shall correctly apply damage to affected characters upon an attack. |
 | Rationale       | Damage is an essential component of combat mechanics, and will need to be properly applied to affected characters in order to assume fairness. |
 | Fit Criterion   | The system will analyze attacks performed in the game and apply the correct damage done by depleting the health of affected characters in accordance. |
 | Priority        | Very High                                                         |
 
-| ID: FR-31       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-28       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 8          | Originator: Zihao Chen (Oct 12, 2018)                             |
-| Test Cases      | ST-AI10, ST-AI11, ST-AI12                                         |
-| Description     | The effect of items shall take place as soon as players use it.   |
-| Rationale       | The player will require feedback once they use a resource to gain a sense of value for the item's usage. |
-| Fit Criterion   | When an item is selected from the inventory in the hero status window, its predetermined effect occurs immediately. |
-| Priority        | Medium                                                            |
-
-| ID: FR-32       | Type: Functional (Primary Gameplay Mode)                          |
-|:----------------|:------------------------------------------------------------------|
-| PUC: 19         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 14         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-AS6, ST-AS12, ST-DS6                                           |
 | Description     | The system must be able to display the health of all characters.  |
 | Rationale       | Health is an important part of the win condition, and must be visible to the players at all times to help them assess the current situation and aid them in decision making. The health status of other characters are also integral for assessing the situation. |
 | Fit Criterion   | Health status will be visible on-screen at all times during gameplay with combat components, shown above the head of all characters possessing health. |
 | Priority        | High                                                              |
 
-| ID: FR-33       | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-29       | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 45         | Originator: Susan Yuen (Dec 6, 2018)                             |
+| PUC: 17         | Originator: Susan Yuen (Dec 6, 2018)                             |
 | Test Cases      | ST-W3                                                             |
 | Description     | The system shall end with one of the players' victory when the time limit is reached. |
 | Rationale       | The win condition must be enforced at the end of the game. In this case, the win condition is that the game will end once the time limit is reached with the victory of the player possessing the most points. |
 | Fit Criterion   | When the time limit of 15 minutes is reached, the player possessing the highest score wins. |
 | Priority        | Very High                                                         |
 
-| ID: FR-34      | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-30      | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
 | PUC: N/A         | Originator: Susan Yuen (Dec 6, 2018)                             |
 | Description     | The map shall accommodate for symmetry for each player in the game. |
@@ -712,9 +587,9 @@ The budget constraint for the development of the game is $200 for possible purch
 | Fit Criterion   | The map will not favor one player more than the others in terms of spawn location of the players and the objectives. None of the players will be at an advantage or disadvantage. |
 | Priority        | Medium                                                         |
 
-| ID: FR-35      | Type: Functional (Primary Gameplay Mode)                          |
+| ID: FR-31      | Type: Functional (Primary Gameplay Mode)                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 33        | Originator: Simon Ma (Oct 18, 2018)                             |
+| PUC: 22        | Originator: Simon Ma (Oct 18, 2018)                             |
 | Description     | The UI will always tell the player the current status of the game. |
 | Rationale       | Having this information allows players to alter their style of play to better achieve victory. |
 | Fit Criterion   | An element on the UI will appear when playing the game. |
@@ -724,7 +599,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-M1       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 47, 48, 49 | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 20, 21 | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-M1, ST-M2, ST-M3                                               |
 | Description     | The system must display four menu options: Start Game, How to Play, Settings, Quit. |
 | Rationale       | The user can easily navigate through the system and request the system to perform the desired action. |
@@ -733,7 +608,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-M2        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 40, 41, 42, 43 | Originator: Susan Yuen (Oct 15, 2018)                         |
+| PUC: 15, 16 | Originator: Susan Yuen (Oct 15, 2018)                         |
 | Test Cases      | ST-M7                                                             |
 | Description     | The system must display two menu options in the "Start Game" menu: New Match, Join Match upon clicking the "Start Game" button. |
 | Rationale       | The user can easily navigate through the system and request the system to perform a desired action. |
@@ -742,25 +617,25 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-M3       | Type: Functional (Menu)                   |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 42         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 15         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-M9                                                             |
-| Description     | The system shall load a new game when the player selects the "New Match" button from the "Start Game" menu. |
+| Description     | The system shall host a new game when the player selects the "Crreate Match" button from the "Start Game" menu. |
 | Rationale       | The game needs to transition from its initial start menu to the core gameplay. |
-| Fit Criterion   | When the game is initially launched, a menu is displayed. From the "Start Game" menu, when the "New Match" button is selected, the game initializes an instance of a new match. |
+| Fit Criterion   | When the game is initially launched, a menu is displayed. From the "Start Game" menu, when the "Create Match" button is selected, the game initializes an instance of a new match and hosts it. |
 | Priority        | Very High                                                         |
 
 | ID: FR-M4       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 41, 43     | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 16     | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-M11                                                            |
 | Description     | The system must allow the players to join a match via LAN network when the players select the "Join Match" Button. |
 | Rationale       | The system should allow users to join a match when desired. This is necessary to allow players to connect to each other to play the game.  |
-| Fit Criterion   | When players select the "Join Match" option from the “Start Game” menu, the system will allow them to connect to an existing match with those they are connected to through LAN. |
+| Fit Criterion   | When players select the "Join Match" option from the “Start Game” menu, the system will allow them to connect to an existing match with those they are connected to through LAN by entering the host's IP address. |
 | Priority        | High                                                              |
 
 | ID: FR-M5       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 48         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 20         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-M5, ST-M15, ST-IGM4                                            |
 | Description     | The system shall display the current system configuration setting and options when the player selects the "Settings" button. |
 | Rationale       | The player will need to view available configurations in order to customize the game's settings to their individual needs and tastes. |
@@ -769,7 +644,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-M6        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 48         | Originator: Susan Yuen (Oct 15, 2018)                             |
+| PUC: 20         | Originator: Susan Yuen (Oct 15, 2018)                             |
 | Test Cases      | ST-IGM1, ST-IGM2, ST-IGM3, ST-IGM5, ST-IGM21                      |
 | Description     | The settings configuration must be accessible at any time.        |
 | Rationale       | The player will need to customize the game's settings to their individual needs at any point during gameplay. |
@@ -778,7 +653,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-M7        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 48         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 20         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-M16, ST-M17, ST-IGM6, ST-IGM7, ST-IGM8, ST-IGM12, ST-IGM14, ST-IGM15, ST-IGM16, ST-IGM17, ST-IGM18, ST-IGM19 |
 | Description     | The system must allow users to change the configuration of the system. |
 | Rationale       | The player will need to customize the game's settings to their individual needs and tastes. |
@@ -787,7 +662,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-M8        | Type: Functional (Menu)                                          |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 49         | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 21         | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-M4, ST-M13                                                     |
 | Description     | The system shall display a simple tutorial when the player selects the "How to Play" button. |
 | Rationale       | The player will need a resource to help them learn the game, thus a tutorial will increase the system's ease of use. |
@@ -796,7 +671,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-M9       | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 46, 47     | Originator: Zihao Chen (Oct 12, 2018)                             |
+| PUC: 19     | Originator: Zihao Chen (Oct 12, 2018)                             |
 | Test Cases      | ST-M6, ST-IGM11                                                   |
 | Description     | The system must terminate when the player selects the "Quit" button. |
 | Rationale       | The system should allow users to exit when desired. The availability of the option will also help in protecting the integrity of the current game's status and its files. |
@@ -805,7 +680,7 @@ The budget constraint for the development of the game is $200 for possible purch
 
 | ID: FR-M10      | Type: Functional (Menu)                                           |
 |:----------------|:------------------------------------------------------------------|
-| PUC: 46, 47     | Originator: Susan Yuen (Nov 16, 2018)                             |
+| PUC: 15,16     | Originator: Susan Yuen (Nov 16, 2018)                             |
 | Test Cases      | ST-M8, ST-M10, ST-M12, ST-M14, ST-IGM9, ST-IGM10, ST-IGM13, ST-IGM20, ST-IGM22 |
 | Description     | The system must allow the user to return to the previous menu on any menu screen that is not the main menu. |
 | Rationale       | The system should allow users to go back to the previous menu when desired so that they may perform other desired actions that may not be on the current menu screen. |
