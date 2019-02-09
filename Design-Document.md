@@ -136,6 +136,15 @@ This section should describe the general architecture of the system (ie. how the
 ## Component Interaction Diagram
 (optional) Make a diagram specifying how components interact with each other.
 
+<!------------------------------ 4. Component Breakdown ------------------------------->
+## Component Breakdown
+<!-- Use this section if you feel like you need add more detail -->
+
+| Component ID | (enter component ID here) |
+|-----------------|:----------------------------------------------------------|
+| Design Decision | (name the design decision/specific thing to be discussed) |
+| Explanation | (explain here) |
+
 <!------------------------------ 5. Traceability Matrix ------------------------------->
 
 ## Functional Requirements Traceability Matrix
