@@ -141,8 +141,9 @@ This section should describe the general architecture of the system (ie. how the
 <!-- Use this section if you feel like you need add more detail -->
 
 | Component ID | (enter component ID here) |
-|-----------------|:----------------------------------------------------------|
+|-----------------|-----------------------------------------------------------|
 | Design Decision | (name the design decision/specific thing to be discussed) |
+| Files | (name the files that hold the code in question) |
 | Explanation | (explain here) |
 
 <!------------------------------ 5. Traceability Matrix ------------------------------->
