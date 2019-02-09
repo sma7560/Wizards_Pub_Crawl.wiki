@@ -76,7 +76,7 @@ This section should describe the general architecture of the system (ie. how the
 | Processing | Any specific algorithms to be used should be stated or referenced. |
 | Data | Data that the component may hold. |
 
-| ID: Game-Management | Files: (list the all filenames under this component) |
+| ID: Monsters | Files: (list the all filenames under this component) |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
 | Function | Short description of what the component does. |
@@ -98,7 +98,7 @@ This section should describe the general architecture of the system (ie. how the
 | Processing | Any specific algorithms to be used should be stated or referenced. |
 | Data | Data that the component may hold. |
 
-| ID: Player-General | Files: (list the all filenames under this component) |
+| ID: Score | Files: (list the all filenames under this component) |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
 | Function | Short description of what the component does. |
@@ -120,7 +120,73 @@ This section should describe the general architecture of the system (ie. how the
 | Processing | Any specific algorithms to be used should be stated or referenced. |
 | Data | Data that the component may hold. |
 
-| ID: UI | Files: (list the all filenames under this component) |
+| ID: Menu & UI | Files: (list the all filenames under this component) |
+|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
+| Function | Short description of what the component does. |
+| Subordinates | This section should list the modules that are 'called by' this component. |
+| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
+| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
+| References | Explicit references should be inserted where a component description uses or implies material from another document. |
+| Processing | Any specific algorithms to be used should be stated or referenced. |
+| Data | Data that the component may hold. |
+
+| ID: Prephase | Files: (list the all filenames under this component) |
+|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
+| Function | Short description of what the component does. |
+| Subordinates | This section should list the modules that are 'called by' this component. |
+| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
+| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
+| References | Explicit references should be inserted where a component description uses or implies material from another document. |
+| Processing | Any specific algorithms to be used should be stated or referenced. |
+| Data | Data that the component may hold. |
+
+| ID: Match Manager | Files: (list the all filenames under this component) |
+|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
+| Function | Short description of what the component does. |
+| Subordinates | This section should list the modules that are 'called by' this component. |
+| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
+| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
+| References | Explicit references should be inserted where a component description uses or implies material from another document. |
+| Processing | Any specific algorithms to be used should be stated or referenced. |
+| Data | Data that the component may hold. |
+
+| ID: Dungeon Controller | Files: (list the all filenames under this component) |
+|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
+| Function | Short description of what the component does. |
+| Subordinates | This section should list the modules that are 'called by' this component. |
+| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
+| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
+| References | Explicit references should be inserted where a component description uses or implies material from another document. |
+| Processing | Any specific algorithms to be used should be stated or referenced. |
+| Data | Data that the component may hold. |
+
+| ID: Artifacts | Files: (list the all filenames under this component) |
+|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
+| Function | Short description of what the component does. |
+| Subordinates | This section should list the modules that are 'called by' this component. |
+| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
+| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
+| References | Explicit references should be inserted where a component description uses or implies material from another document. |
+| Processing | Any specific algorithms to be used should be stated or referenced. |
+| Data | Data that the component may hold. |
+
+| ID: Objectives | Files: (list the all filenames under this component) |
+|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
+| Function | Short description of what the component does. |
+| Subordinates | This section should list the modules that are 'called by' this component. |
+| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
+| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
+| References | Explicit references should be inserted where a component description uses or implies material from another document. |
+| Processing | Any specific algorithms to be used should be stated or referenced. |
+| Data | Data that the component may hold. |
+
+| ID: Camera | Files: (list the all filenames under this component) |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
 | Function | Short description of what the component does. |
