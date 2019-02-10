@@ -25,9 +25,11 @@ List the characteristics of the system. Examples of characteristics include:
 This section should describe the general architecture of the system (ie. how the networking stuff works).
 
 <!------------------------------ 2. Folder Hierarchy ------------------------------->
+
 ## Folder Hierarchy  
-------
-From  *Assets\Scripts* as Root
+
+From  *Assets\Scripts* as Root:
+
 ```
 .
 ├── Animation
@@ -47,7 +49,6 @@ From  *Assets\Scripts* as Root
 No Longer in Use (From Old Scope)
 ├── Defender
 └── Cards
-
 ```
 
 <!------------------------------ 3. Component Description ------------------------------->
@@ -131,27 +132,21 @@ No Longer in Use (From Old Scope)
 | Processing | Any specific algorithms to be used should be stated or referenced. |
 | Data | Data that the component may hold. |
 
-| ID: Services | Files: (list the all filenames under this component) |
+| ID: Services | Files: IUnityService.cs |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
-| Function | Short description of what the component does. |
-| Subordinates | This section should list the modules that are 'called by' this component. |
-| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
-| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
-| References | Explicit references should be inserted where a component description uses or implies material from another document. |
-| Processing | Any specific algorithms to be used should be stated or referenced. |
-| Data | Data that the component may hold. |
+| Purpose | Interface for accessing third-party libraries to allow dependency injection during unit testing. |
+| Function | Currently, we have one service class for accessing Unity services. This service class acts as a layer between Unity services and the rest of the game code, which was needed to separate Unity's functions from our game code logic. Isolating Unity services allows us to perform dependency injection during unit testing, as we can mock the service interface class using NSubstitute rather than relying on actual input through Unity's functions. Examples of such functions the service layer intercepts are Input.GetAxisRaw(), Input.GetKeyDown(), Input.mousePosition, Time.deltaTime, and etc. |
+| Subordinates | N/A |
+| Dependencies | UnityEngine |
+| Interfaces | IUnityService |
 
-| ID: Menu & UI | Files: (list the all filenames under this component) |
+| ID: Menu & UI | Files: StatWindowUI.cs, SkillHoverDescription.cs, PrephaseUI.cs, PlayerUIController.cs, MainMenuController.cs, InGameMenuController.cs |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
-| Function | Short description of what the component does. |
-| Subordinates | This section should list the modules that are 'called by' this component. |
-| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
-| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
-| References | Explicit references should be inserted where a component description uses or implies material from another document. |
-| Processing | Any specific algorithms to be used should be stated or referenced. |
-| Data | Data that the component may hold. |
+| Purpose | Allows players to navigate options and see the current game status in order to interact with the game. |
+| Function | The menu displays the list of current actions the user may take, and allows them to perform these actions by clicking on the listed options. The UI displays the current game status to the user, allowing them to understand the current status and make decisions in the game based off this information. As such, classes dealing with Menu and UI interact directly with the graphical elements of the game. Examples of what is handled in this module include the UI for the in-game stat window (can be opened by pressing the key K during a match), the UI for the list of skills displayed during pre-phrase, the pre-phase menu and UI, the player UI during a match (displaying health, match timer, and skills with cooldowns), the in-game menu (can be opened by pressing ESC while in game), and the main menu. |
+| Subordinates | Network, Heroes, Skills, Prephase, Match Manager |
+| Dependencies | UnityEngine, TMPro, System.Math |
+| Data | Holds data of text displayed in the game. |
 
 | ID: Prephase | Files: (list the all filenames under this component) |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -165,17 +160,6 @@ No Longer in Use (From Old Scope)
 | Data | Data that the component may hold. |
 
 | ID: Match Manager | Files: (list the all filenames under this component) |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
-| Function | Short description of what the component does. |
-| Subordinates | This section should list the modules that are 'called by' this component. |
-| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
-| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
-| References | Explicit references should be inserted where a component description uses or implies material from another document. |
-| Processing | Any specific algorithms to be used should be stated or referenced. |
-| Data | Data that the component may hold. |
-
-| ID: Dungeon Controller | Files: (list the all filenames under this component) |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
 | Function | Short description of what the component does. |
