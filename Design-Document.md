@@ -163,7 +163,7 @@ No Longer in Use (From Old Scope)
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Purpose | Controls the overall gameflow. |
 | Function | Provides the overlaying structure for the game, tracking connected players, keeping a game run-time, and handling game ending. |
-| Subordinates | |
+| Subordinates | -- |
 | Dependencies | Relies on Network to initialize connections between clients and hosts. |
 | Interfaces | -- |
 | References | -- |
@@ -174,7 +174,7 @@ No Longer in Use (From Old Scope)
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Purpose | Contains control and functions for the dungeon during playtime |
 | Function | Handles dungeon components such as audio, enemy hp, and in-game menu and windows |
-| Subordinates |  |
+| Subordinates | -- |
 | Dependencies | Relies on PrephaseManager to intiilize dungeon components. |
 | Interfaces | -- |
 | References | -- |
