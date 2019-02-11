@@ -18,7 +18,7 @@ The characteristics of the system which we aim to achieve include the following:
 - simple but intuitive interface.
 - able to support 2 players, with scalability to support more in the future.
 - Easily maintainable for the future.
-- secure to prevent modification of data in the game.
+- secure to prevent unwanted modification of data in the game.
 
 <!------------------------------ 2. Folder Hierarchy ------------------------------->
 
