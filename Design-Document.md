@@ -81,34 +81,34 @@ No Longer in Use (From Old Scope)
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Purpose | Hold information and functions with regards to requirements set out for the player characters, dubbed "Heroes". |
 | Function | This component creates a set of tools for the developers to create heroes as well as holding the stats for the characters to interact with the system implemented. |
-| Subordinates | -- |
+| Subordinates | Combat |
 | Dependencies | This component is dependent on the Network component as it is required to synchronize data across the network of players.  |
 | Interfaces | Interfaces with the Network Component via the NetworkHeroManager.cs script. This script falls under both Heroes and Network components. |
 | References | -- |
 | Processing | -- |
 | Data | Character Statistics |
 
-| ID: Combat | Files: (list the all filenames under this component) |
+| ID: Combat | Files: CharacterCombat.cs, DamageType.cs |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
-| Function | Short description of what the component does. |
-| Subordinates | This section should list the modules that are 'called by' this component. |
-| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
-| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
-| References | Explicit references should be inserted where a component description uses or implies material from another document. |
-| Processing | Any specific algorithms to be used should be stated or referenced. |
-| Data | Data that the component may hold. |
+| Purpose | Holds functionality of the main gameplay interaction between player vs player, and player vs AI |
+| Function | This component holds the functions that lets players perform combat such as attacking, as well as that of enemies attacking back. |
+| Subordinates | -- |
+| Dependencies | Attacker and Monsters both rely on combat functionality to perform their intended  functionalities. CharacterStats and EnemyStats both rely on characterCombat as they are both just information classes. |
+| Interfaces | -- |
+| References | -- |
+| Processing | Distance to other players and enemies are calculated. |
+| Data | Present location of players and enemies. |
 
-| ID: Monsters | Files: (list the all filenames under this component) |
+| ID: Monsters | Files: DungeonEnemyManager.cs, EnemyController.cs, EnemyStats.cs |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
-| Function | Short description of what the component does. |
-| Subordinates | This section should list the modules that are 'called by' this component. |
-| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
-| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
-| References | Explicit references should be inserted where a component description uses or implies material from another document. |
-| Processing | Any specific algorithms to be used should be stated or referenced. |
-| Data | Data that the component may hold. |
+| Purpose | Handles enemies, and everything related to their direct usage. |
+| Function | This component handles the spawning of enemies, as well as statistics, characteristics, and behaviour/interaction in-game. |
+| Subordinates | Combat |
+| Dependencies | DungeonController must be intialized by prephase manager before match starts. EnemyController will not do much if no player characters are present. |
+| Interfaces | EnemyStats inherits from CharacterStats |
+| References | -- |
+| Processing | Distance to other player characters is calculated in order to choose which player to go after. Random spawn locations are picked from a pool of possible spawns. |
+| Data | Enemy state (location, stats), player location, spawn point locations |
 
 | ID: Network | Files: NetworkHeroManager.cs, DisconnectListenerSetup.cs, HostListenerSetup.cs, JoinListenerSetup.cs, NetworkManagerExtension.cs |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -159,16 +159,27 @@ No Longer in Use (From Old Scope)
 | Processing | Any specific algorithms to be used should be stated or referenced. |
 | Data | Data that the component may hold. |
 
-| ID: Match Manager | Files: (list the all filenames under this component) |
+| ID: Match Manager | Files: MatchManager. GameEndController.cs|
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
-| Function | Short description of what the component does. |
-| Subordinates | This section should list the modules that are 'called by' this component. |
-| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
-| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
-| References | Explicit references should be inserted where a component description uses or implies material from another document. |
-| Processing | Any specific algorithms to be used should be stated or referenced. |
-| Data | Data that the component may hold. |
+| Purpose | Controls the overall gameflow. |
+| Function | Provides the overlaying structure for the game, tracking connected players, keeping a game run-time, and handling game ending. |
+| Subordinates | |
+| Dependencies | Relies on Network to initialize connections between clients and hosts. |
+| Interfaces | -- |
+| References | -- |
+| Processing | -- |
+| Data | Game-run-time, players connected, audio|
+
+| ID: Dungeon Controller | Files: DungeonController.cs |
+|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Purpose | Contains control and functions for the dungeon during playtime |
+| Function | Handles dungeon components such as audio, enemy hp, and in-game menu and windows |
+| Subordinates |  |
+| Dependencies | Relies on PrephaseManager to intiilize dungeon components. |
+| Interfaces | -- |
+| References | -- |
+| Processing | -- |
+| Data | in-game menu, stats-window, enemy health, audio, objective progress |
 
 | ID: Artifacts | Files: (list the all filenames under this component) |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
