@@ -12,17 +12,13 @@
 The final game will be a local area network based game and will be built on Unity as per project specifications. As Unity will be used, a component based architecture will be used as it is how Unity is designed to work. This will allow the reusability of code in the form of components in the game engine which will save on costs in the form of time. The organization of the components is based on its functionality with respect to the game as a whole. Having the game designed in this way keeps the hierarchy organized and modular.
 
 ### System Characteristics
-List the characteristics of the system. Examples of characteristics include:
-- to operate in real-time or in bursts, linked to month-end reporting
-- the nature of the interface to the users of the system
-- a large number of concurrent users
-- to be highly resilient or fault tolerant
-- to provide security features to protect data
-- to be scaleable and easily maintainable in the future
-- to have any special back-up facilities to protect important data.
-
-### System Architecture
-This section should describe the general architecture of the system (ie. how the networking stuff works).
+The characteristics of the system which we aim to achieve include the following:
+- highly responsive and accurate in representing its current state to the users.
+- customizable in play style for each individual user.
+- simple but intuitive interface.
+- able to support 2 players, with scalability to support more in the future.
+- Easily maintainable for the future.
+- secure to prevent modification of data in the game.
 
 <!------------------------------ 2. Folder Hierarchy ------------------------------->
 
@@ -90,25 +86,21 @@ No Longer in Use (From Old Scope)
 
 | ID: Combat | Files: CharacterCombat.cs, DamageType.cs |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Holds functionality of the main gameplay interaction between player vs player, and player vs AI |
-| Function | This component holds the functions that lets players perform combat such as attacking, as well as that of enemies attacking back. |
-| Subordinates | -- |
-| Dependencies | Attacker and Monsters both rely on combat functionality to perform their intended  functionalities. CharacterStats and EnemyStats both rely on characterCombat as they are both just information classes. |
-| Interfaces | -- |
-| References | -- |
-| Processing | Distance to other players and enemies are calculated. |
-| Data | Present location of players and enemies. |
+| Purpose | Holds functionality of the main gameplay interaction between player vs player, and player vs AI. |
+| Function | This component holds the functions that lets players perform combat such as attacking, as well as that of enemies attacking back. The damage and health of each participating entity in the combat interaction is calculated based on their stats. |
+| Subordinates | Network, Stats (Heroes and Enemy) |
+| Dependencies | Combat relies on character stats of each participating entity in order to calculate the damage they should take. Combat also relies on Network to synchronize the data across all players. |
+| Processing | The damage dealt by an attack is calculated based on the statistics of the participating entities, the distance between the two entities (whether or not they are within attacking radius), and the attack cooldown to prevent players from spamming attacks. |
+| Data | Location of players and enemies. |
 
-| ID: Monsters | Files: DungeonEnemyManager.cs, EnemyController.cs, EnemyStats.cs |
+| ID: Enemies | Files: DungeonEnemyManager.cs, EnemyController.cs, EnemyStats.cs |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Purpose | Handles enemies, and everything related to their direct usage. |
 | Function | This component handles the spawning of enemies, as well as statistics, characteristics, and behaviour/interaction in-game. |
-| Subordinates | Combat |
-| Dependencies | DungeonController must be intialized by prephase manager before match starts. EnemyController will not do much if no player characters are present. |
-| Interfaces | EnemyStats inherits from CharacterStats |
-| References | -- |
-| Processing | Distance to other player characters is calculated in order to choose which player to go after. Random spawn locations are picked from a pool of possible spawns. |
-| Data | Enemy state (location, stats), player location, spawn point locations |
+| Subordinates | Combat, Network, Services |
+| Dependencies | UnityService is required to instantiate enemies when they are spawned, and to destroy the enemy object once it is defeated. The location of the enemy must also be synced on the network to be consistent across all players. |
+| Processing | The distance between enemies and its closest player is calculated for enemy targetting AI to function. This is done by looping through the 'Player' tag and calculating the distance between each, then finding the shortest distance. If this distance in within the targetting radius of the enemy, the enemy will face and follow that player. As for enemy spawn locations, random spawn locations are picked from a pool of possible spawns. |
+| Data | Data stored include enemy stats, target radius, and possible spawn locations, enemy and player locations, and the current number of active enemies in the dungeon. |
 
 | ID: Network | Files: NetworkHeroManager.cs, DisconnectListenerSetup.cs, HostListenerSetup.cs, JoinListenerSetup.cs, NetworkManagerExtension.cs |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -135,7 +127,7 @@ No Longer in Use (From Old Scope)
 | ID: Services | Files: IUnityService.cs |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Purpose | Interface for accessing third-party libraries to allow dependency injection during unit testing. |
-| Function | Currently, we have one service class for accessing Unity services. This service class acts as a layer between Unity services and the rest of the game code, which was needed to separate Unity's functions from our game code logic. Isolating Unity services allows us to perform dependency injection during unit testing, as we can mock the service interface class using NSubstitute rather than relying on actual input through Unity's functions. Examples of such functions the service layer intercepts are Input.GetAxisRaw(), Input.GetKeyDown(), Input.mousePosition, Time.deltaTime, and etc. |
+| Function | Currently, we have one service class for accessing Unity services. This service class acts as a layer between Unity services (UnityEngine) and the rest of the game code, which was needed to separate Unity's functions from our game code logic. Isolating Unity services (UnityEngine) allows us to perform dependency injection during unit testing, as we can mock the service interface class using NSubstitute rather than relying on actual input through Unity's functions. Examples of such functions the service layer intercepts are Input.GetAxisRaw(), Input.GetKeyDown(), Input.mousePosition, Time.deltaTime, and etc. |
 | Dependencies | UnityEngine |
 | Interfaces | IUnityService |
 
@@ -144,41 +136,25 @@ No Longer in Use (From Old Scope)
 | Purpose | Allows players to navigate options and see the current game status in order to interact with the game. |
 | Function | The menu displays the list of current actions the user may take, and allows them to perform these actions by clicking on the listed options. The UI displays the current game status to the user, allowing them to understand the current status and make decisions in the game based off this information. As such, classes dealing with Menu and UI interact directly with the graphical elements of the game. Examples of what is handled in this module include the UI for the in-game stat window (can be opened by pressing the key K during a match), the UI for the list of skills displayed during pre-phrase, the pre-phase menu and UI, the player UI during a match (displaying health, match timer, and skills with cooldowns), the in-game menu (can be opened by pressing ESC while in game), and the main menu. |
 | Subordinates | Network, Heroes, Skills, Prephase, Match Manager |
-| Dependencies | UnityEngine, TMPro (for displaying text), System.Math (for parsing match time left to display in player UI) |
+| Dependencies | External dependencies include UnityEngine, TMPro (for displaying text), and System.Math (for parsing match time left to display in player UI). Network is required for the main menu to allow players to connect to matches through the menu buttons, Heroes are needed to get hero stats for display on player and stat window UI, Skills are required for display in pre-phase and player UI, Prephase is required for pre-phase UI, and Match Manager is required for match time left which is displayed on player UI. |
 | Data | Holds data of text displayed in the game. |
 
-| ID: Prephase | Files: (list the all filenames under this component) |
+| ID: Prephase | Files: PrephaseManager.cs PrephaseUI.cs |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
-| Function | Short description of what the component does. |
-| Subordinates | This section should list the modules that are 'called by' this component. |
-| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
-| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
-| References | Explicit references should be inserted where a component description uses or implies material from another document. |
-| Processing | Any specific algorithms to be used should be stated or referenced. |
-| Data | Data that the component may hold. |
+| Purpose | All logic regarding the pre-phase of the game is handled in this component. |
+| Function | Logic related to the pre-phase is handled in this component, which include logic such as the current state of the pre-phase (waiting for players, room full, and not active), decrementing the pre-phase timer once the room is full, updating other components with changes made during the pre-phase (ie. notifying Skills component of currently equipped skills, notifying Heroes component of changes in attributes and currently selected hero, etc.), and starting the match once the pre-phase timer reaches 0. |
+| Subordinates | Network, Skills, Heroes, Match Manager |
+| Dependencies | Prephase is dependent on Match Manager in order to get the current number of players connected, which is important for setting the current pre-phase state to "RoomFull". It is also dependent on networking to sync all data updated by players during pre-phase to all other players in the match, as well as having a consistent pre-phase timer across all players. Prephase is also dependent on Heroes in order to display the hero models and updates its stats, as well as Skills in order to have a skill bank to display and to update equipped skills. |
+| Enum | PrephaseState (WaitingForPlayers, RoomFull, NotActive) |
+| Data | Default heroes (king, wizard, rogue), currently selected hero, attribute values and attribute points left, pre-phase time limit, and current pre-phase state (based on PrephaseState enum). |
 
-| ID: Match Manager | Files: MatchManager. GameEndController.cs|
+| ID: Match Manager | Files: MatchManager.cs, GameEndController.cs, DungeonController.cs |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Controls the overall gameflow. |
-| Function | Provides the overlaying structure for the game, tracking connected players, keeping a game run-time, and handling game ending. |
-| Subordinates | -- |
-| Dependencies | Relies on Network to initialize connections between clients and hosts. |
-| Interfaces | -- |
-| References | -- |
-| Processing | -- |
-| Data | Game-run-time, players connected, audio|
-
-| ID: Dungeon Controller | Files: DungeonController.cs |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Contains control and functions for the dungeon during playtime |
-| Function | Handles dungeon components such as audio, enemy hp, and in-game menu and windows |
-| Subordinates | -- |
-| Dependencies | Relies on PrephaseManager to intiilize dungeon components. |
-| Interfaces | -- |
-| References | -- |
-| Processing | -- |
-| Data | in-game menu, stats-window, enemy health, audio, objective progress |
+| Purpose | Controls the overall game flow and contains information about the game's current status. |
+| Function | Provides the overlaying structure for the game, tracking connected players, keeping a match timer, handling the end of a match, audio, initialization of pre-phase, and functionality for accessing in-game menu and hero stat window.  |
+| Subordinates | Network, Prephase, Menu & UI, Services |
+| Dependencies | Closely relies on networking to store all player connections in order to determine the number of players in the match. Relies on Menu & UI and Services in order to access the in-game menu and hero stat window by calling Services to detect key input. Also relies on Prephase in order to initialize it upon entering a new match. |
+| Data | Holds data on the number of connections (number of players in the match), IDs of each player (based on connection ID), time left in the match, win condition data and soundtracks. |
 
 | ID: Artifacts | Files: (list the all filenames under this component) |
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
