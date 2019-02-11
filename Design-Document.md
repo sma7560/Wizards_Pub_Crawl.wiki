@@ -136,7 +136,6 @@ No Longer in Use (From Old Scope)
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Purpose | Interface for accessing third-party libraries to allow dependency injection during unit testing. |
 | Function | Currently, we have one service class for accessing Unity services. This service class acts as a layer between Unity services and the rest of the game code, which was needed to separate Unity's functions from our game code logic. Isolating Unity services allows us to perform dependency injection during unit testing, as we can mock the service interface class using NSubstitute rather than relying on actual input through Unity's functions. Examples of such functions the service layer intercepts are Input.GetAxisRaw(), Input.GetKeyDown(), Input.mousePosition, Time.deltaTime, and etc. |
-| Subordinates | N/A |
 | Dependencies | UnityEngine |
 | Interfaces | IUnityService |
 
@@ -145,7 +144,7 @@ No Longer in Use (From Old Scope)
 | Purpose | Allows players to navigate options and see the current game status in order to interact with the game. |
 | Function | The menu displays the list of current actions the user may take, and allows them to perform these actions by clicking on the listed options. The UI displays the current game status to the user, allowing them to understand the current status and make decisions in the game based off this information. As such, classes dealing with Menu and UI interact directly with the graphical elements of the game. Examples of what is handled in this module include the UI for the in-game stat window (can be opened by pressing the key K during a match), the UI for the list of skills displayed during pre-phrase, the pre-phase menu and UI, the player UI during a match (displaying health, match timer, and skills with cooldowns), the in-game menu (can be opened by pressing ESC while in game), and the main menu. |
 | Subordinates | Network, Heroes, Skills, Prephase, Match Manager |
-| Dependencies | UnityEngine, TMPro, System.Math |
+| Dependencies | UnityEngine, TMPro (for displaying text), System.Math (for parsing match time left to display in player UI) |
 | Data | Holds data of text displayed in the game. |
 
 | ID: Prephase | Files: (list the all filenames under this component) |
