@@ -45,9 +45,10 @@ The view in the game will be third person. Originally it was designed to be orth
 ### Player Controls 
 * What are the main controls?
 * What can a player control/directly move?
+* How is control and player movement related? How is movement implemented?
 * Can the controls be changed?
 
-The will be implementing a **WASD** based movement system. The **WASD** keys control lateral movement and the mouse will control rotation. Skills will be bound to the numbers 1, 2, 3 and 4 at the top row of the keyboard. This makes the controls grouped up physically in one space on the keyboard. This also makes the controls follow a more conventional scheme like something found in the game *Smite* developed by *Hi-Rez Studios*. This makes the game easier to pickup and learn for new players. Currently it is out of scope to implement a custom controls option to the game however a player may use the default Unity game loader to modify inputs for the game. 
+The will be implementing a **WASD** based movement system. The **WASD** keys control lateral movement and the mouse will control rotation. Skills will be bound to the numbers 1, 2, 3 and 4 at the top row of the keyboard. This makes the controls grouped up physically in one space on the keyboard. This also makes the controls follow a more conventional scheme like something found in the game *Smite* developed by *Hi-Rez Studios*. This makes the game easier to pickup and learn for new players. Movement in game will also be physics driven, utilizing velocity and forces to adjust the motion and pathing of player characters. Currently it is out of scope to implement a custom controls option to the game however a player may use the default Unity game loader to modify inputs for the game. 
 
 ### Game Settings/Options
 * What settings can the player alter/change?
@@ -113,4 +114,19 @@ The game currently only supports peer to peer connections at the moment and only
 * How are player characters defined within the game system?
 * What is used to implement the more dynamic elements of the game, such as hero types and skills?
 
-The game will not have any persisting data after the it has been built. Data that will be saved is hero definitions and skill definitions for in game use. As such setting that have been modified by the player while playing 
+The game will not have any persisting data after the it has been built. Data that will be saved is hero definitions and skill definitions for in game use. As such, settings that have been modified by the player while playing the game will not be saved after the game has been closed. The character defining stats, such as hero type and health will be implemented through *Unity's* scriptable objects to allow for quicker content creation through a base template. 
+
+### Combat
+* How is combat handled by the game?
+* What character stats are relevant to combat?
+* Will attacks vary based on hero type?
+* What happens when a player dies?
+* How is monster AI being handled?
+
+Combat in game will be projectile based. The basic attacks will be a projectile attack that does minimal damage. To do damage calculations, the game will be using *Unity's* built in physics engine to detect collisions to initiate the calculations. The current design of the game is planned to have 5 major stats that have an effect on combat. There is a character's health, magical attack, magical defence, physical attack and physical defence. This is due to the two types of damage being implemented. Those being magical damage and physical damage. Attacks and skill will not change based on hero types but will be dependent on player choice. Hero type will change the underlying stats of the player's avatar. When a player dies in combat they respawn after a momentary delay at their starting location. This encourages the players to take risks with their strategies. The monsters in the game are composed of two parts, navigation and decision making. For navigation the AI will utillize *Unity's* navigation components such as nav meshes and nav agents. This will allow the implementation of the decision making to be much more streamline. The monsters will generally prioritize attacking closer players until the player is dead. Monsters will also be unable to spawn in each player's respective starting area. 
+
+### Objectives
+* How are artifacts spawned? Where are they spawned?
+* Does killing monsters count towards the end score?
+
+As of the current design artifacts are spawned at specific locations hand placed on the map. The artifacts spawn only when a point is scored by a player. Artifacts are dropped when the player who is carrying it is killed. Monsters will not count towards the score as they are intended to be obstacles.
