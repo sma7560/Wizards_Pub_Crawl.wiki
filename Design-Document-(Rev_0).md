@@ -48,9 +48,46 @@ The view in the game will be third person. Originally it was designed to be orth
 * What can a player control/directly move?
 * Can the controls be changed?
 
-The will be implementing a WASD based movement system. The WASD keys control lateral movement and the mouse will control rotation. Skills will be bound to the numbers 1, 2, 3 and 4 at the top row of the keyboard. This makes the controls grouped up physically in one space on the keyboard. This also makes the controls follow a more conventional scheme like something found in the game *Smite* developed by *Hi-Rez Studios*. This makes the game easier to pickup and learn for new players. Currently it is out of scope to implement a custom controls option to the game however a player may use the default Unity game loader to modify inputs for the game. 
+The will be implementing a **WASD** based movement system. The **WASD** keys control lateral movement and the mouse will control rotation. Skills will be bound to the numbers 1, 2, 3 and 4 at the top row of the keyboard. This makes the controls grouped up physically in one space on the keyboard. This also makes the controls follow a more conventional scheme like something found in the game *Smite* developed by *Hi-Rez Studios*. This makes the game easier to pickup and learn for new players. Currently it is out of scope to implement a custom controls option to the game however a player may use the default Unity game loader to modify inputs for the game. 
 
 ### Game Settings/Options
+* What settings can the player alter/change?
+* From where can players make changes?
+* Are changes made by the player persistant throughout the game as well as when closing then reopening the game?
+* Are there any differences between the settings from the main menu versus the in game menu?
+
+The developement of the game was planned to fit a 8 month time period. To fit the ambitions of the project, game settings for the player have been reduced to a very minimal state. What will be included is basic volume control which will be broken down into multiple parts. The player will be able to make the changes through both the Main Menu and In-Game Menu. Resolution will be soft locked after the game is launched from the default Unity game launcher. Changes made to the game are not going to be persistant as saving game data is currently out of scope to the game as it is instance based. There will be no differences between the settings menu in the Main menu versus the In-game menu except for organization for screen space.
+
+### Combat
+* What does combat entail with regards to the player?
+* What can the player engage in combat with?
+* How much of the game is combat part of?
+* Is combat mandatory?
+
+Combat in the game involves the player facing off against other players as well as game spawned monsters. The player will have access to a maximum of 4 skills as well as a basic attack which shoots out a projectile. Within a match the player may choose to avoid combat however the map will encourage players to encouter each other and the dungeon's monsters will attack players near it. In this way the player has options in the play style.
+
+### Objectives
+* What is the goal of the player while they are in a match?
+* What can a player do during a match?
+* How does the game determine if a player is the winner?
+* How will the player learn about the objectives?
+
+The top level goal of the game is to collect as many artifacts as possible. Each player will start in their own starting area away from the artifacts. A compass around the player character will direct the player in the direction of the artifact. The player must then overcome obstacles in the form of other players and monsters to obtain the artifact and return it back to their respective starting zone. By the end of the game the player with the highest score wins. The player will be learn of this in a small *How to play* text in the main menu. 
+
+### In-game UI and Menus
+* What will be in the game's menus?
+* How will the player access the in-game menus in game?
+* what information will be displayed by the in-game UI elements?
+
+All menus in the game will contain options that the player may change. The main menu will have options to start or join a match. The menu while in a match will allow the player to leave the game as well as volume options. While in match it will also notify the player what IP the game they are in is currently being hosted on. The main gui the player will see in a match will display which skills the player has equiped, the cooldowns for each skill when used, their character's total health and number of artifacts they have collected. A diegetic part of the gui will be the compass that points the player towards the artifact. The player's will also be able to see a monster's health. To access the menu to leave a match the player must press the escape key. This was done to follow the convention used in most games. 
+
+### Game Time
+* What is the expected run time of a match?
+* What is the general flow of a match?
+
+A match is set to have a maximum run time of 15 minutes. If the player meets a points requirement set the match can be shorter than 15 minutes. The replayability of the game comes from it being player versus player game. Witin a match there are 3 phases. The *Pre-Phase*, *Dungeon Phase* and *Score Phase*. The first phase is the prephase where the player selects their avatar and desired skills for the rest of the match. The phase that follows is the dungeon phase. The dungeon phase is the main game loop in which the players seek out and retrieve artifacts to score points. Finally, the last phase is the score phase. The score phase comes when a cap score requirement is met by a player or the time runs out. This is when the score is displayed to the players that participated in the match and a winner is declared. The time of the game is designed to be capped due to the map size being small and the need for keeping the player captivated. 
+
+
 ***
 
 ## Internal Game Systems
