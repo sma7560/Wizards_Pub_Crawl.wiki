@@ -23,7 +23,6 @@ On this page is a breakdown of the major design decisions of the game with regar
     * Game Data
     * Combat
     * Objectives
-    * Game Time
     * Movement
 
 ## Design Overview
@@ -74,7 +73,7 @@ Combat in the game involves the player facing off against other players as well 
 
 The top level goal of the game is to collect as many artifacts as possible. Each player will start in their own starting area away from the artifacts. A compass around the player character will direct the player in the direction of the artifact. The player must then overcome obstacles in the form of other players and monsters to obtain the artifact and return it back to their respective starting zone. By the end of the game the player with the highest score wins. The player will be learn of this in a small *How to play* text in the main menu. 
 
-### In-game UI and Menus
+### In-Game UI and Menus
 * What will be in the game's menus?
 * How will the player access the in-game menus in game?
 * what information will be displayed by the in-game UI elements?
@@ -90,4 +89,28 @@ A match is set to have a maximum run time of 15 minutes. If the player meets a p
 
 ***
 
-## Internal Game Systems
+## Internal Game Systems (Behind the Scenes)
+This section is written with regards to everything the player cannot directly interact with or influence.
+<!-- * Internal Game Systems
+    * Networking
+    * Game Data
+    * Combat
+    * Objectives
+    * Game Time
+    * Movement -->
+
+### Networking
+* Is a local area network the only way to connect to another player?
+* Can this game be played locally without a network, ie. Can it be played single player?
+* How does a player get into a game with another player?
+* Why implement multiplayer through a network when splitscreen or couch co-op do not come with the issues that come with networking?
+
+The game currently only supports peer to peer connections at the moment and only when both clients are on the same local area network. As the project is uilizing networking as an asset pushing the game to be completely online is out of scope with the time allotted. There will also be no single player component as the game is designed to be strictly multiplayer. For a player to connect to another player they must be on the same local area network and use the host player's IP address. The game needed a method to be played on two seperate computers as the couch co-op/splitscreen methods did not fit the vision for what the final game will be. 
+
+### Game Data
+* How is the data for the game being stored?
+* Is any data persistent even when the game is closed?
+* How are player characters defined within the game system?
+* What is used to implement the more dynamic elements of the game, such as hero types and skills?
+
+The game will not have any persisting data after the it has been built. Data that will be saved is hero definitions and skill definitions for in game use. As such setting that have been modified by the player while playing 
