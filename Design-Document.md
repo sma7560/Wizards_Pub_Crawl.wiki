@@ -6,206 +6,120 @@
 
 **Course**: Software Engineering 4GP6
 
-<!------------------------------ 1. Overview ------------------------------->
+## Document Overview
+This document entails a breakdown of the major design decisions of the game with regards to each of its components. The components covered are as follows:
+* Player Game Interactions
+    * Main View
+    * Player Controls
+    * Game Settings/Options
+    * Combat
+    * Objectives
+    * In-game UI and Menus
+    * Game Time
+* Internal Game Systems
+    * Networking
+    * Game Data
+    * Combat
+    * Objectives
+    * Movement
 
 ## Design Overview
-The final game will be a local area network based game and will be built on Unity as per project specifications. As Unity will be used, a component based architecture will be used as it is how Unity is designed to work. This will allow the reusability of code in the form of components in the game engine which will save on costs in the form of time. The organization of the components is based on its functionality with respect to the game as a whole. Having the game designed in this way keeps the hierarchy organized and modular.
+The final game will be a local area network based game built on Unity as per project specifications. Due to the use of Unity, a component based architecture will be used as this is how Unity is designed. This will allow reusability of the code in the form of components in the game engine which will save on costs in the form of time. The organization of the components is based on its functionality with respect to the game as a whole. Having the game designed in this way keeps the hierarchy organized and modular.
 
-### System Characteristics
-The characteristics of the system which we aim to achieve include the following:
-- highly responsive and accurate in representing its current state to the users.
-- customizable in play style for each individual user.
-- simple but intuitive interface.
-- able to support 2 players, with scalability to support more in the future.
-- Easily maintainable for the future.
-- secure to prevent unwanted modification of data in the game.
+## Player Game Interactions
+Player game interactions refer to all aspects of the game that the player can control to some extent. The design decisions made are done to affect a visible part of the player experience.
 
-<!------------------------------ 2. Folder Hierarchy ------------------------------->
+### Main View
+* How does the camera system work?
+* Is it perspective or orthogonal?
+* Are there multiple cameras? Can other players on the network see through my camera?
+* Does the camera follow the player? If so, how?
+* Can the camera/view system be altered in any way?
 
-## Folder Hierarchy  
+The view in the game will be third person. Originally, it was designed to be orthographic and top down, but through testing, it was discovered that this view was problematic. Thus, to remedy and provide a better experience, a third person camera will be used. Each player will have a camera following their respective avatars. Cameras will only be spawned locally on the client and will not be accessible to other clients. The view will also be controlled by mouse movement as well as player character rotation and translation.
 
-From  *Assets\Scripts* as Root:
+### Player Controls 
+* What are the main controls?
+* What can a player control/directly move?
+* How is control and player movement related? How is movement implemented?
+* Can the controls be changed?
 
-```
-.
-├── Animation
-├── Attacker
-|   ├── Abilities
-|   |   ├── Enums
-|   |   └── Skills
-|   └── Heroes
-├── Combat
-├── Demo
-├── Game-Management
-├── Network
-├── Player-General
-├── Services
-└── UI
+Control of player movement is done through a **WASD** based movement system. The **WASD** keys control lateral movement while the mouse will control rotation. Skills will be bound to the numbers 1, 2, 3 and 4 at the top row of the keyboard. This makes the controls grouped up physically in one space on the keyboard. This also makes the controls follow a more conventional scheme like something found in the game *Smite* developed by *Hi-Rez Studios*. As such, experienced gamers will find the controls in this game to be easy to pick up. Movement in-game will also be physics driven, utilizing velocity and forces to adjust the motion and pathing of player characters. Currently, it is out of scope to implement a custom controls option to the game, however a player may use the default Unity game loader to modify inputs for the game. 
 
-No Longer in Use (From Old Scope)
-├── Defender
-└── Cards
-```
+### Game Settings/Options
+* What settings can the player alter/change?
+* From where can players make changes?
+* Are changes made by the player persistant throughout the game as well as when closing then reopening the game?
+* Are there any differences between the settings from the main menu versus the in-game menu?
 
-<!------------------------------ 3. Component Description ------------------------------->
+The developement of the game was planned to fit a 8 month time period. To fit the ambitions of the project, game settings for the player have been reduced to a very minimal state. What will be included is basic volume control, broken down into multiple parts. The player will be able to make the changes through both the main nenu and in-game menu. Resolution will be soft locked after the game is launched from the default Unity game launcher. Changes made to the game are not going to be persistent as saving game data is currently out of scope to the game as it is instance based. There will be no differences between the settings menu in the main menu versus the in-game menu except for organization for screen space.
 
-## Component Description
+### Combat
+* What does combat entail with regards to the player?
+* What can the player engage in combat with?
+* How much of the game is combat part of?
+* Is combat mandatory?
 
-| ID: Animation | Files: AnimationController.cs, TestAnimController.cs |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Allows for interfacing with animators within the engine from other components and abilities. |
-| Function | Handle state machine transitions for other components that require animations to be played. |
-| Subordinates | -- |
-| Dependencies | For this component to be utilized a animator must be created and assigned to the script. As it activates certain parts of the state machine for the animator, managing the transitions.|
-| Interfaces | -- |
-| References | -- |
-| Processing | -- |
-| Data | -- |
+Combat in the game involves the player facing off against other players as well as game spawned monsters. The player will have access to a maximum of 4 skills as well as a basic attack which shoots out a projectile. Within a match, the player may choose to avoid combat, however the map will encourage players to encouter each other and the dungeon's monsters will attack players near it. In this regard, the player has options in their play style.
 
-| ID: Skills | Files: CastType.cs, CcType.cs, DamageTime.cs, MovementType.cs, SkillType.cs, Stats.cs, BaseProjectile.cs, AbilityCaster.cs, Skill.cs, AbilityManager.cs |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Allows for creation of and utililzation of abilities for players.  |
-| Function | This component creates a set of tools for the developers to create abilities as well as making them usable by the system to bring into play for the player. |
-| Enum | Stats, SkillType, MovementType, DamageTime, CcType, CastType |
-| Data | Data contained in a skill includes the skill name, description, icon, cooldown, skill type (enum), cast type (enum), range, damage type (enum), damage amount, projectile model, projectile speed, CC type (enum), movement type (enum), movement distance, and particle effects. |
+### Objectives
+* What is the goal of the player while they are in a match?
+* What can a player do during a match?
+* How does the game determine if a player is the winner?
+* How will the player learn about the objectives?
 
-| ID: Heroes | Files: Hero.cs, HeroType.cs, NetworkHeroManager.cs |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Holds information and functionality with regards to requirements set out for the player characters, dubbed "Heroes". |
-| Function | This component creates a set of tools for the developers to create heroes as well as holding the stats for the characters to interact with the system implemented. |
-| Dependencies | This component is dependent on the Network component as it is required to synchronize data across the network of players.  |
-| Interfaces | Inherits NetworkBehaviour.cs via NetworkHeroManager.cs, therefore interfacing with the Network component. |
-| Enum | HeroType |
-| Data | Statistics of the character and its hero model. |
+The top level goal of the game is to collect as many artifacts as possible. Each player will start in their own spawn area away from the artifacts. A compass around the player character will direct the player in the direction of the artifact. The player must then overcome obstacles in the form of other players and monsters to obtain the artifact and return it back to their respective starting zone. By the end of the game, the player with the highest score wins. The player will learn of this in a small *How to play* text in the main menu. 
 
-| ID: Combat | Files: CharacterCombat.cs, DamageType.cs |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Holds functionality of the main gameplay interaction between player vs player, and player vs AI. |
-| Function | This component holds the functions that lets players perform combat such as attacking, as well as that of enemies attacking back. The damage and health of each participating entity in the combat interaction is calculated based on their stats. |
-| Subordinates | Stats (Heroes and Enemy) |
-| Dependencies | Combat relies on character stats of each participating entity in order to calculate the damage they should take. Combat also relies on Network to synchronize the data across all players. |
-| Interfaces | Inherits NetworkBehaviour.cs via CharacterCombat.cs, therefore interfacing with the Network component. |
-| Processing | The damage dealt by an attack is calculated based on the statistics of the participating entities, the distance between the two entities (whether or not they are within attacking radius), and the attack cooldown to prevent players from spamming attacks. |
-| Data | Location of players and enemies. |
+### In-Game UI and Menus
+* What will be in the game's menus?
+* How will the player access the in-game menu?
+* What information will be displayed by the in-game UI elements?
 
-| ID: Enemies | Files: DungeonEnemyManager.cs, EnemyController.cs, EnemyStats.cs |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Handles enemies, and everything related to their direct usage. |
-| Function | This component handles the spawning of enemies, as well as statistics, characteristics, and behaviour/interaction in-game. |
-| Subordinates | Combat, Services |
-| Dependencies | UnityService is required to instantiate enemies when they are spawned, and to destroy the enemy object once it is defeated. The location of the enemy must also be synced on the network to be consistent across all players. |
-| Interfaces | Inherits NetworkBehaviour.cs via all enemy scripts, therefore interfacing with the Network component. |
-| Processing | The distance between enemies and its closest player is calculated for enemy targetting AI to function. This is done by looping through the 'Player' tag and calculating the distance between each, then finding the shortest distance. If this distance in within the targetting radius of the enemy, the enemy will face and follow that player. As for enemy spawn locations, random spawn locations are picked from a pool of possible spawns. |
-| Data | Data stored include enemy stats, target radius, and possible spawn locations, enemy and player locations, and the current number of active enemies in the dungeon. |
+All menus in the game will contain options that the player may change. The main menu will have options to start or join a match. The menu while in a match will allow the player to leave the game as well as volume options. While in match, it will also notify the player what IP the game they are in is currently being hosted on. The main GUI the player will see in a match will display which skills the player has equipped, the cooldowns for each skill when used, their character's total health, and the number of artifacts they have collected. A diegetic part of the GUI will be the compass that points the player towards the artifact. The player will also be able to see a monster's health. To access the menu to leave a match, the player must press the escape key. This was done to follow the convention used in most games.
 
-| ID: Network | Files: DisconnectListenerSetup.cs, HostListenerSetup.cs, JoinListenerSetup.cs, NetworkManagerExtension.cs |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Holds communication between two player clients. |
-| Function | Manages all network related settings and connections via Unity's networking pipeline. This includes synchronizing player states and data. It updates MatchManager with any new connections, and initializes Prephase upon a new match. |
-| Subordinates | MatchManager, Prephase |
-| Dependencies | UnityEngine.Networking |
-| Processing | Many of the in-game components utilize Unity's built-in network components to synchronize with the NetworkManagerExtension.cs script. |
+### Game Time
+* What is the expected run time of a match?
+* What is the general flow of a match?
 
-| ID: Score | Files: (list the all filenames under this component) |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
-| Function | Short description of what the component does. |
-| Subordinates | This section should list the modules that are 'called by' this component. |
-| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
-| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
-| References | Explicit references should be inserted where a component description uses or implies material from another document. |
-| Processing | Any specific algorithms to be used should be stated or referenced. |
-| Data | Data that the component may hold. |
+A match is set to have a maximum run time of 15 minutes. If the player meets a set points requirement, the match can be shorter than 15 minutes. The replayability of the game comes from it being a player versus player game. Witin a match, there are 3 phases. The *Pre-Phase*, *Dungeon Phase* and *Score Phase*. The first phase is the prephase where the player selects their avatar and desired skills for the rest of the match. The phase that follows is the dungeon phase. The dungeon phase is the main game loop in which the players seek out and retrieve artifacts to score points. Finally, the last phase is the score phase. The score phase comes when a cap score requirement is met by a player or the time runs out. This is when the score is displayed to the players that participated in the match and a winner is declared. The time of the game is designed to be capped due to the map size being small and the need for keeping the player captivated.
 
-| ID: Services | Files: IUnityService.cs |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Interface for accessing third-party libraries to allow dependency injection during unit testing. |
-| Function | Currently, we have one service class for accessing Unity services. This service class acts as a layer between Unity services (UnityEngine) and the rest of the game code, which was needed to separate Unity's functions from our game code logic. Isolating Unity services (UnityEngine) allows us to perform dependency injection during unit testing, as we can mock the service interface class using NSubstitute rather than relying on actual input through Unity's functions. Examples of such functions the service layer intercepts are Input.GetAxisRaw(), Input.GetKeyDown(), Input.mousePosition, Time.deltaTime, and etc. |
-| Dependencies | UnityEngine |
-| Interfaces | IUnityService |
+## Internal Game Systems (Behind the Scenes)
+This section is written with regards to everything the player cannot directly interact with or influence.
+<!-- * Internal Game Systems
+    * Networking
+    * Game Data
+    * Combat
+    * Objectives
+    * Game Time
+    * Movement -->
 
-| ID: Menu & UI | Files: StatWindowUI.cs, SkillHoverDescription.cs, PrephaseUI.cs, PlayerUIController.cs, MainMenuController.cs, InGameMenuController.cs |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Allows players to navigate options and see the current game status in order to interact with the game. |
-| Function | The menu displays the list of current actions the user may take, and allows them to perform these actions by clicking on the listed options. The UI displays the current game status to the user, allowing them to understand the current status and make decisions in the game based off this information. As such, classes dealing with Menu and UI interact directly with the graphical elements of the game. Examples of what is handled in this module include the UI for the in-game stat window (can be opened by pressing the key K during a match), the UI for the list of skills displayed during pre-phrase, the pre-phase menu and UI, the player UI during a match (displaying health, match timer, and skills with cooldowns), the in-game menu (can be opened by pressing ESC while in game), and the main menu. |
-| Subordinates | Heroes, Skills, Prephase, MatchManager |
-| Dependencies | External dependencies include UnityEngine, TMPro (for displaying text), and System.Math (for parsing match time left to display in player UI). Heroes are required to get hero stats for display on player and stat window UI, Skills are required for display in pre-phase and player UI, Prephase is required for pre-phase UI, and MatchManager is required for match time left which is displayed on player UI. |
-| Data | Holds data of text displayed in the game. |
+### Networking
+* Is a local area network the only way to connect to another player?
+* Can this game be played locally without a network, ie. can it be played single player?
+* How does a player get into a game with another player?
+* Why implement multiplayer through a network when splitscreen or couch co-op do not come with the issues that arise with networking?
 
-| ID: Prephase | Files: PrephaseManager.cs PrephaseUI.cs |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | All logic regarding the pre-phase of the game is handled in this component. |
-| Function | Logic related to the pre-phase is handled in this component, which include logic such as the current state of the pre-phase (waiting for players, room full, and not active), decrementing the pre-phase timer once the room is full, updating other components with changes made during the pre-phase (ie. notifying Skills component of currently equipped skills, notifying Heroes component of changes in attributes and currently selected hero, etc.), and starting the match once the pre-phase timer reaches 0. |
-| Subordinates | Skills, Heroes, MatchManager |
-| Dependencies | Prephase is dependent on MatchManager in order to get the current number of players connected, which is important for setting the current pre-phase state to "RoomFull". It is also dependent on networking to sync all data updated by players during pre-phase to all other players in the match, as well as having a consistent pre-phase timer across all players. Prephase is also dependent on Heroes in order to display the hero models and updates its stats, as well as Skills in order to have a skill bank to display and to update equipped skills. |
-| Interfaces | Inherits NetworkBehaviour.cs via PrephaseManager.cs, therefore interfacing with the Network component. |
-| Enum | PrephaseState (WaitingForPlayers, RoomFull, NotActive) |
-| Data | Default heroes (king, wizard, rogue), currently selected hero, attribute values and attribute points left, pre-phase time limit, and current pre-phase state (based on PrephaseState enum). |
+The game currently only supports peer to peer connections at the moment and only when both clients are on the same local area network. As the project is utilizing networking as an asset, pushing the game to be completely online is out of scope with the time allotted. There will also be no single player component as the game is designed to be strictly multiplayer. For a player to connect to another player, they must be on the same local area network and use the host player's IP address. The game needed a method to be played on two seperate computers as the couch co-op/splitscreen methods did not fit the vision for what the final game will be. Such an approach would reduce the competitive nature of the game, as players would be able to see what their opponents are doing at all times. Thus, we decided to incorporate networking into our game.
 
-| ID: MatchManager | Files: MatchManager.cs, GameEndController.cs, DungeonController.cs |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Controls the overall game flow and contains information about the game's current status. |
-| Function | Provides the overlaying structure for the game, tracking connected players, keeping a match timer, handling the end of a match, audio, and functionality for accessing in-game menu and hero stat window.  |
-| Subordinates | Prephase, Menu & UI, Services |
-| Dependencies | Closely relies on networking to store all player connections in order to determine the number of players in the match. Relies on Menu & UI and Services in order to access the in-game menu and hero stat window by calling Services to detect key input. Also relies on Prephase in order to check its status to determine whether the menus can be opened or not. |
-| Interfaces | Inherits NetworkBehaviour.cs via MatchManager.cs, therefore interfacing with the Network component. |
-| Data | Holds data on the number of connections (number of players in the match), IDs of each player (based on connection ID), time left in the match, win condition data and soundtracks. |
+### Game Data
+* How is the data for the game being stored?
+* Is any data persistent even when the game is closed?
+* How are player characters defined within the game system?
+* What is used to implement the more dynamic elements of the game, such as hero types and skills?
 
-| ID: Artifacts | Files: (list the all filenames under this component) |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
-| Function | Short description of what the component does. |
-| Subordinates | This section should list the modules that are 'called by' this component. |
-| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
-| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
-| References | Explicit references should be inserted where a component description uses or implies material from another document. |
-| Processing | Any specific algorithms to be used should be stated or referenced. |
-| Data | Data that the component may hold. |
+The game will not have any persisting data after it has been built. Data that will be saved are hero definitions and skill definitions for in-game use. As such, settings that have been modified by the player while playing the game will not be saved after the game has been closed. The character defining stats, such as hero type and health, will be implemented through Unity's scriptable objects to allow for quicker content creation through a base template. 
 
-| ID: Objectives | Files: (list the all filenames under this component) |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
-| Function | Short description of what the component does. |
-| Subordinates | This section should list the modules that are 'called by' this component. |
-| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
-| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
-| References | Explicit references should be inserted where a component description uses or implies material from another document. |
-| Processing | Any specific algorithms to be used should be stated or referenced. |
-| Data | Data that the component may hold. |
+### Combat
+* How is combat handled by the game?
+* What character stats are relevant to combat?
+* Will attacks vary based on hero type?
+* What happens when a player dies?
+* How is monster AI being handled?
 
-| ID: Camera | Files: (list the all filenames under this component) |
-|:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose | Purpose should be defined by tracing it to the software requirements that it implements. |
-| Function | Short description of what the component does. |
-| Subordinates | This section should list the modules that are 'called by' this component. |
-| Dependencies | The dependencies of a component should be defined by listing the constraints placed upon its use by other components; i.e. what operations have to have taken place before this component is called? What components have to be executed after this one? |
-| Interfaces | Interface description should be defined if this component interfaces to other components in the same system. |
-| References | Explicit references should be inserted where a component description uses or implies material from another document. |
-| Processing | Any specific algorithms to be used should be stated or referenced. |
-| Data | Data that the component may hold. |
+Combat in game will be projectile based. The basic attacks will be a projectile attack that does minimal damage. To perform damage calculations, the game will be using Unity's built-in physics engine to detect collisions to initiate the calculations. The current design of the game is planned to have 5 major stats that have an effect on combat, which are health, magical attack, magical defence, physical attack and physical defence. Most of these stats mainly correspond directly to the two types of damage in the game - magical and physical attacks. These stats are mainly altered through the choice of hero type, however, attacks and skills do not change. In addition, the hero avatar will also change according to the hero type. When a player dies in combat, they respawn after a momentary delay at their starting location. This encourages the players to take risks with their strategies. The monsters in the game are composed of two parts, navigation and decision making. For navigation, the AI will utillize Unity's navigation components such as nav meshes and nav agents. This will allow the implementation of the decision making to be much more streamlined. The monsters will generally prioritize attacking closer players until that player is dead. Monsters will also be unable to spawn in each player's respective starting area. 
 
-<!------------------------------ 4. Component Interaction ------------------------------->
+### Objectives
+* How are artifacts spawned? Where are they spawned?
+* Does killing monsters count towards the end score?
 
-## Component Interaction Diagram
-(optional) Make a diagram specifying how components interact with each other.
-
-<!------------------------------ 4. Component Breakdown ------------------------------->
-
-## Component Breakdown
-<!-- Use this section if you feel like you need add more detail -->
-
-| Component ID | (enter component ID here) |
-|-----------------|:----------------------------------------------------------|
-| Design Decision | (name the design decision/specific thing to be discussed) |
-| Files | (name the files that hold the code in question) |
-| Explanation | (explain here) |
-
-<!------------------------------ 5. Traceability Matrix ------------------------------->
-
-## Functional Requirements Traceability Matrix
-
-<!-- Make sure every single Requirement ID is filled, with the corresponding component ID(s) that fulfill it -->
-
-| Requirement ID | Component ID |
-|----------------|--------------|
-|  |  |
+As of the current design, artifacts are spawned at specific locations hand placed on the map. The artifacts spawn only when a point is scored by a player. Artifacts are also dropped when the player who is carrying it is killed. Monsters will not count towards the score as they are intended to be obstacles.
