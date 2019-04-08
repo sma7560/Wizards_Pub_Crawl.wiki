@@ -2,27 +2,32 @@ Document Overview
 ------
 This document is used to guide other developers in going through the code for our project. Please note that code not intended for final use in the game will be left out of this document.
 
+
+Design Explaination
+----
+This section details the reasoning for our design.
+
+
 Folder Hierarchy : From  *Assets\Scripts* as Root 
 ------
 ```
 .
 ├── Animation
-├── Attacker
+├── Artifact
+├── Enemy
+├── GameManagement
+├── Hero
 |   ├── Abilities
 |   |   ├── Enums
+|   |   ├── ProjectileScripts
 |   |   └── Skills
+|   ├── Basic Attacks
 |   └── Heroes
-├── Combat
-├── Demo
-├── Game-Management
+├── Items
 ├── Network
-├── Player-General
+├── PlayerGeneral
 ├── Services
 └── UI
-
-No Longer in Use (From Old Scope)
-├── Defender
-└├── Cards
 
 ```
 
@@ -30,17 +35,20 @@ Folder Descriptions
 ----
 | Folder Name | Purpose |
 |:---:|----------|
-| Animation | This folder contains basic script used to test the animation controller created in the unity engine. The code will not be implemented in the final implementation of the game but used as a base. |
-| Attacker | This folder contains the relevant folders and files for deriving the controls for the player. The Attacker folder name is from the olde scope of the project and has no inherent meaning as of now. |
-| Attacker/Abilities | To contain all relevant scripts pertaining to the skills requirements for the game, such as the pre-phase where the player selects their desired skills for their character as well as what happens when each skill is used as well as other skill statistics. |
-| Attacker/Abilities/Enums | Different Enums used in describing skills. |
-| Attackers/Abilities/Skills | Using the unity engine's scriptable object framework we are able to quickly produce a multitude of different skills. This folder is used to hold all these made skills. |
-| Attacker/Heroes | Holds scripts containing different informatiomn pertaining to the actual playable characters in the game. |
-| Combat | Scripts pertaining to combat in the game. The scripts related to the player will probably be removed from here but monster and enemies scripts will continue to be put in here.  |
-| Demo | This folder contained scripts related to the art asset demo submission earlier on in semester 1 of the project. Further details on this folder and its files will not be in the scope of this document. |
-| Game-Management | General Scripts controlling game phase, flow and general mechanics like damage type. |
-| Network | Scripts related to hosting, launching and disconnecting from a game network. This is important to set up for the game to work. |
-| Player-General | The Name for this folder is deprecated as it was derived from when there were two types of players. This folder contains scripts pertaining to the player, not their character does. |
+| Animation | Contains the script related to animation controls for the animator on the player.|
+| Artifact |  Contains the scripts controlling the capture the flag element of the game. |
+| Enemy | Contains the scripts that control enemy behaviour and stats. |
+| GameManagement | Game flow management scripts, controlling the prephase and main phase. |
+| Hero | Contains all hero related scripts, ranging from abilities to actual stats. |
+| Hero/Abilities | Scripts for custom abilities. Contains base data for abilities as well as behaviour management. |
+| Hero/Abilities/Enums | Enums for labelling different variables. |
+| Hero/Abilities/ProjectileScripts | Unique projectile related behaviours. |
+| Hero/Abilities/Skills | Scriptable objects for holding ability data. |
+| Hero/Basic Attacks | Basic attack behaviour scripts. |
+| Hero/Heroes | Base hero data/information. |
+| Items | Scripts related to item behaviour, ie. how they affect the player. |
+| Network | Network related scripts, setting up host, connecting to a host as client. |
+| PlayerGeneral | Scripts related to general feature controls such as sound and key bindings. |
 | Services | Testing related scripts. |
 | UI | Scripts for enabling UI functionality |
 
@@ -50,69 +58,94 @@ File Descriptions By Folder Names
 
 | Animation | Purpose of Script|
 |:---:|----------|
-| Acontroller | Test script for manually testing the animation transitions. |
-| RangedSpell | Used only for testing. This script does a basic projectile launch to compliment the animations. |
+| TestAnimConrtoller | Script for controlling animator state transitions as well as broadcasting them throughout the network. For player avatar only. |
 
-
-| Attacker  | Purpose of Script|
+| Artifact | Purpose of Script|
 |:---:|----------|
-| AbilityManager| Used to control which skills are equiped to a hero/character. |
-| CharacterMovement| Used for calucation of player velocity. |
-| HeroCameraController| Camera Controller for player.|
-| HeroController| Character controller for players to interact with game world. |
-| HeroSetup | For setting up the character when spawned on the network. |
-| Score| For tracking score for the player. |
+| ArtifactController | Contains logic regarding the artifact. How it interacts with the players and the game system. |
+| ArtifactSpawn | Handle the logic for spawning the artifact on the map/game world. |
 
-| Attacker/Abilities  | Purpose of Script|
+| Enemy | Purpose of Script|
 |:---:|----------|
-| AbilityCaster| Script used tooi cast a skill for the player. |
-| Skill | Used to describe skills. Utilizes Scriptable object to make skill creation simpler when complete. |
+| EnemyController | Contains all logic regarding enemy AI for movement, player targetting & attacking. |
+| EnemyModel | Stats/Data of an enemy. |
 
-| Attacker/Abilities/enums  |Purpose of Script |
-|:---:|----------|
-| CastType| Different casting definitions for skills. |
-| DamageTime | Time in which damage is applied. (ie. instant, damage over time, etc.) |
-| MovementType | Movement incured from the skill. can be used to set things like recoil or damaging teleport skills. |
-| Stats | Stats for the player.|
 
-| Attacker/Heroes  | Purpose of Script|
+| GameManagement | Purpose of Script|
 |:---:|----------|
-| Hero| Scriptable Object code that allows for the quick definition of additional heroes. Allows for easy addition of content later on. Doubles as a base character sheet contain stats. |
-| HeroType | Enum Defining the types of heroes available. |
-| NetworkHeroManager | Used to communicate character information to the server. |
+| AnnouncementManager | Holds functions which instantiate announcements from the server on all player's UI during dungeon play. |
+| AudioManager | Controls the audio of the game. |
+| DungeonController | Locally updates general dungeon status during dungeon level gameplay. |
+| DungeonEnemyManager | Manages all enemies in the dungeon, with regards to spawning enemies. |
+| HeroManager | Locally keeps track of all players' hero status and spawn locations. |
+| MatchManager | Contains information about the current match's status. |
+| PrephaseManager | Includes logic related to the Pre-phase game state. |
+| SpawnRoomNoEntry | Blocks all objects from entering the area, except for players. |
 
-| Combat  | Purpose of Script|
+| Hero  | Purpose of Script|
 |:---:|----------|
-| CharacterCombat | Handles basic combat abilities for characters. Currently that is just the basic attack. |
-| CharacterStats | Current way of tracking player statistics, this will be moved and overhauled and most likeley will be deleted. |
-| EnemyController | Basic AI for controlling Minion Spawns.|
-| EnemyStats | Will be deprecated. Original intention was to store enemy stats and behaviour types. Will be implemented in the future as a scriptable object. |
-| Stat | For storing character values in a isolated and modular way.|
+| CharacterMovement| Encapsulates the hero character movement logic. |
+| CompassBehaviour | Controls the objective pointer |
+| HeroCameraController| Serves as the player's camera during pre-phase and dungeon phase. Camera spawned locally when hero prefab is spawned. |
+| HeroController | Contains controls of the player character. |
+| HeroModel | Contains all data/state variables regarding the player character. These variables are synced across the network and across all players. |
+| HeroSetup | Performs setup upon a new player joining the game. |
 
-| Combat  | Purpose of Script|
+| Hero/Abilities  | Purpose of Script|
 |:---:|----------|
-| CharacterCombat | Handles basic combat abilities for characters. Currently that is just the basic attack. |
+| AbilityCaster | This script is for casting skills based on their description from the designated Skill Scriptable object Asset. |
+| AbilityManager |This script manages the Skill bank as well as equipped skills per player. |
+| Skill | A scriptable object script used to describe the base statistics for a skill. |
 
-| Game-Management  | Purpose of Script|
+| Hero/Abilities/enums  |Purpose of Script |
 |:---:|----------|
-| DamageType | The differentdamage type used in game stored as an enum for use in other scripts. |
-| DungeonController | Used to control the dungeon status during play.|
-|DungeonEnemyStatem |keeps track of spawn locations|
-|HeroState | Keeps track of hero status|
-| Interactable | Base script to inherit from for other object to use. |
-|objectiveController | This script is for controlling delegation of relics. |
+| CastType| Enum used to describe how a skill is meant to be cast. |
+| CcType| Enum enemy movement imposed by a skill. |
+| DamageType | Enum for different types of damage. |
+| MovementType | Enum used to describe different movement types that can be done by a player using a skill. |
+| SkillType |  Enum used to describe the type of skill, this is used to determine the animation used. |
+
+| Hero/Abilities/ProjectileScripts  | Purpose of Script|
+|:---:|----------|
+| BaseProjectile| This script contains the base behaviour for a projectile based skill/ability. As well as methods to set its parameters. |
+| BouncingBolt | This script contains behaviours for the bouncing bolt skill's projectile. |
+| DeathBall | This script contains behaviours for the Death Ball skill's projectile. |
+| Fireball |  This script contains behaviours for the Fireball skill's projectile. |
+| Flamewall | This script contains behaviours for the Flame Wall skill's game object|
+| HealingPotion | This script contains behaviours for the Healing Potion skill's game object |
+| PiercingShot | This script contains behaviours for the Piercing Shot skill's projectile. |
+| StoneWall | This script contains behaviours for the Stone Wall's game object|
+| SwordToss| This script contains behaviours for the Sword Toss Skill's projectile.  |
+
+| Hero/BasicAttacks   | Purpose of Script|
+|:---:|----------|
+| BasicAttack | This script handdles the behaviour and logic for a player performing a basic attack. |
+| Projectile | This script contains the data and behavioural logic for the projectile launched through a basic attack. |
+
+| Hero/Heroes  | Purpose of Script|
+|:---:|----------|
+| Hero | This is a scriptable object base describing a hero, mainly for synchronizing the aesthetics of the player across the network. |
+| HeroType | This is an enum containing the labels for the different hero types. |
+
+| Items  | Purpose of Script|
+|:---:|----------|
+| AttackItem |  Logic for the Attack item drop from monsters. |
+| DefenseItem | Logic for the Defense item drop from monsters. |
+| HealthItem | Logic for Healing item drop from monsters. |
+| Item | Base class for all item drops. |
+| MoveSpeedBuff | Logic for the Movement Speed Buff item drop from monsters. |
 
 | Network  |Purpose of Script |
 |:---:|----------|
-| DisconnectListenerSetup | This script adds a listener to the UI for disconnecting from the server. |
-| HostListenerSetUp| Adds listener for creating a host in game.|
-| JoinListenerSetUp| Adds listener for joining games. |
-| NetworkGameController | Intended to keep track of game state on the server. |
-| NetworkManagerExtension | An extension of the Unity provided NetworkManager with some custom functions to set up UI. |
+| HostListenerSetUp| Sets up listeners for "New Match" button. |
+| JoinListenerSetUp| Sets up the listener for joining the game. |
+| NetworkManagerExtension | Extends the default functionality of NetworkManager. |
 
-|Player-General|Purpose of Script|
+|PlayerGeneral|Purpose of Script|
 |:---:|----------|
-| ArtifactController | With the redo of scope, this pertains to the new objective to collect artifacts.|
+| AudioVolumeController | This script is attached to all volume sliders in the game to allow their functionality. |
+| CustomKeyBinding | For storing the custom key bindings set by the user. |\
+| PlayerSoundController | This script is for controlling which sounds are played for the player when playing the game, pertains mainly to sound effects. |
 
 | Services |Purpose of Script|
 |:---:|----------|
@@ -120,5 +153,15 @@ File Descriptions By Folder Names
 
 |UI|Purpose of Script|
 |:---:|----------|
-|InGameMenuController| Controlling listeners in the Menu. |
-| MainMenu| Used for implementing some menu functionality through code rather than through the unity editor interface.|
+| AudioButton | Behaviour for the audio button to mute/unmute the audio. |
+| ControlsSetting | Allows for custom key binding. |
+| ErrorPopup | Holds behaviour for error popups. |
+| GameOverScreen | Updates elements in the final scoreboard when the match ends, designed off the assumption of 2 players in game at any given moment. |
+| InGameMenu | Holds the logic and behaviour for In-game Menu. |
+| MainMenu | This script is for Main Menu functionality. |
+| PlayerUI | This script holds functionality for the main player interface viewed in game by the player. |
+| PrephaseUI | Updates elements in the pre-phase screen. |
+| ScoreboardUI | Sets the values in the scoreboard. |
+| SkillHoverDescription | Attached to every skill slot to allow for hover descriptions. Also allows for equipping skills by clicking/dragging & dropping during pre-phase. |
+| StatWindowUI | Updates UI elements in the stat window. |
+| WaitingRoomUI | Updates the UI elements in the Waiting Room. |
