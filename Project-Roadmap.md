@@ -209,6 +209,7 @@ File Descriptions By Folder Names
 <br>
 
 **UI** classes each manage one part of the UI. This is done as unity allows the UI to be generated and controlled as other game objects would be. This allows each UI element to be worked on independently. This mainly works off of Unity's component based architecture.
+
 |UI|Purpose of Script|
 |:---:|----------|
 | AudioButton | Behaviour for the audio button to mute/unmute the audio. |
