@@ -135,6 +135,7 @@ File Descriptions By Folder Names
 ----
 
 **Projectiles** refer to classes that create unique behaviours for each of the different projectiles. All of them stem of from the BaseProjectile script.
+
 | Hero/Abilities/Projectiles  | Purpose of Script|
 |:---:|----------|
 | BaseProjectile| This script contains the base behaviour for a projectile based skill/ability. As well as methods to set its parameters. |
